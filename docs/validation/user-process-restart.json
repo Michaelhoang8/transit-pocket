@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-11-29T07:45:35.711900+00:00",
+  "serial": "emulator-5580",
+  "passed": true,
+  "old_pid": "5439",
+  "new_pid": "5506",
+  "transient_hierarchy_attempts": [],
+  "assertions": [
+    "Old process absent after force-stop",
+    "New process has different PID",
+    "Stop 6822 selected",
+    "Favorite remains saved",
+    "Historical preview remains explicit"
+  ],
+  "scope": "Real Android application force-stop and relaunch after the UI workflow; no device reboot or power-loss claim."
+}

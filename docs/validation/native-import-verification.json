@@ -1,0 +1,406 @@
+{
+  "cases": 66,
+  "departures_compared": 454,
+  "passed": true,
+  "measurements": [
+    {
+      "case": 0,
+      "stop_id": "6822",
+      "nanoseconds": 1136700,
+      "returned": 0
+    },
+    {
+      "case": 1,
+      "stop_id": "6831",
+      "nanoseconds": 609000,
+      "returned": 0
+    },
+    {
+      "case": 2,
+      "stop_id": "4934",
+      "nanoseconds": 328900,
+      "returned": 0
+    },
+    {
+      "case": 3,
+      "stop_id": "6815",
+      "nanoseconds": 363000,
+      "returned": 0
+    },
+    {
+      "case": 4,
+      "stop_id": "5251",
+      "nanoseconds": 855700,
+      "returned": 0
+    },
+    {
+      "case": 5,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 323500,
+      "returned": 0
+    },
+    {
+      "case": 6,
+      "stop_id": "6822",
+      "nanoseconds": 1230400,
+      "returned": 12
+    },
+    {
+      "case": 7,
+      "stop_id": "6831",
+      "nanoseconds": 1291700,
+      "returned": 12
+    },
+    {
+      "case": 8,
+      "stop_id": "4934",
+      "nanoseconds": 650000,
+      "returned": 12
+    },
+    {
+      "case": 9,
+      "stop_id": "6815",
+      "nanoseconds": 644700,
+      "returned": 12
+    },
+    {
+      "case": 10,
+      "stop_id": "5251",
+      "nanoseconds": 462700,
+      "returned": 12
+    },
+    {
+      "case": 11,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 270600,
+      "returned": 0
+    },
+    {
+      "case": 12,
+      "stop_id": "6822",
+      "nanoseconds": 1230100,
+      "returned": 12
+    },
+    {
+      "case": 13,
+      "stop_id": "6831",
+      "nanoseconds": 1707400,
+      "returned": 12
+    },
+    {
+      "case": 14,
+      "stop_id": "4934",
+      "nanoseconds": 1199000,
+      "returned": 12
+    },
+    {
+      "case": 15,
+      "stop_id": "6815",
+      "nanoseconds": 1202700,
+      "returned": 12
+    },
+    {
+      "case": 16,
+      "stop_id": "5251",
+      "nanoseconds": 633800,
+      "returned": 12
+    },
+    {
+      "case": 17,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 343600,
+      "returned": 0
+    },
+    {
+      "case": 18,
+      "stop_id": "6822",
+      "nanoseconds": 1129200,
+      "returned": 12
+    },
+    {
+      "case": 19,
+      "stop_id": "6831",
+      "nanoseconds": 1279500,
+      "returned": 12
+    },
+    {
+      "case": 20,
+      "stop_id": "4934",
+      "nanoseconds": 415500,
+      "returned": 9
+    },
+    {
+      "case": 21,
+      "stop_id": "6815",
+      "nanoseconds": 546700,
+      "returned": 8
+    },
+    {
+      "case": 22,
+      "stop_id": "5251",
+      "nanoseconds": 340600,
+      "returned": 0
+    },
+    {
+      "case": 23,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 364700,
+      "returned": 0
+    },
+    {
+      "case": 24,
+      "stop_id": "6822",
+      "nanoseconds": 1363800,
+      "returned": 12
+    },
+    {
+      "case": 25,
+      "stop_id": "6831",
+      "nanoseconds": 468800,
+      "returned": 12
+    },
+    {
+      "case": 26,
+      "stop_id": "4934",
+      "nanoseconds": 435400,
+      "returned": 12
+    },
+    {
+      "case": 27,
+      "stop_id": "6815",
+      "nanoseconds": 340800,
+      "returned": 10
+    },
+    {
+      "case": 28,
+      "stop_id": "5251",
+      "nanoseconds": 182600,
+      "returned": 0
+    },
+    {
+      "case": 29,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 159300,
+      "returned": 0
+    },
+    {
+      "case": 30,
+      "stop_id": "6822",
+      "nanoseconds": 636200,
+      "returned": 12
+    },
+    {
+      "case": 31,
+      "stop_id": "6831",
+      "nanoseconds": 490100,
+      "returned": 12
+    },
+    {
+      "case": 32,
+      "stop_id": "4934",
+      "nanoseconds": 369700,
+      "returned": 12
+    },
+    {
+      "case": 33,
+      "stop_id": "6815",
+      "nanoseconds": 489500,
+      "returned": 12
+    },
+    {
+      "case": 34,
+      "stop_id": "5251",
+      "nanoseconds": 261000,
+      "returned": 0
+    },
+    {
+      "case": 35,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 194400,
+      "returned": 0
+    },
+    {
+      "case": 36,
+      "stop_id": "6822",
+      "nanoseconds": 1052400,
+      "returned": 12
+    },
+    {
+      "case": 37,
+      "stop_id": "6831",
+      "nanoseconds": 1542700,
+      "returned": 12
+    },
+    {
+      "case": 38,
+      "stop_id": "4934",
+      "nanoseconds": 725800,
+      "returned": 12
+    },
+    {
+      "case": 39,
+      "stop_id": "6815",
+      "nanoseconds": 570300,
+      "returned": 12
+    },
+    {
+      "case": 40,
+      "stop_id": "5251",
+      "nanoseconds": 338800,
+      "returned": 12
+    },
+    {
+      "case": 41,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 218800,
+      "returned": 0
+    },
+    {
+      "case": 42,
+      "stop_id": "6822",
+      "nanoseconds": 1094800,
+      "returned": 12
+    },
+    {
+      "case": 43,
+      "stop_id": "6831",
+      "nanoseconds": 1084800,
+      "returned": 12
+    },
+    {
+      "case": 44,
+      "stop_id": "4934",
+      "nanoseconds": 574600,
+      "returned": 12
+    },
+    {
+      "case": 45,
+      "stop_id": "6815",
+      "nanoseconds": 540600,
+      "returned": 12
+    },
+    {
+      "case": 46,
+      "stop_id": "5251",
+      "nanoseconds": 300500,
+      "returned": 12
+    },
+    {
+      "case": 47,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 197900,
+      "returned": 0
+    },
+    {
+      "case": 48,
+      "stop_id": "6822",
+      "nanoseconds": 655400,
+      "returned": 12
+    },
+    {
+      "case": 49,
+      "stop_id": "6831",
+      "nanoseconds": 567200,
+      "returned": 12
+    },
+    {
+      "case": 50,
+      "stop_id": "4934",
+      "nanoseconds": 421900,
+      "returned": 12
+    },
+    {
+      "case": 51,
+      "stop_id": "6815",
+      "nanoseconds": 405400,
+      "returned": 12
+    },
+    {
+      "case": 52,
+      "stop_id": "5251",
+      "nanoseconds": 236400,
+      "returned": 1
+    },
+    {
+      "case": 53,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 195700,
+      "returned": 0
+    },
+    {
+      "case": 54,
+      "stop_id": "6822",
+      "nanoseconds": 365800,
+      "returned": 7
+    },
+    {
+      "case": 55,
+      "stop_id": "6831",
+      "nanoseconds": 390100,
+      "returned": 12
+    },
+    {
+      "case": 56,
+      "stop_id": "4934",
+      "nanoseconds": 312800,
+      "returned": 4
+    },
+    {
+      "case": 57,
+      "stop_id": "6815",
+      "nanoseconds": 283300,
+      "returned": 7
+    },
+    {
+      "case": 58,
+      "stop_id": "5251",
+      "nanoseconds": 163800,
+      "returned": 0
+    },
+    {
+      "case": 59,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 159000,
+      "returned": 0
+    },
+    {
+      "case": 60,
+      "stop_id": "6822",
+      "nanoseconds": 556600,
+      "returned": 0
+    },
+    {
+      "case": 61,
+      "stop_id": "6831",
+      "nanoseconds": 509200,
+      "returned": 0
+    },
+    {
+      "case": 62,
+      "stop_id": "4934",
+      "nanoseconds": 323200,
+      "returned": 0
+    },
+    {
+      "case": 63,
+      "stop_id": "6815",
+      "nanoseconds": 329000,
+      "returned": 0
+    },
+    {
+      "case": 64,
+      "stop_id": "5251",
+      "nanoseconds": 238500,
+      "returned": 0
+    },
+    {
+      "case": 65,
+      "stop_id": "UNKNOWN",
+      "nanoseconds": 160200,
+      "returned": 0
+    }
+  ],
+  "timing_scope": "66 sequential Android SQLite\/core queries on one acquired generation; no controlled cold-cache claim; comparison time excluded.",
+  "import_nanoseconds": 109799257900,
+  "database_sha256": "a8b5de3676f73bf546d71c76d7e09b1b839ec4e16314c1a48bfecf477ff827ac"
+}

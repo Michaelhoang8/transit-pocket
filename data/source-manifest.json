@@ -1,0 +1,276 @@
+{
+  "publisher": "City of Calgary",
+  "dataset": "Calgary Transit Scheduling Data",
+  "dataset_id": "npk7-z3bj",
+  "download_url": "https://data.calgary.ca/download/npk7-z3bj/application%2Fzip",
+  "catalogue_url": "https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Scheduling-Data/npk7-z3bj",
+  "retrieved_at_utc": "2026-11-29T06:17:39.228628+00:00",
+  "bytes": 10039995,
+  "sha256": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
+  "publisher_catalogue_sha256": "a72e15dffa22a32dc37fc5b9cd0d3fcb14988784cf912d0c475a6ee8a227a5e3",
+  "response_headers": {
+    "Last-Modified": "Tue, 13 Oct 2026 17:45:54 GMT",
+    "ETag": "\"9c614c44195d52ba2d1f433f726bc22c\"",
+    "Content-Type": "application/octet-stream",
+    "Content-Length": "10039995"
+  },
+  "license_url": "https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa",
+  "attribution": "Contains information licensed under the Open Government Licence \u2013 City of Calgary.",
+  "source_type": "Downloaded publisher ZIP of scheduled service; not scraped, not real-time arrivals.",
+  "files": {
+    "calendar.txt": {
+      "bytes": 689,
+      "sha256": "3954d4f432ca7c686d05d9538e390733c171971d0e299581da4adca55b838031",
+      "rows": 10,
+      "columns": [
+        "service_id",
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "start_date",
+        "end_date"
+      ],
+      "summary_rows": [
+        {
+          "service_id": "2026SE-1BUSWK-Weekday-03",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "0",
+          "sunday": "0",
+          "start_date": "20261013",
+          "end_date": "20261218"
+        },
+        {
+          "service_id": "2026SE-1BUSWK-Weekday-03-0000100",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "1",
+          "saturday": "0",
+          "sunday": "0",
+          "start_date": "20261013",
+          "end_date": "20261218"
+        },
+        {
+          "service_id": "2026SE-1BUSWK-Weekday-03-1111000",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "0",
+          "saturday": "0",
+          "sunday": "0",
+          "start_date": "20261013",
+          "end_date": "20261218"
+        },
+        {
+          "service_id": "2026SE-1BUSSA-Saturday-03",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "1",
+          "sunday": "0",
+          "start_date": "20261017",
+          "end_date": "20261219"
+        },
+        {
+          "service_id": "2026SE-1BUSSU-Sunday-03",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "0",
+          "sunday": "1",
+          "start_date": "20261018",
+          "end_date": "20261220"
+        },
+        {
+          "service_id": "2026SE-1LRTWK-Weekday-00",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "0",
+          "sunday": "0",
+          "start_date": "20261013",
+          "end_date": "20261218"
+        },
+        {
+          "service_id": "2026SE-1LRTSA-Saturday-00",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "1",
+          "sunday": "0",
+          "start_date": "20261017",
+          "end_date": "20261219"
+        },
+        {
+          "service_id": "2026SE-1LRTSU-Sunday-00",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "0",
+          "sunday": "1",
+          "start_date": "20261018",
+          "end_date": "20261220"
+        },
+        {
+          "service_id": "2026SE-pT6Oct24-Saturday-01",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "1",
+          "sunday": "0",
+          "start_date": "20261024",
+          "end_date": "20261024"
+        },
+        {
+          "service_id": "2026SE-pT7Oct25-Sunday-01",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "0",
+          "sunday": "1",
+          "start_date": "20261025",
+          "end_date": "20261025"
+        }
+      ]
+    },
+    "calendar_dates.txt": {
+      "bytes": 346,
+      "sha256": "8f0cc2ff6621ca30a2b7a57f87494f051496cc80981c27652807ac8dbbce0bfa",
+      "rows": 8,
+      "columns": [
+        "service_id",
+        "date",
+        "exception_type"
+      ]
+    },
+    "routes.txt": {
+      "bytes": 11639,
+      "sha256": "a1c09b7c2a10c48975f9ad739eba2f847ab60cc2cf356748d072d522fda943d0",
+      "rows": 261,
+      "columns": [
+        "route_id",
+        "route_short_name",
+        "route_long_name",
+        "route_desc",
+        "route_type",
+        "route_url",
+        "route_color",
+        "route_text_color"
+      ],
+      "route_types": [
+        "0",
+        "3"
+      ]
+    },
+    "shapes.txt": {
+      "bytes": 15037472,
+      "sha256": "136de7254c3251bca9130b6de85a6af56b94037a6e0f61bb1b918de68adb2d81",
+      "rows": 346217,
+      "columns": [
+        "shape_id",
+        "shape_pt_lat",
+        "shape_pt_lon",
+        "shape_pt_sequence",
+        "shape_dist_traveled"
+      ]
+    },
+    "stop_times.txt": {
+      "bytes": 44579417,
+      "sha256": "52cfa1f1a6cae8a9cb210bcc6b1ae6fbe7c1e57488819b851ded80842408a5d2",
+      "rows": 927070,
+      "columns": [
+        "trip_id",
+        "arrival_time",
+        "departure_time",
+        "stop_id",
+        "stop_sequence",
+        "pickup_type",
+        "drop_off_type",
+        "shape_dist_traveled",
+        "timepoint"
+      ],
+      "blank_departures": 0,
+      "after_24h": 23402,
+      "max_departure": "26:42:00",
+      "timepoint_values": [
+        "0",
+        "1"
+      ]
+    },
+    "stops.txt": {
+      "bytes": 451715,
+      "sha256": "068c133d781a9618185a5b42b35faeece0a5edf0275b1f9666dc91c19a54c29c",
+      "rows": 6213,
+      "columns": [
+        "stop_id",
+        "stop_code",
+        "stop_name",
+        "stop_desc",
+        "stop_lat",
+        "stop_lon",
+        "zone_id",
+        "stop_url",
+        "location_type"
+      ]
+    },
+    "trips.txt": {
+      "bytes": 2184473,
+      "sha256": "f34bd9c793196ae239308c1feead27de148d4ce1b54299d5a10b7fe8a5997427",
+      "rows": 27634,
+      "columns": [
+        "route_id",
+        "service_id",
+        "trip_id",
+        "trip_headsign",
+        "direction_id",
+        "block_id",
+        "shape_id"
+      ]
+    },
+    "agency.txt": {
+      "bytes": 145,
+      "sha256": "1259c78a25720d1078a1a246b2c143e91a612a2810c438a4fad8e761046909cd",
+      "rows": 1,
+      "columns": [
+        "agency_name",
+        "agency_url",
+        "agency_timezone",
+        "agency_lang",
+        "agency_phone"
+      ],
+      "summary_rows": [
+        {
+          "agency_name": "Calgary Transit",
+          "agency_url": "http://www.calgarytransit.com",
+          "agency_timezone": "America/Edmonton",
+          "agency_lang": "",
+          "agency_phone": "403-262-1000"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source_sha256": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
+  "database_sha256": "a8b5de3676f73bf546d71c76d7e09b1b839ec4e16314c1a48bfecf477ff827ac",
+  "rows_compared": {
+    "stops": 6213,
+    "routes": 261,
+    "trips": 27634,
+    "stop_times": 927070,
+    "calendar": 10,
+    "calendar_dates": 8
+  },
+  "all_fields_match": true,
+  "departure_query_plan": [
+    "SEARCH stop_times USING COVERING INDEX departures_by_stop (stop_id=? AND departure_seconds>? AND departure_seconds<?)"
+  ],
+  "scope": "Every stored route, stop, trip, calendar and stop-time field checked directly against the publisher ZIP. Query plan is planner evidence, not measured device latency."
+}

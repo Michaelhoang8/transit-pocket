@@ -1,0 +1,25 @@
+test_calendar_invalid_day_flag_is_rejected (test_data_build.DataBuildTests.test_calendar_invalid_day_flag_is_rejected) ... ok
+test_complete_source_trip_builds (test_data_build.DataBuildTests.test_complete_source_trip_builds) ... ok
+test_continuous_pickup_is_rejected (test_data_build.DataBuildTests.test_continuous_pickup_is_rejected) ... ok
+test_departure_before_arrival_is_rejected (test_data_build.DataBuildTests.test_departure_before_arrival_is_rejected) ... ok
+test_duplicate_trip_sequence_is_rejected (test_data_build.DataBuildTests.test_duplicate_trip_sequence_is_rejected) ... ok
+test_flexible_window_is_rejected (test_data_build.DataBuildTests.test_flexible_window_is_rejected) ... ok
+test_invalid_coordinate_is_rejected (test_data_build.DataBuildTests.test_invalid_coordinate_is_rejected) ... ok
+test_malformed_scheduled_times_are_rejected (test_data_build.DataBuildTests.test_malformed_scheduled_times_are_rejected) ... ok
+test_newline_identifier_is_rejected (test_data_build.DataBuildTests.test_newline_identifier_is_rejected) ... ok
+test_null_byte_name_is_rejected (test_data_build.DataBuildTests.test_null_byte_name_is_rejected) ... ok
+test_outside_profile_time_is_rejected (test_data_build.DataBuildTests.test_outside_profile_time_is_rejected) ... ok
+test_overnight_times_preserve_service_day_seconds (test_data_build.DataBuildTests.test_overnight_times_preserve_service_day_seconds) ... ok
+test_parent_station_is_rejected (test_data_build.DataBuildTests.test_parent_station_is_rejected) ... ok
+test_station_hierarchy_is_rejected (test_data_build.DataBuildTests.test_station_hierarchy_is_rejected) ... ok
+test_stop_specific_headsign_is_rejected (test_data_build.DataBuildTests.test_stop_specific_headsign_is_rejected) ... ok
+test_unknown_route_is_rejected (test_data_build.DataBuildTests.test_unknown_route_is_rejected) ... ok
+test_unknown_service_is_rejected (test_data_build.DataBuildTests.test_unknown_service_is_rejected) ... ok
+test_unknown_stop_is_rejected (test_data_build.DataBuildTests.test_unknown_stop_is_rejected) ... ok
+test_unsupported_archive_member_is_rejected (test_data_build.DataBuildTests.test_unsupported_archive_member_is_rejected) ... ok
+test_unsupported_pickup_rule_is_rejected (test_data_build.DataBuildTests.test_unsupported_pickup_rule_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.948s
+
+OK

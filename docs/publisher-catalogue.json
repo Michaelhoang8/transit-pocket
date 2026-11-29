@@ -1,0 +1,124 @@
+{
+  "id" : "npk7-z3bj",
+  "name" : "Calgary Transit Scheduling Data",
+  "assetType" : "file",
+  "attribution" : "The City of Calgary",
+  "averageRating" : 0,
+  "blobFilename" : "CT_GTFS.zip",
+  "blobFileSize" : 10039995,
+  "blobId" : "4188a776-38a1-4696-88ab-5d83681d82ee",
+  "blobMimeType" : "application/x-zip-compressed",
+  "category" : "Transportation/Transit",
+  "createdAt" : 1475249733,
+  "description" : "A set of raw ASCII text files that represent Calgary Transit's published schedule and routing information. This data is provided based on the General Transit Feed Specification Reference.\nSee <a href=\"https://gtfs.org/schedule/reference/\">GTFS Schedule Reference</a> for more information.",
+  "diciBackend" : false,
+  "displayType" : "blob",
+  "downloadCount" : 2019996,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "indexUpdatedAt" : 1574806335,
+  "licenseId" : "SEE_TERMS_OF_USE",
+  "locked" : false,
+  "newBackend" : false,
+  "numberOfComments" : 0,
+  "oid" : 24203714,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1475249733,
+  "publicationGroup" : 13413979,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1475249733,
+  "tableId" : 13413979,
+  "totalTimesRated" : 0,
+  "viewCount" : 31149,
+  "viewLastModified" : 1791913545,
+  "viewType" : "blobby",
+  "approvals" : [ {
+    "reviewedAt" : 1480116559,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 781141,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1480116559,
+    "targetAudience" : "public",
+    "workflowId" : 2143,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "failureCount" : 0,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "55bi-hyk4",
+      "displayName" : "Calgary Open Data"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "license" : {
+    "name" : "See Terms of Use"
+  },
+  "metadata" : {
+    "custom_fields" : {
+      "License/Attribution" : {
+        "License-URL" : "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa",
+        "License URL" : "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Additional Information" : {
+        "Source URL" : "www.calgarytransit.com"
+      },
+      "Data Supplier" : {
+        "Department" : [ "Operational Services" ],
+        "Organization" : "The City of Calgary",
+        "Business Unit" : "Calgary Transit"
+      },
+      "Time/Date" : {
+        "Update Frequency" : "Irregular"
+      },
+      "Geospatial Information" : {
+        "Dataset contains geospatial information" : "No"
+      }
+    },
+    "rowLabel" : "Row",
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ],
+    "renderTypeConfig" : {
+      "visible" : {
+        "blob" : true
+      }
+    }
+  },
+  "owner" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "55bi-hyk4",
+    "displayName" : "Calgary Open Data",
+    "profileImageUrlLarge" : "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName" : "Calgary Open Data",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "tags" : [ "transit", "schedules", "calendar", "bus", "trains", "gtfs" ],
+  "flags" : [ "default", "ownerMayBeContacted" ]
+}

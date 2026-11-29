@@ -1,0 +1,31 @@
+{
+  "captured_at_utc": "2026-11-29T07:44:46.686581+00:00",
+  "serial": "emulator-5580",
+  "file": "docs/recordings/native-walkthrough.mp4",
+  "sha256": "dfe39367e8f4311dd8638e1a9170c05ae664056c96a8b190cd31a30077fa9a96",
+  "run_id": "9ae7305ec60240198d94cf75d6da2bd3",
+  "owned_android_pid": "5053",
+  "recorder_time_limit_seconds": 180,
+  "workflow_timeout_seconds": 120,
+  "media": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 2340
+      },
+      {
+        "codec_type": "data"
+      },
+      {
+        "codec_type": "data"
+      }
+    ],
+    "format": {
+      "duration": "16.541967"
+    }
+  },
+  "scope": "Unedited native Android screenrecord of an automated Compose workflow; no HTML mockup or synthesized frames."
+}

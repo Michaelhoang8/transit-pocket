@@ -1,0 +1,30 @@
+{
+  "source_sha256": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
+  "schema_sha256": "2438f04c2b728f05c18cc6ac0a331fd0bc98148b7ceb176e54d37232b744f487",
+  "database_sha256": "4697d06c791bc74bd199b1b6fbf8493e2bc02c925ee5c266f0f5fd4e9a392cf6",
+  "database_bytes": 61431808,
+  "counts": {
+    "stops": 6213,
+    "routes": 261,
+    "trips": 27634,
+    "services": 10,
+    "calendar": 10,
+    "calendar_dates": 8,
+    "stop_times": 927070
+  },
+  "source_rows_read": {
+    "agency.txt": 1,
+    "stops.txt": 6213,
+    "routes.txt": 261,
+    "calendar.txt": 10,
+    "calendar_dates.txt": 8,
+    "trips.txt": 27634,
+    "stop_times.txt": 927070
+  },
+  "omitted": "Shape geometry and unused descriptive columns; all stop-times retained.",
+  "date_encoding": "Days since 1970-01-01. Weekday mask bit 0 Monday through bit 6 Sunday.",
+  "application_id": 1414548308,
+  "schema_version": 1,
+  "compressed_bytes": 16392296,
+  "compressed_sha256": "ef22b4f9edf31923b07b5e652f96568a75f230ab28a67c6b2ac10a3309c4b363"
+}

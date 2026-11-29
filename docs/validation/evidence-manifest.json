@@ -1,0 +1,426 @@
+{
+  "recorded_at_utc": "2026-11-29T07:47:57.918073+00:00",
+  "android_tests": 19,
+  "core_jvm_tests": 15,
+  "app_apk_sha256": "e8cad75a56ec92a983012adddb7e20043483cd2dbac3bd06a0881525aeb54f4c",
+  "test_apk_sha256": "104aa8fba93c41ea279fac3f136661eff1e8e5404295626e5e6e3cf60470a156",
+  "scope": "Hashes bind retained evidence and current sources; APKs, SDK, emulator and expanded databases are ignored local build products.",
+  "files": {
+    ".gitattributes": {
+      "bytes": 178,
+      "sha256": "edd0d61feb5b739b5752e293ec3939719dba1b59a7886a07b09088f807ddf28d"
+    },
+    ".github/workflows/verify.yml": {
+      "bytes": 2462,
+      "sha256": "8dfc448ddbef646cfdd09c3f8ae55bc0e02cf254f81295c16aa46d30ba0be6d6"
+    },
+    ".gitignore": {
+      "bytes": 117,
+      "sha256": "eee0bc6598715b28a0e8932754361cad43e8d68a10312d2595d62cb2d0c85cbe"
+    },
+    "app/build.gradle.kts": {
+      "bytes": 2735,
+      "sha256": "2e06fc6ea48e68ccf03de15c3a6c99899a40d80bc957c3b55208a1ebeb7e9cb6"
+    },
+    "app/src/androidTest/java/ca/transitpocket/CrashRecoveryTest.kt": {
+      "bytes": 3765,
+      "sha256": "30bf1c18054f81c537673f8e929116ed4936353cf7ca2216fd73b08d33df4387"
+    },
+    "app/src/androidTest/java/ca/transitpocket/DataInstrumentedTest.kt": {
+      "bytes": 18262,
+      "sha256": "466745288d2716bd87b2264056acbdb1223272a8b634aec94b4db9371693af1b"
+    },
+    "app/src/androidTest/java/ca/transitpocket/LivePublisherTest.kt": {
+      "bytes": 1635,
+      "sha256": "e36ec39efc8659f45522e0ffe5da69cf67be0f2fc007b92951c9e5d017629891"
+    },
+    "app/src/androidTest/java/ca/transitpocket/NetworkInstrumentedTest.kt": {
+      "bytes": 7263,
+      "sha256": "7324b9d60e85fa3ceb892d4ba3f98fb96a9f29715ccb709ca4710e3e28ce41fe"
+    },
+    "app/src/androidTest/java/ca/transitpocket/UiInstrumentedTest.kt": {
+      "bytes": 7274,
+      "sha256": "3b81be3c6bdc63467eb99203989965f77c76a4b623ff281ac7893c9608d9e976"
+    },
+    "app/src/main/AndroidManifest.xml": {
+      "bytes": 737,
+      "sha256": "8a2a5ec823dd5eec44d5366acab97f05135e45dca2f6460f7cb2dd9b7f092a91"
+    },
+    "app/src/main/java/ca/transitpocket/data/FeedUpdater.kt": {
+      "bytes": 6517,
+      "sha256": "228d4caafc9cfd86bcabc19e53ad4fbc3e3af1596846527e71fa4ae5c406865c"
+    },
+    "app/src/main/java/ca/transitpocket/data/GenerationStore.kt": {
+      "bytes": 9432,
+      "sha256": "2394f56a255630a5ccd7d8456e73c16817ee249cfc3a023541ba1928490bbc2d"
+    },
+    "app/src/main/java/ca/transitpocket/data/GtfsImporter.kt": {
+      "bytes": 15055,
+      "sha256": "2550b9c7d0cc61c363b64989af2c64ec2de7689942d8e3bfe9c16119f22ebd90"
+    },
+    "app/src/main/java/ca/transitpocket/data/SqlSchedule.kt": {
+      "bytes": 5053,
+      "sha256": "74bdcb3ca4a3c8b527239682faa35054c50d49e32461c795e22dfe03e4a93c92"
+    },
+    "app/src/main/java/ca/transitpocket/data/UserStore.kt": {
+      "bytes": 2179,
+      "sha256": "485288d90d2978f2d2acb4fd3c6b55dd3497f35a3865fa9667be30f85f16f192"
+    },
+    "app/src/main/java/ca/transitpocket/MainActivity.kt": {
+      "bytes": 26284,
+      "sha256": "2e96bc42c26f65fa91fb010cf5f0fda1c0b7a5b533228c45cb040189869bd2a3"
+    },
+    "app/src/main/java/ca/transitpocket/TransitApplication.kt": {
+      "bytes": 285,
+      "sha256": "088f454cf008fcb30ef03ae8573dad2caf0abb384bc4a491855c7bc746dd3cca"
+    },
+    "app/src/main/java/ca/transitpocket/TransitViewModel.kt": {
+      "bytes": 10104,
+      "sha256": "1e42464114b30ce77ede561af623942d48cc143863a914361af93679006126b3"
+    },
+    "app/src/main/res/values/styles.xml": {
+      "bytes": 303,
+      "sha256": "ff81eb772862973397986c4d877cab01c3cedc8a58b60e2712c39b24ed5f3f7f"
+    },
+    "build.gradle.kts": {
+      "bytes": 248,
+      "sha256": "73763663b32731b6e449f7143dcdb2c54e8c1801c09bab65062f770b555c0c0d"
+    },
+    "core/build.gradle.kts": {
+      "bytes": 509,
+      "sha256": "cbfa77f3f7e5af7a886cf0fe5afbd2f8677944a4f1cb510c124ae1694478571e"
+    },
+    "core/src/main/kotlin/ca/transitpocket/core/Csv.kt": {
+      "bytes": 3322,
+      "sha256": "7306283d5d8637d119589a16c8bc414181d307a816be9aaf1ee2478706dab550"
+    },
+    "core/src/main/kotlin/ca/transitpocket/core/LatestRequest.kt": {
+      "bytes": 723,
+      "sha256": "c9e948dc250e5ccaedec4be48e50cf93d794581c7881dc60823cc8188a2e2559"
+    },
+    "core/src/main/kotlin/ca/transitpocket/core/Schedule.kt": {
+      "bytes": 4979,
+      "sha256": "314d8e8e721fa56d94bfe248e54d175ea29dca8335a88aea3a010cb32d73d25b"
+    },
+    "core/src/test/kotlin/ca/transitpocket/core/ContractsTest.kt": {
+      "bytes": 7336,
+      "sha256": "b8807233ce758828fc8ea2e9a00d13d3e7c81ca9019a1c81fb7485eff2d9a3a0"
+    },
+    "data/CT_GTFS.zip": {
+      "bytes": 10039995,
+      "sha256": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e"
+    },
+    "data/database-manifest.json": {
+      "bytes": 1054,
+      "sha256": "13d690d56f7477de7661d1ee37c1108d7654ca80621643eae9150be649adf72a"
+    },
+    "data/departure-oracle.json": {
+      "bytes": 140893,
+      "sha256": "f4fcf75d5303522c15aeefac8d95375f6986131e9874605e8d9d61fe7cb50a78"
+    },
+    "data/LICENSE.txt": {
+      "bytes": 623,
+      "sha256": "1e1059f20e6d5f6d7bb9f2f2b4d0752b5d55ad9f7594b626f6329d60323f7740"
+    },
+    "data/schedule.sqlite.gz": {
+      "bytes": 16392296,
+      "sha256": "ef22b4f9edf31923b07b5e652f96568a75f230ab28a67c6b2ac10a3309c4b363"
+    },
+    "data/schema.sql": {
+      "bytes": 2122,
+      "sha256": "2438f04c2b728f05c18cc6ac0a331fd0bc98148b7ceb176e54d37232b744f487"
+    },
+    "data/source-manifest.json": {
+      "bytes": 7853,
+      "sha256": "7b1005640fadb35846e93ad78cbbeb43554782fa9a63eed30b0504f50ff92449"
+    },
+    "docs/ARCHITECTURE.md": {
+      "bytes": 5849,
+      "sha256": "ebd643d2d518191a5d6d77e95442db5c41f031e5050fe0069b8a2fe3bb03d067"
+    },
+    "docs/DATA_CONTRACT.md": {
+      "bytes": 4277,
+      "sha256": "4a832bf9a522753f264ed20f84943b7d61b816441a23947140d033057032e811"
+    },
+    "docs/INTERVIEW.md": {
+      "bytes": 9017,
+      "sha256": "63c167d65a3909ece4e3634e746758f7bb601d63badce861f4b136fc07dc3750"
+    },
+    "docs/job-source.json": {
+      "bytes": 1722,
+      "sha256": "8ade1094ce63be8f1234467c9b720eaf9861b66eedea4e3b3eefb10cd970c832"
+    },
+    "docs/projection-verification.json": {
+      "bytes": 716,
+      "sha256": "a5d3390a218d4b3eb21540f3a2c7304e5ca71df8da515244f5f4ee966dd36e9d"
+    },
+    "docs/publisher-catalogue.json": {
+      "bytes": 4096,
+      "sha256": "a72e15dffa22a32dc37fc5b9cd0d3fcb14988784cf912d0c475a6ee8a227a5e3"
+    },
+    "docs/recordings/native-walkthrough.mp4": {
+      "bytes": 2897508,
+      "sha256": "dfe39367e8f4311dd8638e1a9170c05ae664056c96a8b190cd31a30077fa9a96"
+    },
+    "docs/RUNBOOK.md": {
+      "bytes": 6420,
+      "sha256": "0131c7048ba398f31d54a31ab85a93a1023133dc55b324cbc953fcd2419da0d4"
+    },
+    "docs/screenshots/dark-board.png": {
+      "bytes": 189673,
+      "sha256": "a1580ccc9e134e2f5162ebb8ed0dbea9f325e5ede1170357766018bbafa2cf56"
+    },
+    "docs/screenshots/departure-board.png": {
+      "bytes": 191128,
+      "sha256": "c8ae15f99497c7b2b671edd6ac1cd986d8493c7b9a6dc3676821aec10f0ebb04"
+    },
+    "docs/screenshots/landscape-board.png": {
+      "bytes": 99271,
+      "sha256": "e76ac673c99a06514fc5788187d73e0dfb7344139ee8e0a59ccebcfdd23eec51"
+    },
+    "docs/screenshots/large-font-board.png": {
+      "bytes": 190490,
+      "sha256": "1e60f80dfa2a9f19805bd3397b570879bb76c2d5c1757573df88a177f93b6592"
+    },
+    "docs/screenshots/overnight-board.png": {
+      "bytes": 191288,
+      "sha256": "5bea5f7a636c14c639e5179484c29bc2af7e470083ae7f253774180b2b14d65a"
+    },
+    "docs/screenshots/overnight-trip.png": {
+      "bytes": 145586,
+      "sha256": "b833d70e1ee557754697add9602bd44a38869de7326e0994d718e795334701bf"
+    },
+    "docs/screenshots/restored-board.png": {
+      "bytes": 209811,
+      "sha256": "a19bade4e241ffb9c4742526353441581c5c8b9262b5a92e3d7257f85f69185c"
+    },
+    "docs/screenshots/schedule-data.png": {
+      "bytes": 166385,
+      "sha256": "40026fa774ef5e1a0f0ceb49f37b413d5e1dd8b5ef89f95c8de5288469f64862"
+    },
+    "docs/screenshots/stop-search.png": {
+      "bytes": 142622,
+      "sha256": "46864f07b38fe9298bc59cac54ce4cdc96c49ced61289424aa0c358f53941984"
+    },
+    "docs/screenshots/trip-stops.png": {
+      "bytes": 150342,
+      "sha256": "41289dc14ba184c454a896dd371aab4ae6582a90b8301ac401641099fd5e2984"
+    },
+    "docs/source-audit.json": {
+      "bytes": 7177,
+      "sha256": "546d32c297679c3e6f8bc83ffe829ee774aaa7b45d2391071c16be6d7a1484f2"
+    },
+    "docs/TOOLCHAIN.md": {
+      "bytes": 2691,
+      "sha256": "8598a5e0024a2b54723e9ba3549cb3ba8cc53e7c481c11ca523df26f4adb4f54"
+    },
+    "docs/validation/android-instrumentation.json": {
+      "bytes": 3567,
+      "sha256": "a8dce82bf319c4658d746946d69d5c7ea073a36b14d365264822f39e2d986a13"
+    },
+    "docs/validation/android-instrumentation.log": {
+      "bytes": 12840,
+      "sha256": "cd5bc0aa2adc9d5c8fa0560bc0ded6a1b9262310462ec09c1c7459a4c3140c2c"
+    },
+    "docs/validation/android-projection-verification.json": {
+      "bytes": 716,
+      "sha256": "68d9ec41dad0dc5a74ef7534288a2379827442d86113b91a52f3856741bb8d9f"
+    },
+    "docs/validation/bundled-query-verification.json": {
+      "bytes": 7253,
+      "sha256": "5dfa6f89ca581ad887f1170f93f3a2ed9f752344f313e3ad39bcce91945c4c36"
+    },
+    "docs/validation/core-tests.xml": {
+      "bytes": 2426,
+      "sha256": "ae1473ecd2b2cba2c4ca96dcf5a23340c4a11073a89017a08a9761ff4a9cbb52"
+    },
+    "docs/validation/kotlin-format.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/validation/live-publisher-check.json": {
+      "bytes": 504,
+      "sha256": "d9a572fd4910e901896c91c09324610b40f07abf977420f4a48d3c0bf288ced5"
+    },
+    "docs/validation/live-publisher-instrumentation.log": {
+      "bytes": 721,
+      "sha256": "08b1d3bcc5c0ce215e09811e3ff08c5852d9a36b5342e2384af323625fd0627c"
+    },
+    "docs/validation/native-import-verification.json": {
+      "bytes": 7368,
+      "sha256": "014a1fda25e42ec5f9a263f53185b8a0801cc31d87a163847a2d75157471be89"
+    },
+    "docs/validation/process-recovery.json": {
+      "bytes": 2525,
+      "sha256": "51236c3ba06810d9e9010179e06ada2ecdf7261ec5a513926f5cf7326f535f71"
+    },
+    "docs/validation/python-lint.log": {
+      "bytes": 46,
+      "sha256": "f89b5905d1ee7ee5fa75e6f76b46c3aebd944a531bb138a53c505a8f711e2fcd"
+    },
+    "docs/validation/python-tests.log": {
+      "bytes": 2397,
+      "sha256": "f5afe6bbfd613bb281d07a7155908d3ecb49b4cca96078ee77a6f7d3b53e2cf2"
+    },
+    "docs/validation/recording.json": {
+      "bytes": 825,
+      "sha256": "b098e852da40a4b4ddeaabcf22811e1fa32e8b0aa112646cbc808098b7dbd4e3"
+    },
+    "docs/validation/recovery-imported-crash.log": {
+      "bytes": 428,
+      "sha256": "14413d8f06893df366802a7e2ef87e954c56f98dc5e02fd10a2c8145e135c67c"
+    },
+    "docs/validation/recovery-imported-verify.log": {
+      "bytes": 758,
+      "sha256": "dfac9bc4c26970c8ee967390cc9c47d3d858db37b588273356392ff1d63861ed"
+    },
+    "docs/validation/recovery-imported.json": {
+      "bytes": 277,
+      "sha256": "d2b6875721da51d7c89c81dace74409227c04bd1c0fcf1a378b61f3e9521ec65"
+    },
+    "docs/validation/recovery-installed-crash.log": {
+      "bytes": 428,
+      "sha256": "14413d8f06893df366802a7e2ef87e954c56f98dc5e02fd10a2c8145e135c67c"
+    },
+    "docs/validation/recovery-installed-verify.log": {
+      "bytes": 758,
+      "sha256": "8f0fcd83b6a3b1469e29f85d200801f90bcd8fc407f6027fd2574d63c35fa98d"
+    },
+    "docs/validation/recovery-installed.json": {
+      "bytes": 278,
+      "sha256": "231d31cb08215e76d97b8f323dccca2cec4c47b12b3b3e00813ae47d5371f5aa"
+    },
+    "docs/validation/recovery-pointer-written-crash.log": {
+      "bytes": 428,
+      "sha256": "14413d8f06893df366802a7e2ef87e954c56f98dc5e02fd10a2c8145e135c67c"
+    },
+    "docs/validation/recovery-pointer-written-verify.log": {
+      "bytes": 758,
+      "sha256": "dd37889db7f7153f8d600a5e76abc123225d5f049bb12672271505b76deec822"
+    },
+    "docs/validation/recovery-pointer-written.json": {
+      "bytes": 284,
+      "sha256": "917eb739ea2bb93fc09d232bf3451e6df5531f804805995401a25c5baa9b679e"
+    },
+    "docs/validation/recovery-renamed-crash.log": {
+      "bytes": 428,
+      "sha256": "14413d8f06893df366802a7e2ef87e954c56f98dc5e02fd10a2c8145e135c67c"
+    },
+    "docs/validation/recovery-renamed-verify.log": {
+      "bytes": 758,
+      "sha256": "0affb898eb9c2289ab633048953f92e7175d17f6118fa2dd702b1ec0796340e6"
+    },
+    "docs/validation/recovery-renamed.json": {
+      "bytes": 276,
+      "sha256": "fea9c93592f3ea70a3b06bd75667300cedfb298351c5eb0c1e6760657c8cd3d8"
+    },
+    "docs/validation/restored-hierarchy.xml": {
+      "bytes": 17822,
+      "sha256": "143ce78bbd9108757f69a4e4e8a40808e2a3b763d9cb61756b6d63f87e3a5aa9"
+    },
+    "docs/validation/UiInstrumentedTest#searchSaveTripAndRecreationUseActualSchedule-instrumentation.json": {
+      "bytes": 3250,
+      "sha256": "3350b3e9d3a22b54e6e80935487ac19ab851e34839fa41b627e23fb36fc3cc5d"
+    },
+    "docs/validation/UiInstrumentedTest#searchSaveTripAndRecreationUseActualSchedule-instrumentation.log": {
+      "bytes": 760,
+      "sha256": "9b2e21a8acb99a3bb2974bc95d59929c9f9546d4844fcbc7bf9961f6f33ce6e6"
+    },
+    "docs/validation/user-process-restart.json": {
+      "bytes": 512,
+      "sha256": "a4cda3575ff3fa8136dd633eacd803dd138f702d3f861f85fbac334349fbb167"
+    },
+    "docs/VALIDATION.md": {
+      "bytes": 6016,
+      "sha256": "ce6af79b3bc9fd9181d6eac312f27c625e01ab9d3b113134a4fc2ee44a39b855"
+    },
+    "gradle/wrapper/gradle-wrapper.jar": {
+      "bytes": 43583,
+      "sha256": "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046"
+    },
+    "gradle/wrapper/gradle-wrapper.properties": {
+      "bytes": 338,
+      "sha256": "1bb6d43ff8af30abb0eaf03fe58f636ed9b37f758a748bf30a9cebd809639c9d"
+    },
+    "gradle.properties": {
+      "bytes": 186,
+      "sha256": "1c671f57b6da8919633baa8b012226e852c681ebbb8f6686a9dba10f6b05e908"
+    },
+    "gradlew": {
+      "bytes": 8762,
+      "sha256": "a3648413b47ef77af21d5ebc36c687c7d103aaef3e17f33de7d4f080a6f300a3"
+    },
+    "gradlew.bat": {
+      "bytes": 2966,
+      "sha256": "57931b17dd228e5c24dac90e815d0bf82477e831a4618dfab4136f5446b42a9f"
+    },
+    "LICENSE": {
+      "bytes": 1213,
+      "sha256": "685d281f104eff49c3378ddd2fa1e0195d46033be40eab7bf96a104984fe74ae"
+    },
+    "pyproject.toml": {
+      "bytes": 91,
+      "sha256": "776f9b37f7574af669b430461449b55737ee815acca70b276af4ddbe7b643762"
+    },
+    "README.md": {
+      "bytes": 5045,
+      "sha256": "70859b8ec41d2cfb1d0c46f7ce37dbc94c5fa40ca95b7263bb5d4b2f7a9f3009"
+    },
+    "requirements-dev.txt": {
+      "bytes": 14,
+      "sha256": "159d2bca5f080cc129187a0044abe59d0c73f0e94c2b0d1775aff7dcb27fd6dc"
+    },
+    "scripts/android_checks.py": {
+      "bytes": 8568,
+      "sha256": "a71c109fc780fec930fa89c23aa6bbe6a095fd33087e8377a3b5522ebfafe43c"
+    },
+    "scripts/bootstrap_gradle.py": {
+      "bytes": 1648,
+      "sha256": "5ded7d6a4f14da2088fde6456d44a8b8282f61b6fa58efb8a44d08f3f9ff4bd5"
+    },
+    "scripts/build_database.py": {
+      "bytes": 12852,
+      "sha256": "d43491f67e0c1ff1a6879cf73ec81b239ca03fe68f6483dcb88325d128d67253"
+    },
+    "scripts/evidence_manifest.py": {
+      "bytes": 3731,
+      "sha256": "91b2d8f8d995883b883748160896849821181d0d8589d1b0eb307348a3520da1"
+    },
+    "scripts/fetch_source.py": {
+      "bytes": 1786,
+      "sha256": "76271544c174e5dce91851f97ad2891e26424a28bd56aecdcb92be4f9fb9ddce"
+    },
+    "scripts/format_kotlin.py": {
+      "bytes": 1743,
+      "sha256": "ac4bbfcac3e359ee4d1b61d4cb2468d956ff9fca7c180165ae07fb3bbd037aa2"
+    },
+    "scripts/persistence_check.py": {
+      "bytes": 3742,
+      "sha256": "2849b872d5ee99fd12d26ac1f31e79d58fe67d143b12eaa70f58e5512f01adca"
+    },
+    "scripts/raw_feed_oracle.py": {
+      "bytes": 5416,
+      "sha256": "5defd8825a677053858c987bf8c2efb91b728c0d1cfa48bf2c79d5479b977087"
+    },
+    "scripts/record_ui.py": {
+      "bytes": 11153,
+      "sha256": "4f5fc1c97b07deb678600b23e9f8817a4cb7d3666a9f1a6f842df3e4f72b7ae5"
+    },
+    "scripts/recovery_checks.py": {
+      "bytes": 3458,
+      "sha256": "66866077d39304669e562ff0a1a46754136556c7d9d15b73d53620af4c15cee3"
+    },
+    "scripts/verify_projection.py": {
+      "bytes": 7315,
+      "sha256": "d5a216c3881bfad678058eb8027132cb47692889440626eab28401ab67de2adb"
+    },
+    "settings.gradle.kts": {
+      "bytes": 343,
+      "sha256": "c937e4f20dba9f6b9228d7025daf0bdb6118cedc284f7d7f1e71bc63d924dad3"
+    },
+    "tests/test_data_build.py": {
+      "bytes": 7377,
+      "sha256": "76f24dc48db5fa4486fd38e2a141598399b22ed8ce8d012342b1cdf5be20d159"
+    }
+  }
+}

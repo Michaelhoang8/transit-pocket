@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "checkpoint": "renamed",
+  "run_nonce": "4e9f8155cd494b12b45ead90993f9d72",
+  "accepted_source": "9999999999999999999999999999999999999999999999999999999999999999",
+  "fixture": "Explicit metadata mutation and process kill; no publisher revision claim"
+}

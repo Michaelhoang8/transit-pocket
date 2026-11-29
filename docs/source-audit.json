@@ -1,0 +1,299 @@
+{
+  "primary_key_duplicates": {
+    "stops": [],
+    "routes": [],
+    "trips": [],
+    "calendar": []
+  },
+  "foreign_key_orphans": {
+    "trip_route": 0,
+    "trip_service": 0,
+    "stop_time_trip": 0,
+    "stop_time_stop": 0
+  },
+  "stop_time_fields": {
+    "pickup_type": {
+      "0": 926872,
+      "1": 198
+    },
+    "drop_off_type": {
+      "0": 927070
+    },
+    "timepoint": {
+      "1": 158368,
+      "0": 768702
+    }
+  },
+  "calendar_exceptions": [
+    {
+      "service_id": "2026SE-1BUSWK-Weekday-03",
+      "date": "20261111",
+      "exception_type": "2"
+    },
+    {
+      "service_id": "2026SE-1BUSWK-Weekday-03-0000100",
+      "date": "20261111",
+      "exception_type": "2"
+    },
+    {
+      "service_id": "2026SE-1BUSWK-Weekday-03-1111000",
+      "date": "20261111",
+      "exception_type": "2"
+    },
+    {
+      "service_id": "2026SE-1BUSSA-Saturday-03",
+      "date": "20261111",
+      "exception_type": "1"
+    },
+    {
+      "service_id": "2026SE-1LRTWK-Weekday-00",
+      "date": "20261111",
+      "exception_type": "2"
+    },
+    {
+      "service_id": "2026SE-1LRTSA-Saturday-00",
+      "date": "20261024",
+      "exception_type": "2"
+    },
+    {
+      "service_id": "2026SE-1LRTSA-Saturday-00",
+      "date": "20261111",
+      "exception_type": "1"
+    },
+    {
+      "service_id": "2026SE-1LRTSU-Sunday-00",
+      "date": "20261025",
+      "exception_type": "2"
+    }
+  ],
+  "stop_location_types": {
+    "0": 6213
+  },
+  "unserved_stops": 0,
+  "trip_without_stop_times": 0,
+  "sample_central_stops": [
+    {
+      "stop_id": "3845",
+      "stop_code": "3845",
+      "stop_name": "Brentwood LRT Station",
+      "stop_desc": "",
+      "stop_lat": "  51.086763",
+      "stop_lon": "-114.132446",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "3847",
+      "stop_code": "3847",
+      "stop_name": "Brentwood LRT Station",
+      "stop_desc": "",
+      "stop_lat": "  51.086423",
+      "stop_lon": "-114.132167",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "4934",
+      "stop_code": "4934",
+      "stop_name": "NB Brentwood CTrain Station",
+      "stop_desc": "",
+      "stop_lat": "  51.086846",
+      "stop_lon": "-114.131247",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "5251",
+      "stop_code": "5251",
+      "stop_name": "City Hall LRT Station (NB Macleod TR @ 7 AV SE)",
+      "stop_desc": "",
+      "stop_lat": "  51.046471",
+      "stop_lon": "-114.057949",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "5778",
+      "stop_code": "5778",
+      "stop_name": "NB Charleswood DR @ Brentwood BV NW",
+      "stop_desc": "",
+      "stop_lat": "  51.084923",
+      "stop_lon": "-114.122749",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "5940",
+      "stop_code": "5940",
+      "stop_name": "SB 31 ST NW @ S. of Brentwood Station",
+      "stop_desc": "",
+      "stop_lat": "  51.083940",
+      "stop_lon": "-114.129467",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6605",
+      "stop_code": "6605",
+      "stop_name": "NB Brisebois DR @ Brentwood BV NW",
+      "stop_desc": "",
+      "stop_lat": "  51.091534",
+      "stop_lon": "-114.130422",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6748",
+      "stop_code": "6748",
+      "stop_name": "Brentwood LRT Station",
+      "stop_desc": "",
+      "stop_lat": "  51.086668",
+      "stop_lon": "-114.132227",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6750",
+      "stop_code": "6750",
+      "stop_name": "Brentwood LRT Station NB",
+      "stop_desc": "",
+      "stop_lat": "  51.086768",
+      "stop_lon": "-114.132688",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6751",
+      "stop_code": "6751",
+      "stop_name": "Brentwood LRT Station NB",
+      "stop_desc": "",
+      "stop_lat": "  51.086682",
+      "stop_lon": "-114.132479",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6752",
+      "stop_code": "6752",
+      "stop_name": "Brentwood LRT Station",
+      "stop_desc": "",
+      "stop_lat": "  51.086952",
+      "stop_lon": "-114.132834",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6758",
+      "stop_code": "6758",
+      "stop_name": "NB Brentwood RD @ Brentwood Co-Op",
+      "stop_desc": "",
+      "stop_lat": "  51.087514",
+      "stop_lon": "-114.131401",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6759",
+      "stop_code": "6759",
+      "stop_name": "WB Brentwood RD @ Brentwood Co-Op Gas",
+      "stop_desc": "",
+      "stop_lat": "  51.087024",
+      "stop_lon": "-114.130659",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6763",
+      "stop_code": "6763",
+      "stop_name": "SB Brentwood RD @ Brentwood Co-Op NW",
+      "stop_desc": "",
+      "stop_lat": "  51.086807",
+      "stop_lon": "-114.130601",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6815",
+      "stop_code": "6815",
+      "stop_name": "SB Brentwood CTrain Station",
+      "stop_desc": "",
+      "stop_lat": "  51.086692",
+      "stop_lon": "-114.131393",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6822",
+      "stop_code": "6822",
+      "stop_name": "WB City Hall/Bow Valley College (Free Fare Zone)",
+      "stop_desc": "",
+      "stop_lat": "  51.046354",
+      "stop_lon": "-114.056720",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6831",
+      "stop_code": "6831",
+      "stop_name": "EB City Hall/Bow Valley College (Free Fare Zone)",
+      "stop_desc": "",
+      "stop_lat": "  51.046255",
+      "stop_lon": "-114.056726",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6833",
+      "stop_code": "6833",
+      "stop_name": "Brentwood LRT Station NB",
+      "stop_desc": "",
+      "stop_lat": "  51.086845",
+      "stop_lon": "-114.132869",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6846",
+      "stop_code": "6846",
+      "stop_name": "Brentwood LRT Station NB",
+      "stop_desc": "",
+      "stop_lat": "  51.086522",
+      "stop_lon": "-114.132082",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    },
+    {
+      "stop_id": "6864",
+      "stop_code": "6864",
+      "stop_name": "Brentwood LRT Station EB",
+      "stop_desc": "",
+      "stop_lat": "  51.087094",
+      "stop_lon": "-114.133125",
+      "zone_id": "",
+      "stop_url": "",
+      "location_type": "0"
+    }
+  ],
+  "sequence_duplicates": 0,
+  "time_regression_rows": [],
+  "time_regression_count": 0
+}

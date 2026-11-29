@@ -1,0 +1,12 @@
+Calgary Transit schedule data
+
+Publisher: The City of Calgary
+Dataset: https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Scheduling-Data/npk7-z3bj
+Terms: https://data.calgary.ca/stories/s/u45n-7awa/
+
+Contains information licensed under the Open Government Licence – City of Calgary.
+
+The publisher's licence governs the original data and derived database. It permits
+reuse, adaptation and distribution subject to its terms and attribution. The
+project's software licence does not replace the data licence. No City endorsement,
+official app status, live vehicle observations or accuracy guarantee is implied.

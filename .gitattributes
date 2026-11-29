@@ -1,0 +1,10 @@
+* text=auto eol=lf
+data/CT_GTFS.zip binary
+data/*.json -text
+docs/publisher-catalogue.json -text
+*.png binary
+*.mp4 binary
+*.db binary
+*.gz binary
+*.jar binary
+gradlew.bat -text

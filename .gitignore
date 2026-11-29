@@ -1,0 +1,12 @@
+.runtime/
+.gradle/
+**/build/
+local.properties
+__pycache__/
+*.hprof
+.idea/
+*.iml
+*.keystore
+*.jks
+.venv/
+.ruff_cache/
