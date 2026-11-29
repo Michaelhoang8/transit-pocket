@@ -1,5 +1,5 @@
 {
-  "recorded_at_utc": "2026-11-29T07:47:57.918073+00:00",
+  "recorded_at_utc": "2026-11-29T07:51:11.859640+00:00",
   "android_tests": 19,
   "core_jvm_tests": 15,
   "app_apk_sha256": "e8cad75a56ec92a983012adddb7e20043483cd2dbac3bd06a0881525aeb54f4c",
@@ -11,8 +11,8 @@
       "sha256": "edd0d61feb5b739b5752e293ec3939719dba1b59a7886a07b09088f807ddf28d"
     },
     ".github/workflows/verify.yml": {
-      "bytes": 2462,
-      "sha256": "8dfc448ddbef646cfdd09c3f8ae55bc0e02cf254f81295c16aa46d30ba0be6d6"
+      "bytes": 2562,
+      "sha256": "972bdf275049c5f336466e61665ce35e151b5e12a9f5e88284c2b49e23744f6d"
     },
     ".gitignore": {
       "bytes": 117,
