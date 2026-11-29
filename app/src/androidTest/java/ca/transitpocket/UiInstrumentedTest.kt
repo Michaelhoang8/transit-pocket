@@ -29,7 +29,7 @@ class UiInstrumentedTest {
         compose.waitUntil(40000) { vm().state.value.info != null && !vm().state.value.loading }
     }
 
-    private fun prepare(instant: String = "2026-11-11T15:00:00Z") {
+    private fun prepare(instant: String = "2026-11-11T14:00:00Z") {
         ready()
         compose.runOnUiThread {
             vm().preview(Instant.parse(instant))
@@ -39,8 +39,10 @@ class UiInstrumentedTest {
             !vm().state.value.loading &&
                 vm().state.value.stop?.id == "6822" &&
                 vm().state.value.preview == Instant.parse(instant) &&
+                vm().state.value.at == Instant.parse(instant) &&
                 vm().state.value.departures.isNotEmpty()
         }
+        compose.waitForIdle()
     }
 
     private fun capture(name: String) {
@@ -82,6 +84,7 @@ class UiInstrumentedTest {
             compose.onNodeWithContentDescription("Save stop").performClick()
         compose.waitUntil(10000) { vm().state.value.saved.any { it.id == "6822" } }
         compose.onNodeWithText("HISTORICAL PREVIEW").assertIsDisplayed()
+        compose.onNodeWithText("Wed 11 Nov \u00b7 08:00 ABT").assertIsDisplayed()
         capture("departure-board.png")
         val first = vm().state.value.departures.first()
         compose.onAllNodesWithText(first.row.headsign).onFirst().performClick()
@@ -110,8 +113,11 @@ class UiInstrumentedTest {
 
     @Test
     fun overnightServiceShowsTheActualNextDate() {
-        prepare("2026-11-12T06:55:00Z")
-        compose.onAllNodesWithText("12 Nov").onFirst().assertExists()
+        prepare("2026-11-12T05:55:00Z")
+        compose.waitUntil(10000) {
+            compose.onAllNodesWithText("12 Nov").fetchSemanticsNodes().isNotEmpty()
+        }
+        compose.onAllNodesWithText("12 Nov").onFirst().assertIsDisplayed()
         capture("overnight-board.png")
         val first = vm().state.value.departures.first()
         compose.onAllNodesWithText(first.row.headsign).onFirst().performClick()

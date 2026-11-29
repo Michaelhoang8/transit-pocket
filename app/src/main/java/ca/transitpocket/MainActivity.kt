@@ -202,9 +202,7 @@ private fun Board(state: BoardState, vm: TransitViewModel, search: () -> Unit, m
             }
             if (state.at != java.time.Instant.EPOCH)
                 Text(
-                    state.at
-                        .atZone(ServiceTime.zone)
-                        .format(DateTimeFormatter.ofPattern("EEE d MMM · HH:mm z")),
+                    ServiceTime.clockLabel(state.at),
                     fontSize = 14.sp,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -285,7 +283,7 @@ private fun Board(state: BoardState, vm: TransitViewModel, search: () -> Unit, m
                 }
             }
             if (!state.loading && stop != null && state.departures.isEmpty()) {
-                val day = state.at.atZone(ServiceTime.zone).toLocalDate()
+                val day = ServiceTime.local(state.at).toLocalDate()
                 val expired =
                     state.info?.let { day < it.firstDay || day > it.lastDay.plusDays(1) } ?: false
                 Text(
@@ -305,7 +303,7 @@ private fun Board(state: BoardState, vm: TransitViewModel, search: () -> Unit, m
             state.departures,
             key = { "${it.serviceDate}/${it.row.tripId}/${it.row.sequence}" },
         ) { departure ->
-            DepartureRow(departure, state.at.atZone(ServiceTime.zone).toLocalDate()) {
+            DepartureRow(departure, ServiceTime.local(state.at).toLocalDate()) {
                 vm.openTrip(departure)
             }
         }
@@ -389,7 +387,7 @@ private fun DepartureRow(departure: Departure, boardDate: LocalDate, click: () -
 private fun DepartureTime(departure: Departure, boardDate: LocalDate) {
     Column(horizontalAlignment = Alignment.End) {
         Text(
-            departure.instant.atZone(ServiceTime.zone).format(DateTimeFormatter.ofPattern("HH:mm")),
+            ServiceTime.local(departure.instant).format(DateTimeFormatter.ofPattern("HH:mm")),
             fontSize = 29.sp,
             fontFamily = FontFamily.Monospace,
             letterSpacing = (-1.5).sp,
@@ -486,9 +484,7 @@ private fun TripSheet(departure: Departure, stops: List<TripStop>, close: () -> 
                     val instant = ServiceTime.instant(departure.serviceDate, row.seconds)
                     Column(Modifier.widthIn(min = 80.dp).padding(end = 12.dp)) {
                         Text(
-                            instant
-                                .atZone(ServiceTime.zone)
-                                .format(DateTimeFormatter.ofPattern("HH:mm")),
+                            ServiceTime.local(instant).format(DateTimeFormatter.ofPattern("HH:mm")),
                             fontSize = 21.sp,
                             fontFamily = FontFamily.Monospace,
                         )
@@ -583,7 +579,7 @@ private fun DataScreen(state: BoardState, vm: TransitViewModel, modifier: Modifi
         OutlinedButton(
             onClick = {
                 val date =
-                    state.preview?.atZone(ServiceTime.zone)?.toLocalDate()
+                    state.preview?.let { ServiceTime.local(it).toLocalDate() }
                         ?: LocalDate.of(2026, 11, 11)
                 DatePickerDialog(
                         context,
@@ -592,10 +588,10 @@ private fun DataScreen(state: BoardState, vm: TransitViewModel, modifier: Modifi
                                     context,
                                     { _, hour, minute ->
                                         vm.preview(
-                                            LocalDate.of(year, month + 1, day)
-                                                .atTime(hour, minute)
-                                                .atZone(ServiceTime.zone)
-                                                .toInstant()
+                                            ServiceTime.fromLocal(
+                                                LocalDate.of(year, month + 1, day)
+                                                    .atTime(hour, minute)
+                                            )
                                         )
                                     },
                                     8,

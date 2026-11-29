@@ -1,406 +1,410 @@
 {
   "cases": 66,
-  "departures_compared": 454,
+  "departures_compared": 463,
   "passed": true,
+  "timezone_rules": {
+    "iana_version": "2026f",
+    "tzif_sha256": "b5e3d3820009abc262c82a3ebfa9261dd12fc210f77322ef121067b040866587"
+  },
   "measurements": [
     {
       "case": 0,
       "stop_id": "6822",
-      "nanoseconds": 1136700,
+      "nanoseconds": 1034400,
       "returned": 0
     },
     {
       "case": 1,
       "stop_id": "6831",
-      "nanoseconds": 609000,
+      "nanoseconds": 561600,
       "returned": 0
     },
     {
       "case": 2,
       "stop_id": "4934",
-      "nanoseconds": 328900,
+      "nanoseconds": 348000,
       "returned": 0
     },
     {
       "case": 3,
       "stop_id": "6815",
-      "nanoseconds": 363000,
+      "nanoseconds": 330800,
       "returned": 0
     },
     {
       "case": 4,
       "stop_id": "5251",
-      "nanoseconds": 855700,
+      "nanoseconds": 251300,
       "returned": 0
     },
     {
       "case": 5,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 323500,
+      "nanoseconds": 161400,
       "returned": 0
     },
     {
       "case": 6,
       "stop_id": "6822",
-      "nanoseconds": 1230400,
+      "nanoseconds": 990000,
       "returned": 12
     },
     {
       "case": 7,
       "stop_id": "6831",
-      "nanoseconds": 1291700,
+      "nanoseconds": 970000,
       "returned": 12
     },
     {
       "case": 8,
       "stop_id": "4934",
-      "nanoseconds": 650000,
+      "nanoseconds": 556100,
       "returned": 12
     },
     {
       "case": 9,
       "stop_id": "6815",
-      "nanoseconds": 644700,
+      "nanoseconds": 551600,
       "returned": 12
     },
     {
       "case": 10,
       "stop_id": "5251",
-      "nanoseconds": 462700,
+      "nanoseconds": 321700,
       "returned": 12
     },
     {
       "case": 11,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 270600,
+      "nanoseconds": 167600,
       "returned": 0
     },
     {
       "case": 12,
       "stop_id": "6822",
-      "nanoseconds": 1230100,
+      "nanoseconds": 904000,
       "returned": 12
     },
     {
       "case": 13,
       "stop_id": "6831",
-      "nanoseconds": 1707400,
+      "nanoseconds": 1073600,
       "returned": 12
     },
     {
       "case": 14,
       "stop_id": "4934",
-      "nanoseconds": 1199000,
+      "nanoseconds": 772800,
       "returned": 12
     },
     {
       "case": 15,
       "stop_id": "6815",
-      "nanoseconds": 1202700,
+      "nanoseconds": 742000,
       "returned": 12
     },
     {
       "case": 16,
       "stop_id": "5251",
-      "nanoseconds": 633800,
+      "nanoseconds": 374300,
       "returned": 12
     },
     {
       "case": 17,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 343600,
+      "nanoseconds": 175900,
       "returned": 0
     },
     {
       "case": 18,
       "stop_id": "6822",
-      "nanoseconds": 1129200,
+      "nanoseconds": 778100,
       "returned": 12
     },
     {
       "case": 19,
       "stop_id": "6831",
-      "nanoseconds": 1279500,
+      "nanoseconds": 522200,
       "returned": 12
     },
     {
       "case": 20,
       "stop_id": "4934",
-      "nanoseconds": 415500,
-      "returned": 9
+      "nanoseconds": 816000,
+      "returned": 12
     },
     {
       "case": 21,
       "stop_id": "6815",
-      "nanoseconds": 546700,
-      "returned": 8
+      "nanoseconds": 426800,
+      "returned": 12
     },
     {
       "case": 22,
       "stop_id": "5251",
-      "nanoseconds": 340600,
+      "nanoseconds": 216500,
       "returned": 0
     },
     {
       "case": 23,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 364700,
+      "nanoseconds": 196900,
       "returned": 0
     },
     {
       "case": 24,
       "stop_id": "6822",
-      "nanoseconds": 1363800,
+      "nanoseconds": 753700,
       "returned": 12
     },
     {
       "case": 25,
       "stop_id": "6831",
-      "nanoseconds": 468800,
+      "nanoseconds": 673500,
       "returned": 12
     },
     {
       "case": 26,
       "stop_id": "4934",
-      "nanoseconds": 435400,
+      "nanoseconds": 395600,
       "returned": 12
     },
     {
       "case": 27,
       "stop_id": "6815",
-      "nanoseconds": 340800,
-      "returned": 10
+      "nanoseconds": 487900,
+      "returned": 12
     },
     {
       "case": 28,
       "stop_id": "5251",
-      "nanoseconds": 182600,
+      "nanoseconds": 183400,
       "returned": 0
     },
     {
       "case": 29,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 159300,
+      "nanoseconds": 286700,
       "returned": 0
     },
     {
       "case": 30,
       "stop_id": "6822",
-      "nanoseconds": 636200,
+      "nanoseconds": 822200,
       "returned": 12
     },
     {
       "case": 31,
       "stop_id": "6831",
-      "nanoseconds": 490100,
+      "nanoseconds": 666300,
       "returned": 12
     },
     {
       "case": 32,
       "stop_id": "4934",
-      "nanoseconds": 369700,
+      "nanoseconds": 587200,
       "returned": 12
     },
     {
       "case": 33,
       "stop_id": "6815",
-      "nanoseconds": 489500,
+      "nanoseconds": 511200,
       "returned": 12
     },
     {
       "case": 34,
       "stop_id": "5251",
-      "nanoseconds": 261000,
+      "nanoseconds": 207100,
       "returned": 0
     },
     {
       "case": 35,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 194400,
+      "nanoseconds": 169300,
       "returned": 0
     },
     {
       "case": 36,
       "stop_id": "6822",
-      "nanoseconds": 1052400,
+      "nanoseconds": 1011800,
       "returned": 12
     },
     {
       "case": 37,
       "stop_id": "6831",
-      "nanoseconds": 1542700,
+      "nanoseconds": 1174000,
       "returned": 12
     },
     {
       "case": 38,
       "stop_id": "4934",
-      "nanoseconds": 725800,
+      "nanoseconds": 795100,
       "returned": 12
     },
     {
       "case": 39,
       "stop_id": "6815",
-      "nanoseconds": 570300,
+      "nanoseconds": 753100,
       "returned": 12
     },
     {
       "case": 40,
       "stop_id": "5251",
-      "nanoseconds": 338800,
+      "nanoseconds": 392300,
       "returned": 12
     },
     {
       "case": 41,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 218800,
+      "nanoseconds": 201600,
       "returned": 0
     },
     {
       "case": 42,
       "stop_id": "6822",
-      "nanoseconds": 1094800,
+      "nanoseconds": 909700,
       "returned": 12
     },
     {
       "case": 43,
       "stop_id": "6831",
-      "nanoseconds": 1084800,
+      "nanoseconds": 909600,
       "returned": 12
     },
     {
       "case": 44,
       "stop_id": "4934",
-      "nanoseconds": 574600,
+      "nanoseconds": 996800,
       "returned": 12
     },
     {
       "case": 45,
       "stop_id": "6815",
-      "nanoseconds": 540600,
+      "nanoseconds": 687400,
       "returned": 12
     },
     {
       "case": 46,
       "stop_id": "5251",
-      "nanoseconds": 300500,
+      "nanoseconds": 310600,
       "returned": 12
     },
     {
       "case": 47,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 197900,
+      "nanoseconds": 165100,
       "returned": 0
     },
     {
       "case": 48,
       "stop_id": "6822",
-      "nanoseconds": 655400,
+      "nanoseconds": 617400,
       "returned": 12
     },
     {
       "case": 49,
       "stop_id": "6831",
-      "nanoseconds": 567200,
+      "nanoseconds": 610500,
       "returned": 12
     },
     {
       "case": 50,
       "stop_id": "4934",
-      "nanoseconds": 421900,
+      "nanoseconds": 458500,
       "returned": 12
     },
     {
       "case": 51,
       "stop_id": "6815",
-      "nanoseconds": 405400,
+      "nanoseconds": 439000,
       "returned": 12
     },
     {
       "case": 52,
       "stop_id": "5251",
-      "nanoseconds": 236400,
+      "nanoseconds": 200900,
       "returned": 1
     },
     {
       "case": 53,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 195700,
+      "nanoseconds": 157600,
       "returned": 0
     },
     {
       "case": 54,
       "stop_id": "6822",
-      "nanoseconds": 365800,
+      "nanoseconds": 428900,
       "returned": 7
     },
     {
       "case": 55,
       "stop_id": "6831",
-      "nanoseconds": 390100,
+      "nanoseconds": 405700,
       "returned": 12
     },
     {
       "case": 56,
       "stop_id": "4934",
-      "nanoseconds": 312800,
+      "nanoseconds": 260500,
       "returned": 4
     },
     {
       "case": 57,
       "stop_id": "6815",
-      "nanoseconds": 283300,
+      "nanoseconds": 282500,
       "returned": 7
     },
     {
       "case": 58,
       "stop_id": "5251",
-      "nanoseconds": 163800,
+      "nanoseconds": 177000,
       "returned": 0
     },
     {
       "case": 59,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 159000,
+      "nanoseconds": 256700,
       "returned": 0
     },
     {
       "case": 60,
       "stop_id": "6822",
-      "nanoseconds": 556600,
+      "nanoseconds": 621600,
       "returned": 0
     },
     {
       "case": 61,
       "stop_id": "6831",
-      "nanoseconds": 509200,
+      "nanoseconds": 524100,
       "returned": 0
     },
     {
       "case": 62,
       "stop_id": "4934",
-      "nanoseconds": 323200,
+      "nanoseconds": 344000,
       "returned": 0
     },
     {
       "case": 63,
       "stop_id": "6815",
-      "nanoseconds": 329000,
+      "nanoseconds": 322800,
       "returned": 0
     },
     {
       "case": 64,
       "stop_id": "5251",
-      "nanoseconds": 238500,
+      "nanoseconds": 229100,
       "returned": 0
     },
     {
       "case": 65,
       "stop_id": "UNKNOWN",
-      "nanoseconds": 160200,
+      "nanoseconds": 179800,
       "returned": 0
     }
   ],
   "timing_scope": "66 sequential Android SQLite\/core queries on one acquired generation; no controlled cold-cache claim; comparison time excluded.",
-  "import_nanoseconds": 109799257900,
+  "import_nanoseconds": 112688060600,
   "database_sha256": "a8b5de3676f73bf546d71c76d7e09b1b839ec4e16314c1a48bfecf477ff827ac"
 }

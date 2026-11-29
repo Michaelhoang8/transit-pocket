@@ -33,6 +33,11 @@ the scheduled seconds. The timezone is `America/Edmonton`. This differs from
 assuming that every local day begins at an interchangeable midnight during DST
 transitions. Queries must also consider neighbouring service dates.
 
+The app's [Calgary clock policy](TIME_POLICY.md) follows Alberta's permanent
+UTC−06 rule after the last spring clock jump in March 2026, including on devices
+with obsolete timezone data. There is no November 2026 fallback. The independent
+Python oracle uses pinned official IANA data rather than the host timezone package.
+
 There are 23,402 source times at or beyond 24:00:00; the maximum is 26:42:00.
 Exactly 198 rows prohibit pickup. Of the full set, 768,702 are publisher-provided
 estimated timepoints and 158,368 are exact timepoints. Estimated entries need a
@@ -59,12 +64,13 @@ latency. `tests/test_data_build.py` uses a complete real trip and explicitly
 mutated copies to exercise malformed references, times, coordinates and inputs.
 
 `scripts/raw_feed_oracle.py` independently traverses the original CSV files and
-does not use the builder or database. Its 66 fixed query cases contain 454
-expected departure rows, including both occurrences of the repeated DST hour,
+does not use the builder or database. Its 66 fixed query cases compare 463 expected
+departures and cover the 2026 permanent-time boundary,
 overnight service, real holiday exceptions, replacement calendars, unknown
 stops and out-of-range dates. The six-hour window is lower-bound inclusive and
 upper-bound exclusive. Results sort by departure instant, trip ID, stop sequence
 and service date; the first twelve form the visible expectation.
+Separate historical clock fixtures exercise the actual repeated hour in 2025.
 
 Contains information licensed under the Open Government Licence – City of Calgary.
 See [data terms](../data/LICENSE.txt) and the [official dataset](https://data.calgary.ca/Transportation-Transit/Calgary-Transit-Scheduling-Data/npk7-z3bj).

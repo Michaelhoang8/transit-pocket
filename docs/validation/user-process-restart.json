@@ -1,9 +1,9 @@
 {
-  "verified_at_utc": "2026-11-29T07:45:35.711900+00:00",
+  "verified_at_utc": "2026-11-29T08:11:49.324253+00:00",
   "serial": "emulator-5580",
   "passed": true,
-  "old_pid": "5439",
-  "new_pid": "5506",
+  "old_pid": "6824",
+  "new_pid": "6868",
   "transient_hierarchy_attempts": [],
   "assertions": [
     "Old process absent after force-stop",

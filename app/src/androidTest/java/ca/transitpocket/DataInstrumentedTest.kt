@@ -9,6 +9,9 @@ import ca.transitpocket.core.*
 import ca.transitpocket.data.*
 import java.io.File
 import java.time.Instant
+import java.time.LocalDate
+import java.time.LocalDateTime
+import java.time.ZoneId
 import java.util.UUID
 import java.util.concurrent.CountDownLatch
 import kotlinx.coroutines.CancellationException
@@ -75,16 +78,63 @@ class DataInstrumentedTest {
                     .put("returned", actual.size)
             )
         }
-        assertEquals(454, count)
+        assertEquals(source.getInt("expected_departures"), count)
         return JSONObject()
             .put("cases", cases.length())
             .put("departures_compared", count)
             .put("passed", true)
+            .put("timezone_rules", source.getJSONObject("timezone_rules"))
             .put("measurements", measurements)
             .put(
                 "timing_scope",
                 "66 sequential Android SQLite/core queries on one acquired generation; no controlled cold-cache claim; comparison time excluded.",
             )
+    }
+
+    private fun clockOracle(): JSONObject {
+        val source =
+            assets.open("timezone/clock-oracle.json").bufferedReader().use {
+                JSONObject(it.readText())
+            }
+        val instants = source.getJSONArray("instant_cases")
+        for (i in 0 until instants.length()) {
+            val case = instants.getJSONObject(i)
+            val actual = ServiceTime.local(Instant.parse(case.getString("instant")))
+            assertEquals(LocalDateTime.parse(case.getString("local")), actual.toLocalDateTime())
+            assertEquals(case.getInt("offset_seconds"), actual.offset.totalSeconds)
+        }
+        val epochs = source.getJSONArray("epoch_cases")
+        for (i in 0 until epochs.length()) {
+            val case = epochs.getJSONObject(i)
+            assertEquals(
+                case.getLong("epoch_seconds"),
+                ServiceTime.epoch(LocalDate.parse(case.getString("service_date"))).epochSecond,
+            )
+        }
+        val previews = source.getJSONArray("preview_cases")
+        for (i in 0 until previews.length()) {
+            val case = previews.getJSONObject(i)
+            val actual = ServiceTime.fromLocal(LocalDateTime.parse(case.getString("local")))
+            assertEquals(case.getLong("expected_epoch_seconds"), actual.epochSecond)
+            assertEquals(
+                LocalDateTime.parse(case.getString("resolved_local")),
+                ServiceTime.local(actual).toLocalDateTime(),
+            )
+        }
+        val probe = Instant.parse("2026-11-11T14:00:00Z")
+        return JSONObject()
+            .put("passed", true)
+            .put("policy", ServiceTime.POLICY_VERSION)
+            .put("iana_version", source.getString("iana_version"))
+            .put("tzif_sha256", source.getString("tzif_sha256"))
+            .put("instant_cases", instants.length())
+            .put("epoch_cases", epochs.length())
+            .put("preview_cases", previews.length())
+            .put(
+                "platform_november_offset_seconds",
+                ZoneId.of("America/Edmonton").rules.getOffset(probe).totalSeconds,
+            )
+            .put("app_november_offset_seconds", ServiceTime.local(probe).offset.totalSeconds)
     }
 
     @Test
@@ -97,7 +147,7 @@ class DataInstrumentedTest {
                 assertEquals(6213, read.info.stops)
                 assertEquals(261, read.info.routes)
                 assertEquals(927070, read.info.departures)
-                val result = oracle(read)
+                val result = oracle(read).put("clock_policy", clockOracle())
                 File(target.getExternalFilesDir(null), "bundled-query-verification.json")
                     .writeText(result.toString(2))
             }

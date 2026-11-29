@@ -20,6 +20,6 @@ test_unsupported_archive_member_is_rejected (test_data_build.DataBuildTests.test
 test_unsupported_pickup_rule_is_rejected (test_data_build.DataBuildTests.test_unsupported_pickup_rule_is_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 20 tests in 1.948s
+Ran 20 tests in 1.770s
 
 OK

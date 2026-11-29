@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-11-29T07:44:18.021350+00:00",
+  "verified_at_utc": "2026-11-29T08:09:47.039803+00:00",
   "serial": "emulator-5580",
   "passed": true,
   "tests": 19,
@@ -45,8 +45,8 @@
   ],
   "instrumentation_returncode": 0,
   "execution_error": null,
-  "app_apk_sha256": "e8cad75a56ec92a983012adddb7e20043483cd2dbac3bd06a0881525aeb54f4c",
-  "test_apk_sha256": "104aa8fba93c41ea279fac3f136661eff1e8e5404295626e5e6e3cf60470a156",
+  "app_apk_sha256": "8014c049ae0ac9ed5a9925a3f8babf19a00354c3305691be81e65a5f8334a079",
+  "test_apk_sha256": "cb04718c90d5072525852535282050a2a230c9ad13772c026f8d14c62f24803c",
   "command": [
     "adb",
     "-s",
@@ -66,23 +66,23 @@
   ],
   "source_sha256": {
     "app/src/androidTest/java/ca/transitpocket/CrashRecoveryTest.kt": "30bf1c18054f81c537673f8e929116ed4936353cf7ca2216fd73b08d33df4387",
-    "app/src/androidTest/java/ca/transitpocket/DataInstrumentedTest.kt": "466745288d2716bd87b2264056acbdb1223272a8b634aec94b4db9371693af1b",
+    "app/src/androidTest/java/ca/transitpocket/DataInstrumentedTest.kt": "13691dad2598fa5e8eff2ee8fdc4fde2d43c7911a22dd9450c0405c1804d663d",
     "app/src/androidTest/java/ca/transitpocket/LivePublisherTest.kt": "e36ec39efc8659f45522e0ffe5da69cf67be0f2fc007b92951c9e5d017629891",
     "app/src/androidTest/java/ca/transitpocket/NetworkInstrumentedTest.kt": "7324b9d60e85fa3ceb892d4ba3f98fb96a9f29715ccb709ca4710e3e28ce41fe",
-    "app/src/androidTest/java/ca/transitpocket/UiInstrumentedTest.kt": "3b81be3c6bdc63467eb99203989965f77c76a4b623ff281ac7893c9608d9e976",
+    "app/src/androidTest/java/ca/transitpocket/UiInstrumentedTest.kt": "7e0134539c9357f6c0fcafffc2d55579c62bfd357e289005d2da58716ed58ac4",
     "app/src/main/AndroidManifest.xml": "8a2a5ec823dd5eec44d5366acab97f05135e45dca2f6460f7cb2dd9b7f092a91",
     "app/src/main/java/ca/transitpocket/data/FeedUpdater.kt": "228d4caafc9cfd86bcabc19e53ad4fbc3e3af1596846527e71fa4ae5c406865c",
     "app/src/main/java/ca/transitpocket/data/GenerationStore.kt": "2394f56a255630a5ccd7d8456e73c16817ee249cfc3a023541ba1928490bbc2d",
     "app/src/main/java/ca/transitpocket/data/GtfsImporter.kt": "2550b9c7d0cc61c363b64989af2c64ec2de7689942d8e3bfe9c16119f22ebd90",
     "app/src/main/java/ca/transitpocket/data/SqlSchedule.kt": "74bdcb3ca4a3c8b527239682faa35054c50d49e32461c795e22dfe03e4a93c92",
     "app/src/main/java/ca/transitpocket/data/UserStore.kt": "485288d90d2978f2d2acb4fd3c6b55dd3497f35a3865fa9667be30f85f16f192",
-    "app/src/main/java/ca/transitpocket/MainActivity.kt": "2e96bc42c26f65fa91fb010cf5f0fda1c0b7a5b533228c45cb040189869bd2a3",
+    "app/src/main/java/ca/transitpocket/MainActivity.kt": "da554d3c52ab9dc03953a1272331d4a85ebdea7c6b671ff2bf710374aec92157",
     "app/src/main/java/ca/transitpocket/TransitApplication.kt": "088f454cf008fcb30ef03ae8573dad2caf0abb384bc4a491855c7bc746dd3cca",
     "app/src/main/java/ca/transitpocket/TransitViewModel.kt": "1e42464114b30ce77ede561af623942d48cc143863a914361af93679006126b3",
     "app/src/main/res/values/styles.xml": "ff81eb772862973397986c4d877cab01c3cedc8a58b60e2712c39b24ed5f3f7f",
     "core/src/main/kotlin/ca/transitpocket/core/Csv.kt": "7306283d5d8637d119589a16c8bc414181d307a816be9aaf1ee2478706dab550",
     "core/src/main/kotlin/ca/transitpocket/core/LatestRequest.kt": "c9e948dc250e5ccaedec4be48e50cf93d794581c7881dc60823cc8188a2e2559",
-    "core/src/main/kotlin/ca/transitpocket/core/Schedule.kt": "314d8e8e721fa56d94bfe248e54d175ea29dca8335a88aea3a010cb32d73d25b",
-    "core/src/test/kotlin/ca/transitpocket/core/ContractsTest.kt": "b8807233ce758828fc8ea2e9a00d13d3e7c81ca9019a1c81fb7485eff2d9a3a0"
+    "core/src/main/kotlin/ca/transitpocket/core/Schedule.kt": "2eb41a5afdd1f8acd589ac50cd9df5287855f227137ead7b0301871b08575815",
+    "core/src/test/kotlin/ca/transitpocket/core/ContractsTest.kt": "ace5c28aadd6b168412ab0010523b6a4f51c2afbdff12168f21f29c2caa33aa0"
   }
 }

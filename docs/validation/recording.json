@@ -1,10 +1,10 @@
 {
-  "captured_at_utc": "2026-11-29T07:44:46.686581+00:00",
+  "captured_at_utc": "2026-11-29T08:11:42.403769+00:00",
   "serial": "emulator-5580",
   "file": "docs/recordings/native-walkthrough.mp4",
-  "sha256": "dfe39367e8f4311dd8638e1a9170c05ae664056c96a8b190cd31a30077fa9a96",
-  "run_id": "9ae7305ec60240198d94cf75d6da2bd3",
-  "owned_android_pid": "5053",
+  "sha256": "c2b0df7477fda197026661880b4fb48ee2d61d97e6cdfbab9c28e9537e37a5a4",
+  "run_id": "528a0989d00a48ae9bde94cd359c59d2",
+  "owned_android_pid": "6460",
   "recorder_time_limit_seconds": 180,
   "workflow_timeout_seconds": 120,
   "media": {
@@ -24,7 +24,7 @@
       }
     ],
     "format": {
-      "duration": "16.541967"
+      "duration": "17.287511"
     }
   },
   "scope": "Unedited native Android screenrecord of an automated Compose workflow; no HTML mockup or synthesized frames."

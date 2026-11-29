@@ -1,7 +1,7 @@
 {
   "passed": true,
   "checkpoint": "pointer-written",
-  "run_nonce": "4e9f8155cd494b12b45ead90993f9d72",
+  "run_nonce": "10f001168f4747bb97fef818228a36f5",
   "accepted_source": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
   "fixture": "Explicit metadata mutation and process kill; no publisher revision claim"
 }

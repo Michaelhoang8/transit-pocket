@@ -23,10 +23,11 @@ stop IDs remain separate even when their names match.
 
 The production default is current time. To inspect the retained October–December
 2026 schedule later, open **Schedule data → Choose preview date and time**. The
-board explicitly labels historical preview. Ambiguous local preview times use
-Java's earlier-offset policy; the board header displays the selected timezone
-abbreviation. The schedule calculations and oracle also test both repeated DST
-instants directly.
+board explicitly labels historical preview. Historical ambiguous local preview
+times use Java's earlier-offset policy. The header displays ABT for the retained
+November/December schedule, which has no fallback under Alberta's current rules.
+See the [clock policy](TIME_POLICY.md) for historical DST tests and the independent
+IANA reference.
 
 ## Reproduce data and correctness
 

@@ -4,7 +4,7 @@
 
 “Transit Pocket is an offline Android timetable app built with Kotlin, Jetpack Compose and MVVM. It uses real City of Calgary GTFS data: a downloaded ZIP of CSV files projected into SQLite.
 
-“The main challenge was correctness. Trips can run past midnight, holiday exceptions override weekly calendars, and daylight-saving changes affect the conversion to actual times. I separated those rules from the UI and compared results with an independent reader of the source feed.
+“The main challenge was correctness. Trips can run past midnight, holiday exceptions override weekly calendars, and a device can have outdated timezone rules. I separated those rules from the UI and compared results with an independent reader of the source feed.
 
 “Updates create immutable database generations so existing queries stay consistent. I also handled cancellation around the commit boundary: an interrupted update must report whether the new schedule was actually installed. Automated emulator tests exercise those failure cases. It is a scheduled-service browser, not live arrival prediction.”
 
@@ -22,7 +22,13 @@ Use this as an explanation to practise, not a substitute for understanding the c
 
 **Why is transit time handling harder than parsing HH:mm?**
 
-“A time such as 25:10 belongs to its original service date even though the passenger sees it after midnight. I represent it as elapsed seconds and search neighbouring service dates. Weekly service has a date range and weekday mask; a dated exception can add or remove service.” The GTFS conversion uses local noon in America/Edmonton, minus twelve elapsed hours, plus the scheduled seconds. That avoids treating DST days as interchangeable midnights. The default six-hour window includes its lower boundary and excludes its upper boundary; results sort deterministically before taking the first twelve. See [ServiceTime and DepartureQuery](../core/src/main/kotlin/ca/transitpocket/core/Schedule.kt) and the independent [raw-feed oracle](../scripts/raw_feed_oracle.py).
+“A time such as 25:10 belongs to its original service date even though the passenger sees it after midnight. I represent it as elapsed seconds and search neighbouring service dates. Weekly service has a date range and weekday mask; a dated exception can add or remove service.” Following the [GTFS time definition](https://gtfs.org/documentation/schedule/reference/#field-types), the conversion takes Calgary local noon, subtracts twelve elapsed hours, then adds the scheduled seconds. Historical DST days therefore need more care than adding seconds to midnight. The default six-hour window includes its lower boundary and excludes its upper boundary; results sort deterministically before taking the first twelve. See [ServiceTime and DepartureQuery](../core/src/main/kotlin/ca/transitpocket/core/Schedule.kt) and the independent [raw-feed oracle](../scripts/raw_feed_oracle.py).
+
+**What did CI reveal about time zones?**
+
+“Our initial tests assumed a November 2026 clock fallback. CI exposed that this assumption was obsolete, and older device timezone data could also shift the timetable by an hour. Alberta now stays at UTC−06; its last clock jump was March 8, 2026. I corrected the assumption and centralized the conversion policy.” The [Government of Alberta explanation](https://www.alberta.ca/albertas-new-time-system-abt) and [IANA 2026c release notes](https://data.iana.org/time-zones/tzdb-2026c/NEWS) establish the change.
+
+`ServiceTime` uses UTC−06 from `2026-03-08T09:00:00Z` onward and platform America/Edmonton rules for earlier history. Display, preview input, service-day epochs and query dates all use that adapter. The regressions distinguish the real November 2, 2025 fallback, the March 8, 2026 spring gap, and November 2026 with no repeated hour. Historical preview gaps move forward; ambiguous historical times choose the earlier offset. This is a versioned Calgary policy, not a replacement for every timezone or a promise that future legislation updates automatically. The spring cutoff describes the last offset change, not the later legal adoption date.
 
 **How did you make the queries efficient?**
 

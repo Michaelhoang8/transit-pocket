@@ -17,11 +17,15 @@ Both the bundled database and the database actually produced by Android pass.
 - [Bundled 66-query comparison](validation/bundled-query-verification.json)
 - [Android-imported 66-query comparison](validation/native-import-verification.json)
 
-The 66 fixed cases have 454 expected departures, independently obtained through
+The 66 fixed cases have 463 expected departures, independently obtained through
 raw-CSV calendar and stop-time traversal. They exercise holiday substitutions,
-replacement service, both instants in the repeated DST hour, unknown stops, dates
+replacement service, the absence of a November 2026 fallback, unknown stops, dates
 outside the feed and overnight service. All comparisons include trip identity,
-service date, sequence, timestamp, route, headsign and exact/estimated status.
+service date, sequence, timestamp, source hash, headsign and exact/estimated status.
+The bundled Android test also checks 32 independent IANA clock fixtures: 16
+instant/local-offset cases, 8 service-noon epochs and 8 local-preview resolutions.
+These include the genuine 2025 overlap and the March 2026 gap. Its report records
+both the device's obsolete November offset and the app's corrected UTC−06 result.
 
 Database byte layouts may differ across SQLite versions. The Android export has
 its own recorded hash; agreement means all projected source fields match, not that
@@ -32,7 +36,7 @@ Android and desktop SQLite must emit identical pages.
 | Layer | Checks | Evidence |
 | --- | --- | --- |
 | Python | 20 importer and source-contract tests | [Output](validation/python-tests.log) |
-| JVM | 15 tests for CSV bounds, time arithmetic, cancellation fencing and trip generation/boarding/date contracts | [JUnit results](validation/core-tests.xml), count bound in final manifest |
+| JVM | 17 tests for CSV bounds, current/historical time arithmetic, cancellation fencing and trip generation/boarding/date contracts | [JUnit results](validation/core-tests.xml), count bound in final manifest |
 | Android | 19 instrumentation tests: 10 data/update, 6 network-fixture, 3 native UI | [Full output](validation/android-instrumentation.log), [source/APK hashes](validation/android-instrumentation.json) |
 | Process recovery | Four deliberate process kills; each checked in a fresh instrumentation process | [Recovery record](validation/process-recovery.json) |
 | User persistence | Actual force-stop and relaunch; saved stop and labelled preview visible in a different PID | [Restart record](validation/user-process-restart.json) |
@@ -73,8 +77,7 @@ verification inspects the rendered text layout of the preview action at 200%.
 The [MP4](recordings/native-walkthrough.mp4) is an unedited native Android
 `screenrecord` of an automated Compose workflow, with no generated frames or HTML
 reconstruction. [Recording metadata](validation/recording.json) records its hash,
-codec, dimensions and duration: 16.542 seconds of H.264 video at 1080 × 2340.
-Screens use explicit historical preview rather
+codec, dimensions and duration. Screens use explicit historical preview rather
 than presenting retained timetable values as current live arrivals.
 
 ## Measurement and reproducibility limits

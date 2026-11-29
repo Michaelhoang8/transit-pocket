@@ -2,9 +2,13 @@
   "source_sha256": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
   "source": "Independent direct CSV traversal; no SQLite or implementation imports.",
   "timezone": "America/Edmonton",
+  "timezone_rules": {
+    "iana_version": "2026f",
+    "tzif_sha256": "b5e3d3820009abc262c82a3ebfa9261dd12fc210f77322ef121067b040866587"
+  },
   "epoch_rule": "Local noon converted to an instant, minus12 elapsed hours, plus scheduled seconds.",
   "query_cases": 66,
-  "expected_departures": 454,
+  "expected_departures": 463,
   "cases": [
     {
       "stop_id": "6822",
@@ -1264,7 +1268,7 @@
       "at_epoch_seconds": 1793514600,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 18,
+      "total_in_window": 30,
       "expected": [
         {
           "trip_id": "73888537",
@@ -1315,7 +1319,7 @@
           "trip_id": "73887368",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793531940,
+          "departure_epoch_seconds": 1793528340,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1324,7 +1328,7 @@
           "trip_id": "73887390",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793532420,
+          "departure_epoch_seconds": 1793528820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1333,7 +1337,7 @@
           "trip_id": "73887413",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533020,
+          "departure_epoch_seconds": 1793529420,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1342,7 +1346,7 @@
           "trip_id": "73887648",
           "sequence": 8,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533260,
+          "departure_epoch_seconds": 1793529660,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1351,7 +1355,7 @@
           "trip_id": "73887436",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533620,
+          "departure_epoch_seconds": 1793530020,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1360,7 +1364,7 @@
           "trip_id": "73887671",
           "sequence": 8,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533860,
+          "departure_epoch_seconds": 1793530260,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1369,7 +1373,7 @@
           "trip_id": "73887455",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534220,
+          "departure_epoch_seconds": 1793530620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1382,7 +1386,7 @@
       "at_epoch_seconds": 1793514600,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 14,
+      "total_in_window": 26,
       "expected": [
         {
           "trip_id": "73888687",
@@ -1500,7 +1504,7 @@
       "at_epoch_seconds": 1793514600,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 9,
+      "total_in_window": 15,
       "expected": [
         {
           "trip_id": "73888513",
@@ -1533,7 +1537,7 @@
           "trip_id": "73887368",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533200,
+          "departure_epoch_seconds": 1793529600,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1542,7 +1546,7 @@
           "trip_id": "73887390",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533680,
+          "departure_epoch_seconds": 1793530080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1551,7 +1555,7 @@
           "trip_id": "73887413",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534280,
+          "departure_epoch_seconds": 1793530680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1560,7 +1564,7 @@
           "trip_id": "73887436",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534880,
+          "departure_epoch_seconds": 1793531280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1569,7 +1573,7 @@
           "trip_id": "73887455",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535480,
+          "departure_epoch_seconds": 1793531880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1578,7 +1582,34 @@
           "trip_id": "73887478",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536080,
+          "departure_epoch_seconds": 1793532480,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887500",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533080,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887520",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533680,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887542",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1591,7 +1622,7 @@
       "at_epoch_seconds": 1793514600,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 8,
+      "total_in_window": 14,
       "expected": [
         {
           "trip_id": "73888731",
@@ -1642,7 +1673,7 @@
           "trip_id": "73887365",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534640,
+          "departure_epoch_seconds": 1793531040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1651,7 +1682,7 @@
           "trip_id": "73887391",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535240,
+          "departure_epoch_seconds": 1793531640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1660,7 +1691,43 @@
           "trip_id": "73887415",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535840,
+          "departure_epoch_seconds": 1793532240,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887437",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532840,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887456",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533440,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887479",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534040,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887501",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1691,13 +1758,13 @@
       "at_epoch_seconds": 1793518200,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 25,
+      "total_in_window": 37,
       "expected": [
         {
           "trip_id": "73887368",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793531940,
+          "departure_epoch_seconds": 1793528340,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1706,7 +1773,7 @@
           "trip_id": "73887390",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793532420,
+          "departure_epoch_seconds": 1793528820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1715,7 +1782,7 @@
           "trip_id": "73887413",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533020,
+          "departure_epoch_seconds": 1793529420,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1724,7 +1791,7 @@
           "trip_id": "73887648",
           "sequence": 8,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533260,
+          "departure_epoch_seconds": 1793529660,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1733,7 +1800,7 @@
           "trip_id": "73887436",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533620,
+          "departure_epoch_seconds": 1793530020,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1742,7 +1809,7 @@
           "trip_id": "73887671",
           "sequence": 8,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533860,
+          "departure_epoch_seconds": 1793530260,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1751,7 +1818,7 @@
           "trip_id": "73887455",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534220,
+          "departure_epoch_seconds": 1793530620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1760,7 +1827,7 @@
           "trip_id": "73887698",
           "sequence": 8,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534460,
+          "departure_epoch_seconds": 1793530860,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1769,7 +1836,7 @@
           "trip_id": "73887478",
           "sequence": 7,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534820,
+          "departure_epoch_seconds": 1793531220,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1778,7 +1845,7 @@
           "trip_id": "73887718",
           "sequence": 11,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535060,
+          "departure_epoch_seconds": 1793531460,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1787,7 +1854,7 @@
           "trip_id": "73887500",
           "sequence": 12,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535420,
+          "departure_epoch_seconds": 1793531820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1796,7 +1863,7 @@
           "trip_id": "73887748",
           "sequence": 11,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535660,
+          "departure_epoch_seconds": 1793532060,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -1809,7 +1876,7 @@
       "at_epoch_seconds": 1793518200,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 18,
+      "total_in_window": 30,
       "expected": [
         {
           "trip_id": "73888514",
@@ -1860,7 +1927,7 @@
           "trip_id": "73887365",
           "sequence": 14,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535960,
+          "departure_epoch_seconds": 1793532360,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1869,7 +1936,7 @@
           "trip_id": "73887645",
           "sequence": 12,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536380,
+          "departure_epoch_seconds": 1793532780,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -1878,7 +1945,7 @@
           "trip_id": "73887391",
           "sequence": 14,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536560,
+          "departure_epoch_seconds": 1793532960,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1887,7 +1954,7 @@
           "trip_id": "73887672",
           "sequence": 12,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536980,
+          "departure_epoch_seconds": 1793533380,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -1896,7 +1963,7 @@
           "trip_id": "73887415",
           "sequence": 14,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537160,
+          "departure_epoch_seconds": 1793533560,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1905,7 +1972,7 @@
           "trip_id": "73887699",
           "sequence": 12,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537580,
+          "departure_epoch_seconds": 1793533980,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -1914,7 +1981,7 @@
           "trip_id": "73887437",
           "sequence": 14,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537760,
+          "departure_epoch_seconds": 1793534160,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -1927,13 +1994,13 @@
       "at_epoch_seconds": 1793518200,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 12,
+      "total_in_window": 18,
       "expected": [
         {
           "trip_id": "73887368",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533200,
+          "departure_epoch_seconds": 1793529600,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1942,7 +2009,7 @@
           "trip_id": "73887390",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533680,
+          "departure_epoch_seconds": 1793530080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1951,7 +2018,7 @@
           "trip_id": "73887413",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534280,
+          "departure_epoch_seconds": 1793530680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1960,7 +2027,7 @@
           "trip_id": "73887436",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534880,
+          "departure_epoch_seconds": 1793531280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1969,7 +2036,7 @@
           "trip_id": "73887455",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535480,
+          "departure_epoch_seconds": 1793531880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1978,7 +2045,7 @@
           "trip_id": "73887478",
           "sequence": 16,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536080,
+          "departure_epoch_seconds": 1793532480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1987,7 +2054,7 @@
           "trip_id": "73887500",
           "sequence": 21,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536680,
+          "departure_epoch_seconds": 1793533080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -1996,7 +2063,7 @@
           "trip_id": "73887520",
           "sequence": 21,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537280,
+          "departure_epoch_seconds": 1793533680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2005,7 +2072,7 @@
           "trip_id": "73887542",
           "sequence": 21,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537880,
+          "departure_epoch_seconds": 1793534280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2014,7 +2081,7 @@
           "trip_id": "73887564",
           "sequence": 21,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538480,
+          "departure_epoch_seconds": 1793534880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2023,7 +2090,7 @@
           "trip_id": "73887583",
           "sequence": 21,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539080,
+          "departure_epoch_seconds": 1793535480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2032,7 +2099,7 @@
           "trip_id": "73887608",
           "sequence": 21,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539680,
+          "departure_epoch_seconds": 1793536080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2045,7 +2112,7 @@
       "at_epoch_seconds": 1793518200,
       "window_seconds": 21600,
       "limit": 12,
-      "total_in_window": 10,
+      "total_in_window": 16,
       "expected": [
         {
           "trip_id": "73888580",
@@ -2060,7 +2127,7 @@
           "trip_id": "73887365",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534640,
+          "departure_epoch_seconds": 1793531040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2069,7 +2136,7 @@
           "trip_id": "73887391",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535240,
+          "departure_epoch_seconds": 1793531640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2078,7 +2145,7 @@
           "trip_id": "73887415",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535840,
+          "departure_epoch_seconds": 1793532240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2087,7 +2154,7 @@
           "trip_id": "73887437",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536440,
+          "departure_epoch_seconds": 1793532840,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2096,7 +2163,7 @@
           "trip_id": "73887456",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537040,
+          "departure_epoch_seconds": 1793533440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2105,7 +2172,7 @@
           "trip_id": "73887479",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537640,
+          "departure_epoch_seconds": 1793534040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2114,422 +2181,13 @@
           "trip_id": "73887501",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538240,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887521",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538840,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887543",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539440,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        }
-      ]
-    },
-    {
-      "stop_id": "5251",
-      "at": "2026-11-01T01:30:00-06:00",
-      "at_epoch_seconds": 1793518200,
-      "window_seconds": 21600,
-      "limit": 12,
-      "total_in_window": 0,
-      "expected": []
-    },
-    {
-      "stop_id": "UNKNOWN",
-      "at": "2026-11-01T01:30:00-06:00",
-      "at_epoch_seconds": 1793518200,
-      "window_seconds": 21600,
-      "limit": 12,
-      "total_in_window": 0,
-      "expected": []
-    },
-    {
-      "stop_id": "6822",
-      "at": "2026-11-01T01:30:00-07:00",
-      "at_epoch_seconds": 1793521800,
-      "window_seconds": 21600,
-      "limit": 12,
-      "total_in_window": 37,
-      "expected": [
-        {
-          "trip_id": "73887368",
-          "sequence": 7,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793531940,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887390",
-          "sequence": 7,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793532420,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887413",
-          "sequence": 7,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533020,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887648",
-          "sequence": 8,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533260,
-          "route_id": "202-20786",
-          "headsign": "69 ST STATION",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887436",
-          "sequence": 7,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533620,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887671",
-          "sequence": 8,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533860,
-          "route_id": "202-20786",
-          "headsign": "69 ST STATION",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887455",
-          "sequence": 7,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534220,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887698",
-          "sequence": 8,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534460,
-          "route_id": "202-20786",
-          "headsign": "69 ST STATION",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887478",
-          "sequence": 7,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534820,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887718",
-          "sequence": 11,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535060,
-          "route_id": "202-20786",
-          "headsign": "69 ST STATION",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887500",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535420,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887748",
-          "sequence": 11,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535660,
-          "route_id": "202-20786",
-          "headsign": "69 ST STATION",
-          "timepoint": 1
-        }
-      ]
-    },
-    {
-      "stop_id": "6831",
-      "at": "2026-11-01T01:30:00-07:00",
-      "at_epoch_seconds": 1793521800,
-      "window_seconds": 21600,
-      "limit": 12,
-      "total_in_window": 25,
-      "expected": [
-        {
-          "trip_id": "73887365",
-          "sequence": 14,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535960,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887645",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536380,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887391",
-          "sequence": 14,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536560,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887672",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536980,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887415",
-          "sequence": 14,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537160,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887699",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537580,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887437",
-          "sequence": 14,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537760,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887719",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538180,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887456",
-          "sequence": 14,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538360,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887749",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538780,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887479",
-          "sequence": 14,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538960,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887775",
-          "sequence": 12,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539380,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        }
-      ]
-    },
-    {
-      "stop_id": "4934",
-      "at": "2026-11-01T01:30:00-07:00",
-      "at_epoch_seconds": 1793521800,
-      "window_seconds": 21600,
-      "limit": 12,
-      "total_in_window": 18,
-      "expected": [
-        {
-          "trip_id": "73887368",
-          "sequence": 16,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533200,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887390",
-          "sequence": 16,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793533680,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887413",
-          "sequence": 16,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534280,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887436",
-          "sequence": 16,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793534880,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887455",
-          "sequence": 16,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535480,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887478",
-          "sequence": 16,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536080,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887500",
-          "sequence": 21,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536680,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887520",
-          "sequence": 21,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537280,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887542",
-          "sequence": 21,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537880,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887564",
-          "sequence": 21,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538480,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887583",
-          "sequence": 21,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539080,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887608",
-          "sequence": 21,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539680,
-          "route_id": "201-20786",
-          "headsign": "TUSCANY",
-          "timepoint": 1
-        }
-      ]
-    },
-    {
-      "stop_id": "6815",
-      "at": "2026-11-01T01:30:00-07:00",
-      "at_epoch_seconds": 1793521800,
-      "window_seconds": 21600,
-      "limit": 12,
-      "total_in_window": 15,
-      "expected": [
-        {
-          "trip_id": "73887365",
-          "sequence": 4,
-          "service_date": "2026-11-01",
           "departure_epoch_seconds": 1793534640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
         },
         {
-          "trip_id": "73887391",
+          "trip_id": "73887521",
           "sequence": 4,
           "service_date": "2026-11-01",
           "departure_epoch_seconds": 1793535240,
@@ -2538,64 +2196,10 @@
           "timepoint": 1
         },
         {
-          "trip_id": "73887415",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793535840,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887437",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793536440,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887456",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537040,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887479",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793537640,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887501",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538240,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887521",
-          "sequence": 4,
-          "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793538840,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
           "trip_id": "73887543",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793539440,
+          "departure_epoch_seconds": 1793535840,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2604,7 +2208,7 @@
           "trip_id": "73887565",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793540040,
+          "departure_epoch_seconds": 1793536440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2613,7 +2217,488 @@
           "trip_id": "73887587",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793540640,
+          "departure_epoch_seconds": 1793537040,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        }
+      ]
+    },
+    {
+      "stop_id": "5251",
+      "at": "2026-11-01T01:30:00-06:00",
+      "at_epoch_seconds": 1793518200,
+      "window_seconds": 21600,
+      "limit": 12,
+      "total_in_window": 0,
+      "expected": []
+    },
+    {
+      "stop_id": "UNKNOWN",
+      "at": "2026-11-01T01:30:00-06:00",
+      "at_epoch_seconds": 1793518200,
+      "window_seconds": 21600,
+      "limit": 12,
+      "total_in_window": 0,
+      "expected": []
+    },
+    {
+      "stop_id": "6822",
+      "at": "2026-11-01T02:30:00-06:00",
+      "at_epoch_seconds": 1793521800,
+      "window_seconds": 21600,
+      "limit": 12,
+      "total_in_window": 49,
+      "expected": [
+        {
+          "trip_id": "73887368",
+          "sequence": 7,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793528340,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887390",
+          "sequence": 7,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793528820,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887413",
+          "sequence": 7,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793529420,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887648",
+          "sequence": 8,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793529660,
+          "route_id": "202-20786",
+          "headsign": "69 ST STATION",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887436",
+          "sequence": 7,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793530020,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887671",
+          "sequence": 8,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793530260,
+          "route_id": "202-20786",
+          "headsign": "69 ST STATION",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887455",
+          "sequence": 7,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793530620,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887698",
+          "sequence": 8,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793530860,
+          "route_id": "202-20786",
+          "headsign": "69 ST STATION",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887478",
+          "sequence": 7,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531220,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887718",
+          "sequence": 11,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531460,
+          "route_id": "202-20786",
+          "headsign": "69 ST STATION",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887500",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531820,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887748",
+          "sequence": 11,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532060,
+          "route_id": "202-20786",
+          "headsign": "69 ST STATION",
+          "timepoint": 1
+        }
+      ]
+    },
+    {
+      "stop_id": "6831",
+      "at": "2026-11-01T02:30:00-06:00",
+      "at_epoch_seconds": 1793521800,
+      "window_seconds": 21600,
+      "limit": 12,
+      "total_in_window": 37,
+      "expected": [
+        {
+          "trip_id": "73887365",
+          "sequence": 14,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532360,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887645",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532780,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887391",
+          "sequence": 14,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532960,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887672",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533380,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887415",
+          "sequence": 14,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533560,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887699",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533980,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887437",
+          "sequence": 14,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534160,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887719",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534580,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887456",
+          "sequence": 14,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534760,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887749",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793535180,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887479",
+          "sequence": 14,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793535360,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887775",
+          "sequence": 12,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793535780,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        }
+      ]
+    },
+    {
+      "stop_id": "4934",
+      "at": "2026-11-01T02:30:00-06:00",
+      "at_epoch_seconds": 1793521800,
+      "window_seconds": 21600,
+      "limit": 12,
+      "total_in_window": 24,
+      "expected": [
+        {
+          "trip_id": "73887368",
+          "sequence": 16,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793529600,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887390",
+          "sequence": 16,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793530080,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887413",
+          "sequence": 16,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793530680,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887436",
+          "sequence": 16,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531280,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887455",
+          "sequence": 16,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531880,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887478",
+          "sequence": 16,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532480,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887500",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533080,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887520",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533680,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887542",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534280,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887564",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534880,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887583",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793535480,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887608",
+          "sequence": 21,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793536080,
+          "route_id": "201-20786",
+          "headsign": "TUSCANY",
+          "timepoint": 1
+        }
+      ]
+    },
+    {
+      "stop_id": "6815",
+      "at": "2026-11-01T02:30:00-06:00",
+      "at_epoch_seconds": 1793521800,
+      "window_seconds": 21600,
+      "limit": 12,
+      "total_in_window": 21,
+      "expected": [
+        {
+          "trip_id": "73887365",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531040,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887391",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793531640,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887415",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532240,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887437",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793532840,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887456",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793533440,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887479",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534040,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887501",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793534640,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887521",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793535240,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887543",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793535840,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887565",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793536440,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887587",
+          "sequence": 4,
+          "service_date": "2026-11-01",
+          "departure_epoch_seconds": 1793537040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2622,7 +2707,7 @@
           "trip_id": "73887609",
           "sequence": 4,
           "service_date": "2026-11-01",
-          "departure_epoch_seconds": 1793541240,
+          "departure_epoch_seconds": 1793537640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2631,7 +2716,7 @@
     },
     {
       "stop_id": "5251",
-      "at": "2026-11-01T01:30:00-07:00",
+      "at": "2026-11-01T02:30:00-06:00",
       "at_epoch_seconds": 1793521800,
       "window_seconds": 21600,
       "limit": 12,
@@ -2640,7 +2725,7 @@
     },
     {
       "stop_id": "UNKNOWN",
-      "at": "2026-11-01T01:30:00-07:00",
+      "at": "2026-11-01T02:30:00-06:00",
       "at_epoch_seconds": 1793521800,
       "window_seconds": 21600,
       "limit": 12,
@@ -2649,8 +2734,8 @@
     },
     {
       "stop_id": "6822",
-      "at": "2026-11-11T09:00:00-07:00",
-      "at_epoch_seconds": 1794412800,
+      "at": "2026-11-11T09:00:00-06:00",
+      "at_epoch_seconds": 1794409200,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 72,
@@ -2659,7 +2744,7 @@
           "trip_id": "73888858",
           "sequence": 11,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794412860,
+          "departure_epoch_seconds": 1794409260,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -2668,7 +2753,7 @@
           "trip_id": "73888546",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413220,
+          "departure_epoch_seconds": 1794409620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2677,7 +2762,7 @@
           "trip_id": "73888884",
           "sequence": 11,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413460,
+          "departure_epoch_seconds": 1794409860,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -2686,7 +2771,7 @@
           "trip_id": "73888565",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413820,
+          "departure_epoch_seconds": 1794410220,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2695,7 +2780,7 @@
           "trip_id": "73888906",
           "sequence": 11,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414060,
+          "departure_epoch_seconds": 1794410460,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -2704,7 +2789,7 @@
           "trip_id": "73888588",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414420,
+          "departure_epoch_seconds": 1794410820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2713,7 +2798,7 @@
           "trip_id": "73888932",
           "sequence": 11,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414660,
+          "departure_epoch_seconds": 1794411060,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -2722,7 +2807,7 @@
           "trip_id": "73888610",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415020,
+          "departure_epoch_seconds": 1794411420,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2731,7 +2816,7 @@
           "trip_id": "73888958",
           "sequence": 11,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415260,
+          "departure_epoch_seconds": 1794411660,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -2740,7 +2825,7 @@
           "trip_id": "73888630",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415620,
+          "departure_epoch_seconds": 1794412020,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2749,7 +2834,7 @@
           "trip_id": "73888980",
           "sequence": 11,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415860,
+          "departure_epoch_seconds": 1794412260,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -2758,7 +2843,7 @@
           "trip_id": "73888652",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416220,
+          "departure_epoch_seconds": 1794412620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2767,8 +2852,8 @@
     },
     {
       "stop_id": "6831",
-      "at": "2026-11-11T09:00:00-07:00",
-      "at_epoch_seconds": 1794412800,
+      "at": "2026-11-11T09:00:00-06:00",
+      "at_epoch_seconds": 1794409200,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 72,
@@ -2777,7 +2862,7 @@
           "trip_id": "73889005",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794412980,
+          "departure_epoch_seconds": 1794409380,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -2786,7 +2871,7 @@
           "trip_id": "73888673",
           "sequence": 14,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413160,
+          "departure_epoch_seconds": 1794409560,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2795,7 +2880,7 @@
           "trip_id": "73888760",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413580,
+          "departure_epoch_seconds": 1794409980,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -2804,7 +2889,7 @@
           "trip_id": "73888695",
           "sequence": 14,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413760,
+          "departure_epoch_seconds": 1794410160,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2813,7 +2898,7 @@
           "trip_id": "73888782",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414180,
+          "departure_epoch_seconds": 1794410580,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -2822,7 +2907,7 @@
           "trip_id": "73888717",
           "sequence": 14,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414360,
+          "departure_epoch_seconds": 1794410760,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2831,7 +2916,7 @@
           "trip_id": "73888809",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414780,
+          "departure_epoch_seconds": 1794411180,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -2840,7 +2925,7 @@
           "trip_id": "73888738",
           "sequence": 14,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414960,
+          "departure_epoch_seconds": 1794411360,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2849,7 +2934,7 @@
           "trip_id": "73888831",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415380,
+          "departure_epoch_seconds": 1794411780,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -2858,7 +2943,7 @@
           "trip_id": "73888478",
           "sequence": 14,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415560,
+          "departure_epoch_seconds": 1794411960,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2867,7 +2952,7 @@
           "trip_id": "73888859",
           "sequence": 12,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415980,
+          "departure_epoch_seconds": 1794412380,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -2876,7 +2961,7 @@
           "trip_id": "73888501",
           "sequence": 14,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416160,
+          "departure_epoch_seconds": 1794412560,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -2885,8 +2970,8 @@
     },
     {
       "stop_id": "4934",
-      "at": "2026-11-11T09:00:00-07:00",
-      "at_epoch_seconds": 1794412800,
+      "at": "2026-11-11T09:00:00-06:00",
+      "at_epoch_seconds": 1794409200,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 36,
@@ -2895,7 +2980,7 @@
           "trip_id": "73888500",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413280,
+          "departure_epoch_seconds": 1794409680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2904,7 +2989,7 @@
           "trip_id": "73888520",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413880,
+          "departure_epoch_seconds": 1794410280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2913,7 +2998,7 @@
           "trip_id": "73888546",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414480,
+          "departure_epoch_seconds": 1794410880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2922,7 +3007,7 @@
           "trip_id": "73888565",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415080,
+          "departure_epoch_seconds": 1794411480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2931,7 +3016,7 @@
           "trip_id": "73888588",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415680,
+          "departure_epoch_seconds": 1794412080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2940,7 +3025,7 @@
           "trip_id": "73888610",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416280,
+          "departure_epoch_seconds": 1794412680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2949,7 +3034,7 @@
           "trip_id": "73888630",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416880,
+          "departure_epoch_seconds": 1794413280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2958,7 +3043,7 @@
           "trip_id": "73888652",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794417480,
+          "departure_epoch_seconds": 1794413880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2967,7 +3052,7 @@
           "trip_id": "73888674",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794418080,
+          "departure_epoch_seconds": 1794414480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2976,7 +3061,7 @@
           "trip_id": "73888696",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794418680,
+          "departure_epoch_seconds": 1794415080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2985,7 +3070,7 @@
           "trip_id": "73888718",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794419280,
+          "departure_epoch_seconds": 1794415680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -2994,7 +3079,7 @@
           "trip_id": "73888739",
           "sequence": 21,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794419880,
+          "departure_epoch_seconds": 1794416280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3003,8 +3088,8 @@
     },
     {
       "stop_id": "6815",
-      "at": "2026-11-11T09:00:00-07:00",
-      "at_epoch_seconds": 1794412800,
+      "at": "2026-11-11T09:00:00-06:00",
+      "at_epoch_seconds": 1794409200,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 36,
@@ -3013,7 +3098,7 @@
           "trip_id": "73888717",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413040,
+          "departure_epoch_seconds": 1794409440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3022,7 +3107,7 @@
           "trip_id": "73888738",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794413640,
+          "departure_epoch_seconds": 1794410040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3031,7 +3116,7 @@
           "trip_id": "73888478",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414240,
+          "departure_epoch_seconds": 1794410640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3040,7 +3125,7 @@
           "trip_id": "73888501",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414840,
+          "departure_epoch_seconds": 1794411240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3049,7 +3134,7 @@
           "trip_id": "73888521",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794415440,
+          "departure_epoch_seconds": 1794411840,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3058,7 +3143,7 @@
           "trip_id": "73888547",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416040,
+          "departure_epoch_seconds": 1794412440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3067,7 +3152,7 @@
           "trip_id": "73888566",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416640,
+          "departure_epoch_seconds": 1794413040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3076,7 +3161,7 @@
           "trip_id": "73888589",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794417240,
+          "departure_epoch_seconds": 1794413640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3085,7 +3170,7 @@
           "trip_id": "73888611",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794417840,
+          "departure_epoch_seconds": 1794414240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3094,7 +3179,7 @@
           "trip_id": "73888631",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794418440,
+          "departure_epoch_seconds": 1794414840,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3103,7 +3188,7 @@
           "trip_id": "73888653",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794419040,
+          "departure_epoch_seconds": 1794415440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3112,7 +3197,7 @@
           "trip_id": "73888675",
           "sequence": 4,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794419640,
+          "departure_epoch_seconds": 1794416040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3121,8 +3206,8 @@
     },
     {
       "stop_id": "5251",
-      "at": "2026-11-11T09:00:00-07:00",
-      "at_epoch_seconds": 1794412800,
+      "at": "2026-11-11T09:00:00-06:00",
+      "at_epoch_seconds": 1794409200,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 12,
@@ -3131,7 +3216,7 @@
           "trip_id": "75658520",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794414300,
+          "departure_epoch_seconds": 1794410700,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3140,7 +3225,7 @@
           "trip_id": "75658541",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794416100,
+          "departure_epoch_seconds": 1794412500,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3149,7 +3234,7 @@
           "trip_id": "75658499",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794418020,
+          "departure_epoch_seconds": 1794414420,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3158,7 +3243,7 @@
           "trip_id": "75658522",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794419880,
+          "departure_epoch_seconds": 1794416280,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3167,7 +3252,7 @@
           "trip_id": "75658543",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794421680,
+          "departure_epoch_seconds": 1794418080,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3176,7 +3261,7 @@
           "trip_id": "75658502",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794423480,
+          "departure_epoch_seconds": 1794419880,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3185,7 +3270,7 @@
           "trip_id": "75658524",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794425280,
+          "departure_epoch_seconds": 1794421680,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3194,7 +3279,7 @@
           "trip_id": "75658545",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794427080,
+          "departure_epoch_seconds": 1794423480,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3203,7 +3288,7 @@
           "trip_id": "75658500",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794428880,
+          "departure_epoch_seconds": 1794425280,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3212,7 +3297,7 @@
           "trip_id": "75658526",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794430680,
+          "departure_epoch_seconds": 1794427080,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3221,7 +3306,7 @@
           "trip_id": "75658548",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794432480,
+          "departure_epoch_seconds": 1794428880,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3230,7 +3315,7 @@
           "trip_id": "75658505",
           "sequence": 43,
           "service_date": "2026-11-11",
-          "departure_epoch_seconds": 1794434280,
+          "departure_epoch_seconds": 1794430680,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3239,8 +3324,8 @@
     },
     {
       "stop_id": "UNKNOWN",
-      "at": "2026-11-11T09:00:00-07:00",
-      "at_epoch_seconds": 1794412800,
+      "at": "2026-11-11T09:00:00-06:00",
+      "at_epoch_seconds": 1794409200,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -3248,8 +3333,8 @@
     },
     {
       "stop_id": "6822",
-      "at": "2026-11-29T09:00:00-07:00",
-      "at_epoch_seconds": 1795968000,
+      "at": "2026-11-29T09:00:00-06:00",
+      "at_epoch_seconds": 1795964400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 72,
@@ -3258,7 +3343,7 @@
           "trip_id": "73887752",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968060,
+          "departure_epoch_seconds": 1795964460,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3267,7 +3352,7 @@
           "trip_id": "73887440",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968420,
+          "departure_epoch_seconds": 1795964820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3276,7 +3361,7 @@
           "trip_id": "73887778",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968660,
+          "departure_epoch_seconds": 1795965060,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3285,7 +3370,7 @@
           "trip_id": "73887460",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969020,
+          "departure_epoch_seconds": 1795965420,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3294,7 +3379,7 @@
           "trip_id": "73887801",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969260,
+          "departure_epoch_seconds": 1795965660,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3303,7 +3388,7 @@
           "trip_id": "73887483",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969620,
+          "departure_epoch_seconds": 1795966020,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3312,7 +3397,7 @@
           "trip_id": "73887826",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969860,
+          "departure_epoch_seconds": 1795966260,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3321,7 +3406,7 @@
           "trip_id": "73887504",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970220,
+          "departure_epoch_seconds": 1795966620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3330,7 +3415,7 @@
           "trip_id": "73887852",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970460,
+          "departure_epoch_seconds": 1795966860,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3339,7 +3424,7 @@
           "trip_id": "73887524",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970820,
+          "departure_epoch_seconds": 1795967220,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3348,7 +3433,7 @@
           "trip_id": "73887874",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971060,
+          "departure_epoch_seconds": 1795967460,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3357,7 +3442,7 @@
           "trip_id": "73887546",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971420,
+          "departure_epoch_seconds": 1795967820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3366,8 +3451,8 @@
     },
     {
       "stop_id": "6831",
-      "at": "2026-11-29T09:00:00-07:00",
-      "at_epoch_seconds": 1795968000,
+      "at": "2026-11-29T09:00:00-06:00",
+      "at_epoch_seconds": 1795964400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 72,
@@ -3376,7 +3461,7 @@
           "trip_id": "73887899",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968180,
+          "departure_epoch_seconds": 1795964580,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -3385,7 +3470,7 @@
           "trip_id": "73887567",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968360,
+          "departure_epoch_seconds": 1795964760,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3394,7 +3479,7 @@
           "trip_id": "73887650",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968780,
+          "departure_epoch_seconds": 1795965180,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -3403,7 +3488,7 @@
           "trip_id": "73887589",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968960,
+          "departure_epoch_seconds": 1795965360,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3412,7 +3497,7 @@
           "trip_id": "73887676",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969380,
+          "departure_epoch_seconds": 1795965780,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -3421,7 +3506,7 @@
           "trip_id": "73887612",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969560,
+          "departure_epoch_seconds": 1795965960,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3430,7 +3515,7 @@
           "trip_id": "73887703",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969980,
+          "departure_epoch_seconds": 1795966380,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -3439,7 +3524,7 @@
           "trip_id": "73887632",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970160,
+          "departure_epoch_seconds": 1795966560,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3448,7 +3533,7 @@
           "trip_id": "73887723",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970580,
+          "departure_epoch_seconds": 1795966980,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -3457,7 +3542,7 @@
           "trip_id": "73887372",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970760,
+          "departure_epoch_seconds": 1795967160,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3466,7 +3551,7 @@
           "trip_id": "73887753",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971180,
+          "departure_epoch_seconds": 1795967580,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -3475,7 +3560,7 @@
           "trip_id": "73887395",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971360,
+          "departure_epoch_seconds": 1795967760,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3484,8 +3569,8 @@
     },
     {
       "stop_id": "4934",
-      "at": "2026-11-29T09:00:00-07:00",
-      "at_epoch_seconds": 1795968000,
+      "at": "2026-11-29T09:00:00-06:00",
+      "at_epoch_seconds": 1795964400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 36,
@@ -3494,7 +3579,7 @@
           "trip_id": "73887394",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968480,
+          "departure_epoch_seconds": 1795964880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3503,7 +3588,7 @@
           "trip_id": "73887414",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969080,
+          "departure_epoch_seconds": 1795965480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3512,7 +3597,7 @@
           "trip_id": "73887440",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969680,
+          "departure_epoch_seconds": 1795966080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3521,7 +3606,7 @@
           "trip_id": "73887460",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970280,
+          "departure_epoch_seconds": 1795966680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3530,7 +3615,7 @@
           "trip_id": "73887483",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970880,
+          "departure_epoch_seconds": 1795967280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3539,7 +3624,7 @@
           "trip_id": "73887504",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971480,
+          "departure_epoch_seconds": 1795967880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3548,7 +3633,7 @@
           "trip_id": "73887524",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795972080,
+          "departure_epoch_seconds": 1795968480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3557,7 +3642,7 @@
           "trip_id": "73887546",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795972680,
+          "departure_epoch_seconds": 1795969080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3566,7 +3651,7 @@
           "trip_id": "73887569",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795973280,
+          "departure_epoch_seconds": 1795969680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3575,7 +3660,7 @@
           "trip_id": "73887590",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795973880,
+          "departure_epoch_seconds": 1795970280,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3584,7 +3669,7 @@
           "trip_id": "73887613",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795974480,
+          "departure_epoch_seconds": 1795970880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3593,7 +3678,7 @@
           "trip_id": "73887633",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795975080,
+          "departure_epoch_seconds": 1795971480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3602,8 +3687,8 @@
     },
     {
       "stop_id": "6815",
-      "at": "2026-11-29T09:00:00-07:00",
-      "at_epoch_seconds": 1795968000,
+      "at": "2026-11-29T09:00:00-06:00",
+      "at_epoch_seconds": 1795964400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 36,
@@ -3612,7 +3697,7 @@
           "trip_id": "73887612",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968240,
+          "departure_epoch_seconds": 1795964640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3621,7 +3706,7 @@
           "trip_id": "73887632",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795968840,
+          "departure_epoch_seconds": 1795965240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3630,7 +3715,7 @@
           "trip_id": "73887372",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969440,
+          "departure_epoch_seconds": 1795965840,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3639,7 +3724,7 @@
           "trip_id": "73887395",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970040,
+          "departure_epoch_seconds": 1795966440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3648,7 +3733,7 @@
           "trip_id": "73887418",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795970640,
+          "departure_epoch_seconds": 1795967040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3657,7 +3742,7 @@
           "trip_id": "73887441",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971240,
+          "departure_epoch_seconds": 1795967640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3666,7 +3751,7 @@
           "trip_id": "73887457",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971840,
+          "departure_epoch_seconds": 1795968240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3675,7 +3760,7 @@
           "trip_id": "73887484",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795972440,
+          "departure_epoch_seconds": 1795968840,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3684,7 +3769,7 @@
           "trip_id": "73887505",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795973040,
+          "departure_epoch_seconds": 1795969440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3693,7 +3778,7 @@
           "trip_id": "73887525",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795973640,
+          "departure_epoch_seconds": 1795970040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3702,7 +3787,7 @@
           "trip_id": "73887547",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795974240,
+          "departure_epoch_seconds": 1795970640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3711,7 +3796,7 @@
           "trip_id": "73887570",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795974840,
+          "departure_epoch_seconds": 1795971240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -3720,8 +3805,8 @@
     },
     {
       "stop_id": "5251",
-      "at": "2026-11-29T09:00:00-07:00",
-      "at_epoch_seconds": 1795968000,
+      "at": "2026-11-29T09:00:00-06:00",
+      "at_epoch_seconds": 1795964400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 12,
@@ -3730,7 +3815,7 @@
           "trip_id": "75663084",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795969500,
+          "departure_epoch_seconds": 1795965900,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3739,7 +3824,7 @@
           "trip_id": "75663101",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795971300,
+          "departure_epoch_seconds": 1795967700,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3748,7 +3833,7 @@
           "trip_id": "75665529",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795973220,
+          "departure_epoch_seconds": 1795969620,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3757,7 +3842,7 @@
           "trip_id": "75663083",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795975080,
+          "departure_epoch_seconds": 1795971480,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3766,7 +3851,7 @@
           "trip_id": "75663104",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795976880,
+          "departure_epoch_seconds": 1795973280,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3775,7 +3860,7 @@
           "trip_id": "75665531",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795978680,
+          "departure_epoch_seconds": 1795975080,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3784,7 +3869,7 @@
           "trip_id": "75663085",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795980480,
+          "departure_epoch_seconds": 1795976880,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3793,7 +3878,7 @@
           "trip_id": "75663102",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795982280,
+          "departure_epoch_seconds": 1795978680,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3802,7 +3887,7 @@
           "trip_id": "75665532",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795984080,
+          "departure_epoch_seconds": 1795980480,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3811,7 +3896,7 @@
           "trip_id": "75663089",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795985880,
+          "departure_epoch_seconds": 1795982280,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3820,7 +3905,7 @@
           "trip_id": "75663108",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795987680,
+          "departure_epoch_seconds": 1795984080,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3829,7 +3914,7 @@
           "trip_id": "75665536",
           "sequence": 43,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1795989480,
+          "departure_epoch_seconds": 1795985880,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -3838,8 +3923,8 @@
     },
     {
       "stop_id": "UNKNOWN",
-      "at": "2026-11-29T09:00:00-07:00",
-      "at_epoch_seconds": 1795968000,
+      "at": "2026-11-29T09:00:00-06:00",
+      "at_epoch_seconds": 1795964400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -3847,8 +3932,8 @@
     },
     {
       "stop_id": "6822",
-      "at": "2026-11-30T00:20:00-07:00",
-      "at_epoch_seconds": 1796023200,
+      "at": "2026-11-30T00:20:00-06:00",
+      "at_epoch_seconds": 1796019600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 46,
@@ -3857,7 +3942,7 @@
           "trip_id": "73887890",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796023260,
+          "departure_epoch_seconds": 1796019660,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3866,7 +3951,7 @@
           "trip_id": "73887431",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796023920,
+          "departure_epoch_seconds": 1796020320,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3875,7 +3960,7 @@
           "trip_id": "73887916",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796024160,
+          "departure_epoch_seconds": 1796020560,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3884,7 +3969,7 @@
           "trip_id": "73887473",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796024820,
+          "departure_epoch_seconds": 1796021220,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3893,7 +3978,7 @@
           "trip_id": "73887693",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025060,
+          "departure_epoch_seconds": 1796021460,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3902,7 +3987,7 @@
           "trip_id": "73887742",
           "sequence": 11,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025960,
+          "departure_epoch_seconds": 1796022360,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3911,7 +3996,7 @@
           "trip_id": "73886744",
           "sequence": 6,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796036280,
+          "departure_epoch_seconds": 1796032680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3920,7 +4005,7 @@
           "trip_id": "73886488",
           "sequence": 8,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796036640,
+          "departure_epoch_seconds": 1796033040,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3929,7 +4014,7 @@
           "trip_id": "73886746",
           "sequence": 6,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796036820,
+          "departure_epoch_seconds": 1796033220,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3938,7 +4023,7 @@
           "trip_id": "73886489",
           "sequence": 8,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796037300,
+          "departure_epoch_seconds": 1796033700,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -3947,7 +4032,7 @@
           "trip_id": "73886750",
           "sequence": 6,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796037720,
+          "departure_epoch_seconds": 1796034120,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3956,7 +4041,7 @@
           "trip_id": "73885940",
           "sequence": 12,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796038020,
+          "departure_epoch_seconds": 1796034420,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -3965,8 +4050,8 @@
     },
     {
       "stop_id": "6831",
-      "at": "2026-11-30T00:20:00-07:00",
-      "at_epoch_seconds": 1796023200,
+      "at": "2026-11-30T00:20:00-06:00",
+      "at_epoch_seconds": 1796019600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 35,
@@ -3975,13 +4060,85 @@
           "trip_id": "73887559",
           "sequence": 14,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796023260,
+          "departure_epoch_seconds": 1796019660,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
         },
         {
           "trip_id": "73887769",
+          "sequence": 12,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796019960,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887581",
+          "sequence": 14,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796020560,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887817",
+          "sequence": 12,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796020860,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887603",
+          "sequence": 14,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796021460,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887844",
+          "sequence": 12,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796021760,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887625",
+          "sequence": 14,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796022360,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887891",
+          "sequence": 12,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796022660,
+          "route_id": "202-20786",
+          "headsign": "SADDLETOWNE",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887386",
+          "sequence": 14,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796023260,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887917",
           "sequence": 12,
           "service_date": "2026-11-29",
           "departure_epoch_seconds": 1796023560,
@@ -3990,7 +4147,7 @@
           "timepoint": 1
         },
         {
-          "trip_id": "73887581",
+          "trip_id": "73887409",
           "sequence": 14,
           "service_date": "2026-11-29",
           "departure_epoch_seconds": 1796024160,
@@ -3999,82 +4156,10 @@
           "timepoint": 1
         },
         {
-          "trip_id": "73887817",
-          "sequence": 12,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796024460,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887603",
-          "sequence": 14,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025060,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887844",
-          "sequence": 12,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025360,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887625",
-          "sequence": 14,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025960,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887891",
-          "sequence": 12,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796026260,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887386",
-          "sequence": 14,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796026860,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887917",
-          "sequence": 12,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796027160,
-          "route_id": "202-20786",
-          "headsign": "SADDLETOWNE",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887409",
-          "sequence": 14,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796027760,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
           "trip_id": "73887694",
           "sequence": 12,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796028060,
+          "departure_epoch_seconds": 1796024460,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4083,8 +4168,8 @@
     },
     {
       "stop_id": "4934",
-      "at": "2026-11-30T00:20:00-07:00",
-      "at_epoch_seconds": 1796023200,
+      "at": "2026-11-30T00:20:00-06:00",
+      "at_epoch_seconds": 1796019600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 22,
@@ -4093,7 +4178,7 @@
           "trip_id": "73887385",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796023380,
+          "departure_epoch_seconds": 1796019780,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4102,7 +4187,7 @@
           "trip_id": "73887408",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796024280,
+          "departure_epoch_seconds": 1796020680,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4111,7 +4196,7 @@
           "trip_id": "73887431",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025180,
+          "departure_epoch_seconds": 1796021580,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4120,7 +4205,7 @@
           "trip_id": "73887473",
           "sequence": 21,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796026080,
+          "departure_epoch_seconds": 1796022480,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4129,7 +4214,7 @@
           "trip_id": "73886744",
           "sequence": 15,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796037480,
+          "departure_epoch_seconds": 1796033880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4138,7 +4223,7 @@
           "trip_id": "73886746",
           "sequence": 15,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796038020,
+          "departure_epoch_seconds": 1796034420,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4147,7 +4232,7 @@
           "trip_id": "73886750",
           "sequence": 15,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796038920,
+          "departure_epoch_seconds": 1796035320,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4156,7 +4241,7 @@
           "trip_id": "73885940",
           "sequence": 21,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796039220,
+          "departure_epoch_seconds": 1796035620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4165,7 +4250,7 @@
           "trip_id": "73885941",
           "sequence": 21,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796039760,
+          "departure_epoch_seconds": 1796036160,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4174,7 +4259,7 @@
           "trip_id": "73885942",
           "sequence": 21,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796040360,
+          "departure_epoch_seconds": 1796036760,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4183,7 +4268,7 @@
           "trip_id": "73886748",
           "sequence": 21,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796040720,
+          "departure_epoch_seconds": 1796037120,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4192,7 +4277,7 @@
           "trip_id": "73885943",
           "sequence": 21,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796040960,
+          "departure_epoch_seconds": 1796037360,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4201,8 +4286,8 @@
     },
     {
       "stop_id": "6815",
-      "at": "2026-11-30T00:20:00-07:00",
-      "at_epoch_seconds": 1796023200,
+      "at": "2026-11-30T00:20:00-06:00",
+      "at_epoch_seconds": 1796019600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 21,
@@ -4211,13 +4296,49 @@
           "trip_id": "73887603",
           "sequence": 4,
           "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796023740,
+          "departure_epoch_seconds": 1796020140,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
         },
         {
           "trip_id": "73887625",
+          "sequence": 4,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796021040,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887386",
+          "sequence": 4,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796021940,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887409",
+          "sequence": 4,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796022840,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887432",
+          "sequence": 4,
+          "service_date": "2026-11-29",
+          "departure_epoch_seconds": 1796023740,
+          "route_id": "201-20786",
+          "headsign": "SOMERSET-BRIDLEWOOD",
+          "timepoint": 1
+        },
+        {
+          "trip_id": "73887474",
           "sequence": 4,
           "service_date": "2026-11-29",
           "departure_epoch_seconds": 1796024640,
@@ -4226,46 +4347,10 @@
           "timepoint": 1
         },
         {
-          "trip_id": "73887386",
-          "sequence": 4,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796025540,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887409",
-          "sequence": 4,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796026440,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887432",
-          "sequence": 4,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796027340,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
-          "trip_id": "73887474",
-          "sequence": 4,
-          "service_date": "2026-11-29",
-          "departure_epoch_seconds": 1796028240,
-          "route_id": "201-20786",
-          "headsign": "SOMERSET-BRIDLEWOOD",
-          "timepoint": 1
-        },
-        {
           "trip_id": "73886079",
           "sequence": 4,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796038920,
+          "departure_epoch_seconds": 1796035320,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4274,7 +4359,7 @@
           "trip_id": "73886080",
           "sequence": 4,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796039400,
+          "departure_epoch_seconds": 1796035800,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4283,7 +4368,7 @@
           "trip_id": "73886725",
           "sequence": 4,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796040420,
+          "departure_epoch_seconds": 1796036820,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4292,7 +4377,7 @@
           "trip_id": "73886082",
           "sequence": 4,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796040720,
+          "departure_epoch_seconds": 1796037120,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4301,7 +4386,7 @@
           "trip_id": "73886083",
           "sequence": 4,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796041320,
+          "departure_epoch_seconds": 1796037720,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4310,7 +4395,7 @@
           "trip_id": "73886084",
           "sequence": 4,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796041920,
+          "departure_epoch_seconds": 1796038320,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4319,8 +4404,8 @@
     },
     {
       "stop_id": "5251",
-      "at": "2026-11-30T00:20:00-07:00",
-      "at_epoch_seconds": 1796023200,
+      "at": "2026-11-30T00:20:00-06:00",
+      "at_epoch_seconds": 1796019600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 1,
@@ -4329,7 +4414,7 @@
           "trip_id": "75677291",
           "sequence": 43,
           "service_date": "2026-11-30",
-          "departure_epoch_seconds": 1796044680,
+          "departure_epoch_seconds": 1796041080,
           "route_id": "10-20800",
           "headsign": "CITY HALL",
           "timepoint": 0
@@ -4338,8 +4423,8 @@
     },
     {
       "stop_id": "UNKNOWN",
-      "at": "2026-11-30T00:20:00-07:00",
-      "at_epoch_seconds": 1796023200,
+      "at": "2026-11-30T00:20:00-06:00",
+      "at_epoch_seconds": 1796019600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4347,8 +4432,8 @@
     },
     {
       "stop_id": "6822",
-      "at": "2026-12-21T00:10:00-07:00",
-      "at_epoch_seconds": 1797837000,
+      "at": "2026-12-21T00:10:00-06:00",
+      "at_epoch_seconds": 1797833400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 7,
@@ -4357,7 +4442,7 @@
           "trip_id": "73887408",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837420,
+          "departure_epoch_seconds": 1797833820,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4366,7 +4451,7 @@
           "trip_id": "73887890",
           "sequence": 11,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837660,
+          "departure_epoch_seconds": 1797834060,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -4375,7 +4460,7 @@
           "trip_id": "73887431",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797838320,
+          "departure_epoch_seconds": 1797834720,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4384,7 +4469,7 @@
           "trip_id": "73887916",
           "sequence": 11,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797838560,
+          "departure_epoch_seconds": 1797834960,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -4393,7 +4478,7 @@
           "trip_id": "73887473",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839220,
+          "departure_epoch_seconds": 1797835620,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4402,7 +4487,7 @@
           "trip_id": "73887693",
           "sequence": 11,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839460,
+          "departure_epoch_seconds": 1797835860,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -4411,7 +4496,7 @@
           "trip_id": "73887742",
           "sequence": 11,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797840360,
+          "departure_epoch_seconds": 1797836760,
           "route_id": "202-20786",
           "headsign": "69 ST STATION",
           "timepoint": 1
@@ -4420,8 +4505,8 @@
     },
     {
       "stop_id": "6831",
-      "at": "2026-12-21T00:10:00-07:00",
-      "at_epoch_seconds": 1797837000,
+      "at": "2026-12-21T00:10:00-06:00",
+      "at_epoch_seconds": 1797833400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 16,
@@ -4430,7 +4515,7 @@
           "trip_id": "73887741",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837060,
+          "departure_epoch_seconds": 1797833460,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4439,7 +4524,7 @@
           "trip_id": "73887559",
           "sequence": 14,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837660,
+          "departure_epoch_seconds": 1797834060,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4448,7 +4533,7 @@
           "trip_id": "73887769",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837960,
+          "departure_epoch_seconds": 1797834360,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4457,7 +4542,7 @@
           "trip_id": "73887581",
           "sequence": 14,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797838560,
+          "departure_epoch_seconds": 1797834960,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4466,7 +4551,7 @@
           "trip_id": "73887817",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797838860,
+          "departure_epoch_seconds": 1797835260,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4475,7 +4560,7 @@
           "trip_id": "73887603",
           "sequence": 14,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839460,
+          "departure_epoch_seconds": 1797835860,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4484,7 +4569,7 @@
           "trip_id": "73887844",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839760,
+          "departure_epoch_seconds": 1797836160,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4493,7 +4578,7 @@
           "trip_id": "73887625",
           "sequence": 14,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797840360,
+          "departure_epoch_seconds": 1797836760,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4502,7 +4587,7 @@
           "trip_id": "73887891",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797840660,
+          "departure_epoch_seconds": 1797837060,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4511,7 +4596,7 @@
           "trip_id": "73887386",
           "sequence": 14,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797841260,
+          "departure_epoch_seconds": 1797837660,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4520,7 +4605,7 @@
           "trip_id": "73887917",
           "sequence": 12,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797841560,
+          "departure_epoch_seconds": 1797837960,
           "route_id": "202-20786",
           "headsign": "SADDLETOWNE",
           "timepoint": 1
@@ -4529,7 +4614,7 @@
           "trip_id": "73887409",
           "sequence": 14,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797842160,
+          "departure_epoch_seconds": 1797838560,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4538,8 +4623,8 @@
     },
     {
       "stop_id": "4934",
-      "at": "2026-12-21T00:10:00-07:00",
-      "at_epoch_seconds": 1797837000,
+      "at": "2026-12-21T00:10:00-06:00",
+      "at_epoch_seconds": 1797833400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 4,
@@ -4548,7 +4633,7 @@
           "trip_id": "73887385",
           "sequence": 21,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837780,
+          "departure_epoch_seconds": 1797834180,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4557,7 +4642,7 @@
           "trip_id": "73887408",
           "sequence": 21,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797838680,
+          "departure_epoch_seconds": 1797835080,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4566,7 +4651,7 @@
           "trip_id": "73887431",
           "sequence": 21,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839580,
+          "departure_epoch_seconds": 1797835980,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4575,7 +4660,7 @@
           "trip_id": "73887473",
           "sequence": 21,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797840480,
+          "departure_epoch_seconds": 1797836880,
           "route_id": "201-20786",
           "headsign": "TUSCANY",
           "timepoint": 1
@@ -4584,8 +4669,8 @@
     },
     {
       "stop_id": "6815",
-      "at": "2026-12-21T00:10:00-07:00",
-      "at_epoch_seconds": 1797837000,
+      "at": "2026-12-21T00:10:00-06:00",
+      "at_epoch_seconds": 1797833400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 7,
@@ -4594,7 +4679,7 @@
           "trip_id": "73887581",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797837240,
+          "departure_epoch_seconds": 1797833640,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4603,7 +4688,7 @@
           "trip_id": "73887603",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797838140,
+          "departure_epoch_seconds": 1797834540,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4612,7 +4697,7 @@
           "trip_id": "73887625",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839040,
+          "departure_epoch_seconds": 1797835440,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4621,7 +4706,7 @@
           "trip_id": "73887386",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797839940,
+          "departure_epoch_seconds": 1797836340,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4630,7 +4715,7 @@
           "trip_id": "73887409",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797840840,
+          "departure_epoch_seconds": 1797837240,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4639,7 +4724,7 @@
           "trip_id": "73887432",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797841740,
+          "departure_epoch_seconds": 1797838140,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4648,7 +4733,7 @@
           "trip_id": "73887474",
           "sequence": 4,
           "service_date": "2026-12-20",
-          "departure_epoch_seconds": 1797842640,
+          "departure_epoch_seconds": 1797839040,
           "route_id": "201-20786",
           "headsign": "SOMERSET-BRIDLEWOOD",
           "timepoint": 1
@@ -4657,8 +4742,8 @@
     },
     {
       "stop_id": "5251",
-      "at": "2026-12-21T00:10:00-07:00",
-      "at_epoch_seconds": 1797837000,
+      "at": "2026-12-21T00:10:00-06:00",
+      "at_epoch_seconds": 1797833400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4666,8 +4751,8 @@
     },
     {
       "stop_id": "UNKNOWN",
-      "at": "2026-12-21T00:10:00-07:00",
-      "at_epoch_seconds": 1797837000,
+      "at": "2026-12-21T00:10:00-06:00",
+      "at_epoch_seconds": 1797833400,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4675,8 +4760,8 @@
     },
     {
       "stop_id": "6822",
-      "at": "2026-12-22T09:00:00-07:00",
-      "at_epoch_seconds": 1797955200,
+      "at": "2026-12-22T09:00:00-06:00",
+      "at_epoch_seconds": 1797951600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4684,8 +4769,8 @@
     },
     {
       "stop_id": "6831",
-      "at": "2026-12-22T09:00:00-07:00",
-      "at_epoch_seconds": 1797955200,
+      "at": "2026-12-22T09:00:00-06:00",
+      "at_epoch_seconds": 1797951600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4693,8 +4778,8 @@
     },
     {
       "stop_id": "4934",
-      "at": "2026-12-22T09:00:00-07:00",
-      "at_epoch_seconds": 1797955200,
+      "at": "2026-12-22T09:00:00-06:00",
+      "at_epoch_seconds": 1797951600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4702,8 +4787,8 @@
     },
     {
       "stop_id": "6815",
-      "at": "2026-12-22T09:00:00-07:00",
-      "at_epoch_seconds": 1797955200,
+      "at": "2026-12-22T09:00:00-06:00",
+      "at_epoch_seconds": 1797951600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4711,8 +4796,8 @@
     },
     {
       "stop_id": "5251",
-      "at": "2026-12-22T09:00:00-07:00",
-      "at_epoch_seconds": 1797955200,
+      "at": "2026-12-22T09:00:00-06:00",
+      "at_epoch_seconds": 1797951600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,
@@ -4720,8 +4805,8 @@
     },
     {
       "stop_id": "UNKNOWN",
-      "at": "2026-12-22T09:00:00-07:00",
-      "at_epoch_seconds": 1797955200,
+      "at": "2026-12-22T09:00:00-06:00",
+      "at_epoch_seconds": 1797951600,
       "window_seconds": 21600,
       "limit": 12,
       "total_in_window": 0,

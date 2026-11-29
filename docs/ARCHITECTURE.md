@@ -27,6 +27,12 @@ as local noon minus twelve elapsed hours, then adds scheduled seconds. This hand
 upper-exclusive six-hour window, deterministic tie order and a twelve-row board
 limit. The time conversion is not ordinary wall-clock midnight arithmetic.
 
+All conversions use the [versioned Calgary clock policy](TIME_POLICY.md).
+Historical platform rules apply before the final March 2026 clock jump; later
+instants and local previews use the current permanent UTC−06 offset. This avoids
+the obsolete November fallback still present on some supported Android devices.
+The raw-CSV reference uses independent pinned IANA TZif rules.
+
 Rows preserve the publisher's exact/estimated timepoint flag. Trip details carry
 both pickup and drop-off permissions, including the supported case where neither
 boarding nor alighting is allowed. A departure also carries its source hash; a

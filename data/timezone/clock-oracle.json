@@ -1,0 +1,164 @@
+{
+  "iana_version": "2026f",
+  "tzif_sha256": "b5e3d3820009abc262c82a3ebfa9261dd12fc210f77322ef121067b040866587",
+  "source": "Official IANA TZif parsed by Python ZoneInfo; no app adapter imports.",
+  "instant_cases": [
+    {
+      "instant": "2025-03-09T08:59:59Z",
+      "local": "2025-03-09T01:59:59",
+      "offset_seconds": -25200
+    },
+    {
+      "instant": "2025-03-09T09:00:00Z",
+      "local": "2025-03-09T03:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2025-11-02T07:30:00Z",
+      "local": "2025-11-02T01:30:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2025-11-02T08:30:00Z",
+      "local": "2025-11-02T01:30:00",
+      "offset_seconds": -25200
+    },
+    {
+      "instant": "2026-03-08T08:59:59Z",
+      "local": "2026-03-08T01:59:59",
+      "offset_seconds": -25200
+    },
+    {
+      "instant": "2026-03-08T09:00:00Z",
+      "local": "2026-03-08T03:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-03-08T09:30:00Z",
+      "local": "2026-03-08T03:30:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-06-18T12:00:00Z",
+      "local": "2026-06-18T06:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-10-13T14:00:00Z",
+      "local": "2026-10-13T08:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-11-01T07:30:00Z",
+      "local": "2026-11-01T01:30:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-11-01T07:59:59Z",
+      "local": "2026-11-01T01:59:59",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-11-01T08:00:00Z",
+      "local": "2026-11-01T02:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-11-01T08:30:00Z",
+      "local": "2026-11-01T02:30:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2026-11-29T14:00:00Z",
+      "local": "2026-11-29T08:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2027-01-15T14:00:00Z",
+      "local": "2027-01-15T08:00:00",
+      "offset_seconds": -21600
+    },
+    {
+      "instant": "2027-07-15T14:00:00Z",
+      "local": "2027-07-15T08:00:00",
+      "offset_seconds": -21600
+    }
+  ],
+  "epoch_cases": [
+    {
+      "service_date": "2025-03-09",
+      "epoch_seconds": 1741500000
+    },
+    {
+      "service_date": "2025-11-02",
+      "epoch_seconds": 1762066800
+    },
+    {
+      "service_date": "2026-03-07",
+      "epoch_seconds": 1772866800
+    },
+    {
+      "service_date": "2026-03-08",
+      "epoch_seconds": 1772949600
+    },
+    {
+      "service_date": "2026-10-13",
+      "epoch_seconds": 1791871200
+    },
+    {
+      "service_date": "2026-11-01",
+      "epoch_seconds": 1793512800
+    },
+    {
+      "service_date": "2026-11-29",
+      "epoch_seconds": 1795932000
+    },
+    {
+      "service_date": "2027-01-15",
+      "epoch_seconds": 1799992800
+    }
+  ],
+  "preview_cases": [
+    {
+      "local": "2025-11-02T01:30:00",
+      "expected_epoch_seconds": 1762068600,
+      "resolved_local": "2025-11-02T01:30:00"
+    },
+    {
+      "local": "2026-03-08T01:59:59",
+      "expected_epoch_seconds": 1772960399,
+      "resolved_local": "2026-03-08T01:59:59"
+    },
+    {
+      "local": "2026-03-08T02:30:00",
+      "expected_epoch_seconds": 1772962200,
+      "resolved_local": "2026-03-08T03:30:00"
+    },
+    {
+      "local": "2026-03-08T03:00:00",
+      "expected_epoch_seconds": 1772960400,
+      "resolved_local": "2026-03-08T03:00:00"
+    },
+    {
+      "local": "2026-11-01T01:30:00",
+      "expected_epoch_seconds": 1793518200,
+      "resolved_local": "2026-11-01T01:30:00"
+    },
+    {
+      "local": "2026-11-01T02:30:00",
+      "expected_epoch_seconds": 1793521800,
+      "resolved_local": "2026-11-01T02:30:00"
+    },
+    {
+      "local": "2026-11-29T08:00:00",
+      "expected_epoch_seconds": 1795960800,
+      "resolved_local": "2026-11-29T08:00:00"
+    },
+    {
+      "local": "2027-01-15T08:00:00",
+      "expected_epoch_seconds": 1800021600,
+      "resolved_local": "2027-01-15T08:00:00"
+    }
+  ],
+  "preview_policy": "Earlier offset for historical overlaps; normalize spring-gap local input forward."
+}

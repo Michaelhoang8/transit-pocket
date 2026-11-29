@@ -3,7 +3,10 @@ package ca.transitpocket.core
 import java.time.Clock
 import java.time.Instant
 import java.time.LocalDate
+import java.time.LocalDateTime
 import java.time.ZoneId
+import java.time.ZoneOffset
+import java.time.ZonedDateTime
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
@@ -45,7 +48,7 @@ fun boardingNote(pickup: Boolean, dropoff: Boolean): String =
     }
 
 fun dateMarker(instant: Instant, referenceDate: LocalDate): String {
-    val local = instant.atZone(ServiceTime.zone)
+    val local = ServiceTime.local(instant)
     return if (local.toLocalDate() == referenceDate) ""
     else local.format(DateTimeFormatter.ofPattern("d MMM", Locale.CANADA))
 }
@@ -59,12 +62,45 @@ data class FeedInfo(
     val departures: Int,
 )
 
-/** GTFS times are elapsed seconds from local noon minus twelve elapsed hours. */
+/**
+ * Calgary clock policy 2026-1: Alberta remains UTC-06 after its last spring jump.
+ *
+ * Older Android/JVM timezone databases still predict a November 2026 fallback. This explicit
+ * current policy prevents that obsolete rule from shifting the published timetable. Earlier history
+ * uses the platform's America/Edmonton rules. GTFS times are elapsed seconds from local noon minus
+ * twelve elapsed hours.
+ */
 object ServiceTime {
-    val zone: ZoneId = ZoneId.of("America/Edmonton")
+    const val POLICY_VERSION = "Calgary-2026-1"
+    private val historicalZone = ZoneId.of("America/Edmonton")
+    private val permanentOffset = ZoneOffset.ofHours(-6)
+    private val lastSpringJump = Instant.parse("2026-03-08T09:00:00Z")
+    private val permanentLocalStart = LocalDateTime.of(2026, 3, 8, 3, 0)
+    private val albertaTimeNameStart = Instant.parse("2026-11-01T06:00:00Z")
 
-    fun epoch(day: LocalDate): Instant =
-        day.atTime(12, 0).atZone(zone).toInstant().minusSeconds(43200)
+    fun local(instant: Instant): ZonedDateTime =
+        instant.atZone(if (instant >= lastSpringJump) permanentOffset else historicalZone)
+
+    /** Historical gaps move forward and overlaps choose the earlier offset. */
+    fun fromLocal(value: LocalDateTime): Instant =
+        value
+            .atZone(if (value >= permanentLocalStart) permanentOffset else historicalZone)
+            .toInstant()
+
+    fun clockLabel(instant: Instant): String {
+        val abbreviation =
+            when {
+                instant >= albertaTimeNameStart -> "ABT"
+                instant >= lastSpringJump -> "MDT"
+                else -> local(instant).format(DateTimeFormatter.ofPattern("z", Locale.CANADA))
+            }
+        return local(instant)
+            .format(DateTimeFormatter.ofPattern("EEE d MMM \u00b7 HH:mm", Locale.CANADA)) +
+            " " +
+            abbreviation
+    }
+
+    fun epoch(day: LocalDate): Instant = fromLocal(day.atTime(12, 0)).minusSeconds(43200)
 
     fun instant(day: LocalDate, seconds: Int): Instant {
         require(seconds in 0 until 172800)
@@ -109,8 +145,8 @@ class DepartureQuery {
     ): List<Departure> {
         require(windowSeconds in 1..86400 && limit in 1..100)
         val end = at.plusSeconds(windowSeconds)
-        val first = at.atZone(ServiceTime.zone).toLocalDate().minusDays(2)
-        val last = end.atZone(ServiceTime.zone).toLocalDate().plusDays(1)
+        val first = ServiceTime.local(at).toLocalDate().minusDays(2)
+        val last = ServiceTime.local(end).toLocalDate().plusDays(1)
         val rows = mutableListOf<Departure>()
         var day = first
         while (!day.isAfter(last)) {

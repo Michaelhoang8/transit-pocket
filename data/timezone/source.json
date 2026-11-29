@@ -1,0 +1,20 @@
+{
+  "retrieved_at_utc": "2026-11-29T07:59:47.527359+00:00",
+  "version": "2026f",
+  "source_url": "https://data.iana.org/time-zones/releases/tzdata2026f.tar.gz",
+  "release_notes": "https://www.iana.org/time-zones/releases/2026f",
+  "alberta_change_notes": "https://www.iana.org/time-zones/releases/2026c",
+  "government_guidance": "https://www.alberta.ca/albertas-new-time-system-abt",
+  "archive_sha256": "01b4a91cec5167ed48c11e8ab78f2048cead78ce94b0cafcad0ae8c5a3044d3d",
+  "northamerica_sha256": "da7366f6e0862ed15cb787dd056dca3a255df2ec50d19ff0a9f54eeb1562083a",
+  "compiler_image": "ubuntu@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b",
+  "compiler": "zic (Ubuntu GLIBC 2.39-0ubuntu8.9) 2.39",
+  "compiler_flags": [
+    "-b",
+    "fat"
+  ],
+  "licence": "IANA data licence in LICENSE; public-domain tz database source",
+  "tzif_file": "America-Edmonton.tzif",
+  "tzif_bytes": 2030,
+  "tzif_sha256": "b5e3d3820009abc262c82a3ebfa9261dd12fc210f77322ef121067b040866587"
+}

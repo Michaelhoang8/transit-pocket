@@ -15,7 +15,7 @@ INSTRUMENTATION_STATUS: test=controlledProcessDeathAndFreshProcessRecovery
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 0.647
+Time: 0.645
 
 OK (1 test)
 

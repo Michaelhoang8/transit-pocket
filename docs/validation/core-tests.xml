@@ -1,21 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="ca.transitpocket.core.ContractsTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-11-29T07:13:45.125Z" hostname="MICHAEL-PC" time="0.186">
+<testsuite name="ca.transitpocket.core.ContractsTest" tests="17" skipped="0" failures="0" errors="0" timestamp="2026-11-29T07:59:32.149Z" hostname="MICHAEL-PC" time="0.155">
   <properties/>
-  <testcase name="neighbouring service date retains after-midnight departures" classname="ca.transitpocket.core.ContractsTest" time="0.03"/>
-  <testcase name="boarding and alighting restrictions remain distinct" classname="ca.transitpocket.core.ContractsTest" time="0.003"/>
-  <testcase name="stale uncooperative result cannot overwrite newer request" classname="ca.transitpocket.core.ContractsTest" time="0.128"/>
-  <testcase name="after-midnight display marker uses actual local date" classname="ca.transitpocket.core.ContractsTest" time="0.008"/>
+  <testcase name="neighbouring service date retains after-midnight departures" classname="ca.transitpocket.core.ContractsTest" time="0.02"/>
+  <testcase name="boarding and alighting restrictions remain distinct" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
+  <testcase name="stale uncooperative result cannot overwrite newer request" classname="ca.transitpocket.core.ContractsTest" time="0.112"/>
+  <testcase name="after-midnight display marker uses actual local date" classname="ca.transitpocket.core.ContractsTest" time="0.006"/>
   <testcase name="reused trip ID from a new source cannot satisfy an old departure" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
-  <testcase name="closed request does not publish a late result" classname="ca.transitpocket.core.ContractsTest" time="0.004"/>
+  <testcase name="closed request does not publish a late result" classname="ca.transitpocket.core.ContractsTest" time="0.002"/>
   <testcase name="preview never mutates or replaces the production clock" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
-  <testcase name="CSV preserves quoted delimiters newlines escapes and BOM" classname="ca.transitpocket.core.ContractsTest" time="0.003"/>
-  <testcase name="invalid windows and unsupported scheduled seconds fail" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
+  <testcase name="November 2026 has no repeated hour and remains Alberta Time" classname="ca.transitpocket.core.ContractsTest" time="0.004"/>
+  <testcase name="CSV preserves quoted delimiters newlines escapes and BOM" classname="ca.transitpocket.core.ContractsTest" time="0.002"/>
+  <testcase name="invalid windows and unsupported scheduled seconds fail" classname="ca.transitpocket.core.ContractsTest" time="0.0"/>
   <testcase name="no-pickup excluded and ties have deterministic trip ordering" classname="ca.transitpocket.core.ContractsTest" time="0.0"/>
   <testcase name="window is lower inclusive upper exclusive with fractional clock" classname="ca.transitpocket.core.ContractsTest" time="0.0"/>
-  <testcase name="spring transition also follows elapsed service-day seconds" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
+  <testcase name="spring transition also follows elapsed service-day seconds" classname="ca.transitpocket.core.ContractsTest" time="0.0"/>
   <testcase name="calendar exceptions override normal days and date ranges" classname="ca.transitpocket.core.ContractsTest" time="0.0"/>
-  <testcase name="malformed CSV rejects duplicate headers ragged rows quotes and oversized fields" classname="ca.transitpocket.core.ContractsTest" time="0.002"/>
-  <testcase name="fall transition uses noon-based epoch rather than midnight" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
+  <testcase name="last spring jump and preview gap resolution use the same current policy" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
+  <testcase name="malformed CSV rejects duplicate headers ragged rows quotes and oversized fields" classname="ca.transitpocket.core.ContractsTest" time="0.001"/>
+  <testcase name="fall transition uses noon-based epoch rather than midnight" classname="ca.transitpocket.core.ContractsTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

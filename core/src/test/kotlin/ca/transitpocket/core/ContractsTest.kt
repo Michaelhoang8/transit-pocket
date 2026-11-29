@@ -15,10 +15,10 @@ import org.junit.Test
 class ContractsTest {
     @Test
     fun `fall transition uses noon-based epoch rather than midnight`() {
-        val day = LocalDate.of(2026, 11, 1)
-        assertEquals(Instant.parse("2026-11-01T07:00:00Z"), ServiceTime.epoch(day))
-        assertEquals(Instant.parse("2026-11-01T08:30:00Z"), ServiceTime.instant(day, 5400))
-        assertNotEquals(day.atStartOfDay(ServiceTime.zone).toInstant(), ServiceTime.epoch(day))
+        val day = LocalDate.of(2025, 11, 2)
+        assertEquals(Instant.parse("2025-11-02T07:00:00Z"), ServiceTime.epoch(day))
+        assertEquals(Instant.parse("2025-11-02T08:30:00Z"), ServiceTime.instant(day, 5400))
+        assertNotEquals(ServiceTime.fromLocal(day.atStartOfDay()), ServiceTime.epoch(day))
     }
 
     @Test
@@ -26,6 +26,44 @@ class ContractsTest {
         assertEquals(
             Instant.parse("2026-03-08T06:00:00Z"),
             ServiceTime.epoch(LocalDate.of(2026, 3, 8)),
+        )
+    }
+
+    @Test
+    fun `last spring jump and preview gap resolution use the same current policy`() {
+        assertEquals(
+            LocalDateTime.of(2026, 3, 8, 1, 59, 59),
+            ServiceTime.local(Instant.parse("2026-03-08T08:59:59Z")).toLocalDateTime(),
+        )
+        assertEquals(
+            LocalDateTime.of(2026, 3, 8, 3, 0),
+            ServiceTime.local(Instant.parse("2026-03-08T09:00:00Z")).toLocalDateTime(),
+        )
+        assertEquals(
+            Instant.parse("2026-03-08T09:30:00Z"),
+            ServiceTime.fromLocal(LocalDateTime.of(2026, 3, 8, 2, 30)),
+        )
+    }
+
+    @Test
+    fun `November 2026 has no repeated hour and remains Alberta Time`() {
+        val day = LocalDate.of(2026, 11, 1)
+        assertEquals(Instant.parse("2026-11-01T06:00:00Z"), ServiceTime.epoch(day))
+        assertEquals(Instant.parse("2026-11-01T07:30:00Z"), ServiceTime.instant(day, 5400))
+        assertEquals(
+            LocalDateTime.of(2026, 11, 1, 2, 30),
+            ServiceTime.local(Instant.parse("2026-11-01T08:30:00Z")).toLocalDateTime(),
+        )
+        assertEquals(
+            Instant.parse("2026-11-01T07:30:00Z"),
+            ServiceTime.fromLocal(LocalDateTime.of(2026, 11, 1, 1, 30)),
+        )
+        assertTrue(
+            ServiceTime.clockLabel(Instant.parse("2026-11-11T14:00:00Z")).endsWith("08:00 ABT")
+        )
+        assertEquals(
+            ZoneOffset.ofHours(-6),
+            ServiceTime.local(Instant.parse("2027-01-01T12:00:00Z")).offset,
         )
     }
 
@@ -60,11 +98,11 @@ class ContractsTest {
     @Test
     fun `neighbouring service date retains after-midnight departures`() {
         val day = LocalDate.of(2026, 11, 11)
-        val at = Instant.parse("2026-11-12T07:30:00Z")
+        val at = Instant.parse("2026-11-12T06:30:00Z")
         val result = DepartureQuery().run(FakeRead(day, listOf(row(90000))), "stop", at)
         assertEquals(1, result.size)
         assertEquals(day, result.single().serviceDate)
-        assertEquals(Instant.parse("2026-11-12T08:00:00Z"), result.single().instant)
+        assertEquals(Instant.parse("2026-11-12T07:00:00Z"), result.single().instant)
     }
 
     @Test

@@ -21,7 +21,7 @@ network connection. Kotlin, Jetpack Compose, coroutines and SQLite power the app
 - The complete retained feed: **927,070 stop-times, 27,634 trips and 261 routes**.
   Duplicate stop names remain distinct by ID; estimated and exact timetable
   timepoints are labelled separately.
-- Calendar exceptions, `America/Edmonton` DST transitions and GTFS times after
+- Calendar exceptions, Calgary's current permanent Alberta Time policy and GTFS times after
   midnight. Dates appear beside overnight times instead of silently implying the
   previous day.
 - A real HTTPS update path with bounded streaming CSV/ZIP import, relational
@@ -46,16 +46,18 @@ predictions, route planning or an affiliation with Calgary Transit. Later publis
 feeds that exceed the supported profile fail explicitly instead of silently losing
 unsupported semantics. See [data contract](docs/DATA_CONTRACT.md),
 [licence](data/LICENSE.txt) and [source audit](docs/source-audit.json).
+The [Calgary clock policy](docs/TIME_POLICY.md) is checked against pinned official
+IANA 2026f rules, including devices that still predict an obsolete November fallback.
 
 ## Engineering evidence
 
 The retained Android database is compared **field for field** with the original
 publisher CSVs. A separate raw-CSV traversal supplies 66 calendar/time-zone query
-cases and 454 expected departures; both the bundled database and the database
+cases and 463 expected departures; both the bundled database and the database
 actually imported on Android must agree. Tests exercise cancelled requests,
 reader leases, malformed inputs, pointer failures and fresh-process recovery.
 
-Retained verification passes **20 Python tests, 15 JVM tests and 19 Android
+Retained verification passes **20 Python tests, 17 JVM tests and 19 Android
 instrumentation tests**, plus four deliberate process-death/recovery pairs and a
 real publisher HTTPS request. The native UI checks operate Compose on an actual API 35 emulator, including
 hardware Back, recreation, dark mode, 200% font scaling, landscape and overnight
