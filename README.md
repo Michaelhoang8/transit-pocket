@@ -12,7 +12,7 @@ network connection. Kotlin, Jetpack Compose, coroutines and SQLite power the app
 
 [Actual Android walkthrough](docs/recordings/native-walkthrough.mp4) ·
 [Run and reproduce](docs/RUNBOOK.md) · [Verification](docs/VALIDATION.md) ·
-[Interview guide](docs/INTERVIEW.md)
+
 
 ## What is implemented
 
@@ -80,15 +80,3 @@ On Windows, use `gradlew.bat`. The [runbook](docs/RUNBOOK.md) covers installatio
 device selection, actual Android tests, update verification and recovery checks.
 The [architecture](docs/ARCHITECTURE.md) explains the time and publication contracts;
 the [toolchain](docs/TOOLCHAIN.md) records exact dependencies.
-
-## Role reference
-
-Built around the responsibilities in Konrad's verified **Mobile Developer (Entry
-Level)** opening in Toronto: native mobile development, Kotlin, MVVM, platform
-frameworks and tested maintainable code. The [dated job record](docs/job-source.json)
-contains the official URL, verification and honest scope mapping. This project
-implements an HTTPS GTFS download, rather than claiming a REST business API or iOS
-implementation. No employer code or employment relationship is implied.
-
-Original code is [MIT licensed](LICENSE). Calgary's data retains its separate
-licence and attribution.

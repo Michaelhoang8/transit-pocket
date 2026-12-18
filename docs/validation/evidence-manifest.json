@@ -174,14 +174,6 @@
       "bytes": 4667,
       "sha256": "240f867c41d5a5081bb6dafcfe0f755d27234403d40d0e84c410273c10586990"
     },
-    "docs/INTERVIEW.md": {
-      "bytes": 10318,
-      "sha256": "0a2616c14297816f2b7a99f152b3b0c4507ced23e19fedda663c2324be76af41"
-    },
-    "docs/job-source.json": {
-      "bytes": 1722,
-      "sha256": "8ade1094ce63be8f1234467c9b720eaf9861b66eedea4e3b3eefb10cd970c832"
-    },
     "docs/projection-verification.json": {
       "bytes": 716,
       "sha256": "a5d3390a218d4b3eb21540f3a2c7304e5ca71df8da515244f5f4ee966dd36e9d"
