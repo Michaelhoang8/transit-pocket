@@ -1,9 +1,0 @@
-{
-  "checked_at_utc": "2026-11-29T08:12:30.802542Z",
-  "url": "https:\/\/data.calgary.ca\/download\/npk7-z3bj\/application%2Fzip",
-  "source_before": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
-  "source_after": "fc11f07852e09f26eb809e9c93994ee835900b3c3c244cd8b5c29978dea0ef1e",
-  "result": "Publisher checked · same schedule",
-  "elapsed_ms": 9254,
-  "scope": "Actual HTTPS publisher download through the Android application's update implementation; not a fixture response."
-}

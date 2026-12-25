@@ -22,7 +22,7 @@ def sha(path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--database", type=Path)
-    parser.add_argument("--report", type=Path, default=ROOT / "docs/projection-verification.json")
+    parser.add_argument("--report", type=Path, default=ROOT / ".runtime/projection-verification.json")
     args = parser.parse_args()
     manifest = json.loads((ROOT / "data/database-manifest.json").read_bytes())
     database = args.database.resolve() if args.database else ROOT / ".runtime/build/schedule.sqlite"

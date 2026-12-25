@@ -129,7 +129,7 @@ def main():
         execution_error = f"Could not execute instrumentation: {type(failure).__name__}: {failure}"
         output = execution_error + "\n"
         returncode = None
-    folder = ROOT / "docs/validation"
+    folder = ROOT / ".runtime/validation"
     folder.mkdir(parents=True, exist_ok=True)
     label = args.class_name.rsplit(".", 1)[-1] if args.class_name else "android"
     (folder / f"{label}-instrumentation.log").write_text(output, encoding="utf-8", newline="\n")
@@ -209,7 +209,7 @@ def main():
                 *prefix,
                 "pull",
                 "/sdcard/Android/data/ca.transitpocket/files/screenshots",
-                str(ROOT / "docs"),
+                str(ROOT / ".runtime"),
             ],
             check=True,
         )

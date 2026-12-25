@@ -90,7 +90,7 @@ class UiInstrumentedTest {
         compose.onAllNodesWithText(first.row.headsign).onFirst().performClick()
         compose.waitUntil(10000) { vm().state.value.trip != null }
         compose.waitUntil(10000) {
-            compose.onNodeWithText("Scheduled trip \u00b7 ${first.serviceDate}").isDisplayed()
+            compose.onNodeWithText("Every stop on ${first.serviceDate}").isDisplayed()
         }
         compose.waitForIdle()
         capture("trip-stops.png")
@@ -123,7 +123,7 @@ class UiInstrumentedTest {
         compose.onAllNodesWithText(first.row.headsign).onFirst().performClick()
         compose.waitUntil(10000) { vm().state.value.trip != null }
         compose.waitUntil(10000) {
-            compose.onNodeWithText("Scheduled trip \u00b7 ${first.serviceDate}").isDisplayed()
+            compose.onNodeWithText("Every stop on ${first.serviceDate}").isDisplayed()
         }
         capture("overnight-trip.png")
     }

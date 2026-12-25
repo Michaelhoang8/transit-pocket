@@ -17,7 +17,7 @@ def main():
     parser.add_argument("--serial", required=True)
     args = parser.parse_args()
     prefix = [args.adb, "-s", args.serial]
-    folder = ROOT / "docs/validation"
+    folder = ROOT / ".runtime/validation"
     folder.mkdir(parents=True, exist_ok=True)
     records = []
     nonce = uuid.uuid4().hex

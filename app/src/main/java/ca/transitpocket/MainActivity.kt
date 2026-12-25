@@ -73,6 +73,9 @@ private fun TransitTheme(content: @Composable () -> Unit) {
                 surfaceContainer = Color(0xFF24365A),
                 surfaceContainerLow = Color(0xFF1B2B4A),
                 onSurface = Color(0xFFF2F7FB),
+                onBackground = Color(0xFFF2F7FB),
+                secondaryContainer = Color(0xFF3D5278),
+                onSecondaryContainer = Color(0xFFF2F7FB),
                 onSurfaceVariant = Color(0xFFC2D0E2),
                 outlineVariant = Color(0xFF3D5278),
             )
@@ -84,6 +87,9 @@ private fun TransitTheme(content: @Composable () -> Unit) {
                 surfaceContainer = Color(0xFFFFFFFF),
                 surfaceContainerLow = Color(0xFFF4FAFD),
                 onSurface = Color(0xFF14213A),
+                onBackground = Color(0xFF14213A),
+                secondaryContainer = Color(0xFFFFFFFF),
+                onSecondaryContainer = Color(0xFF14213A),
                 onSurfaceVariant = Color(0xFF3F5170),
                 outlineVariant = Color(0xFFA9C3D6),
             )
@@ -91,7 +97,8 @@ private fun TransitTheme(content: @Composable () -> Unit) {
     val type =
         base.copy(
             bodyLarge = base.bodyLarge.copy(fontFamily = TextFont, fontWeight = FontWeight.Medium),
-            bodyMedium = base.bodyMedium.copy(fontFamily = TextFont, fontWeight = FontWeight.Medium),
+            bodyMedium =
+                base.bodyMedium.copy(fontFamily = TextFont, fontWeight = FontWeight.Medium),
             bodySmall = base.bodySmall.copy(fontFamily = TextFont, fontWeight = FontWeight.Medium),
             labelLarge =
                 base.labelLarge.copy(fontFamily = TextFont, fontWeight = FontWeight.ExtraBold),
@@ -377,26 +384,31 @@ private fun DepartureRow(
                 Vehicle(departure.row.route, departure.row.headsign, order, Modifier.weight(1f))
             }
         }
-        Road()
+        Road(isTrain(departure.row.route))
     }
 }
 
+/** What it runs on: rails for a train, a road for a bus. */
 @Composable
-private fun Road() {
+private fun Road(rails: Boolean) {
+    val steel = MaterialTheme.colorScheme.onSurfaceVariant
     Canvas(Modifier.fillMaxWidth().height(13.dp)) {
-        drawRoundRect(
-            Color(0xFF4B5B75),
-            cornerRadius = CornerRadius(3.dp.toPx()),
-        )
-        val dash = 18.dp.toPx()
-        var x = 10.dp.toPx()
-        while (x + dash < size.width) {
-            drawRect(
-                Color.White,
-                Offset(x, size.height / 2 - 1.dp.toPx()),
-                Size(dash, 2.dp.toPx()),
-            )
-            x += dash * 2
+        val middle = size.height / 2
+        if (rails) {
+            var x = 0f
+            while (x < size.width) {
+                drawRect(Color(0xFFA9793F), Offset(x, 3.dp.toPx()), Size(9.dp.toPx(), 7.dp.toPx()))
+                x += 17.dp.toPx()
+            }
+            drawRect(steel, size = Size(size.width, 4.dp.toPx()))
+        } else {
+            drawRoundRect(Color(0xFF4B5B75), cornerRadius = CornerRadius(3.dp.toPx()))
+            var x = 10.dp.toPx()
+            while (x + 18.dp.toPx() < size.width) {
+                val mark = Size(18.dp.toPx(), 2.dp.toPx())
+                drawRect(Color.White, Offset(x, middle - 1.dp.toPx()), mark)
+                x += 36.dp.toPx()
+            }
         }
     }
 }
@@ -487,9 +499,9 @@ private fun TripSheet(departure: Departure, stops: List<TripStop>, close: () -> 
         ) {
             item {
                 Vehicle(departure.row.route, departure.row.headsign, 0, Modifier.fillMaxWidth())
-                Road()
+                Road(isTrain(departure.row.route))
                 Text(
-                    "Scheduled trip · ${departure.serviceDate}",
+                    "Every stop on ${departure.serviceDate}",
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     modifier = Modifier.padding(top = 12.dp, bottom = 16.dp),
                 )
@@ -505,11 +517,7 @@ private fun TripSheet(departure: Departure, stops: List<TripStop>, close: () -> 
                             RoundedCornerShape(8.dp),
                         )
                         .drawBehind {
-                            val at =
-                                Offset(
-                                    16.dp.toPx(),
-                                    size.height / 2,
-                                )
+                            val at = Offset(16.dp.toPx(), size.height / 2)
                             drawLine(
                                 paint,
                                 at.copy(y = if (row == stops.first()) at.y else 0f),
@@ -541,14 +549,17 @@ private fun TripSheet(departure: Departure, stops: List<TripStop>, close: () -> 
                     Column(Modifier.weight(1f)) {
                         Text(row.stop.name, fontSize = 16.sp, lineHeight = 22.sp)
                         val restriction = boardingNote(row.pickup, row.dropoff)
-                        Text(
-                            listOf(if (row.exact) "Timed stop" else "About then", restriction)
+                        val note =
+                            listOf(if (row.exact) "" else "About then", restriction)
                                 .filter { it.isNotEmpty() }
-                                .joinToString(". "),
-                            fontSize = 14.sp,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(top = 4.dp),
-                        )
+                                .joinToString(". ")
+                        if (note.isNotEmpty())
+                            Text(
+                                note,
+                                fontSize = 14.sp,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(top = 4.dp),
+                            )
                     }
                 }
             }

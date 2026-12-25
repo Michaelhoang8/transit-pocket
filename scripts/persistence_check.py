@@ -18,7 +18,7 @@ def main():
     parser.add_argument("--serial", required=True)
     args = parser.parse_args()
     prefix = [args.adb, "-s", args.serial]
-    folder = ROOT / "docs/validation"
+    folder = ROOT / ".runtime/validation"
 
     def adb(*parts, check=True):
         return subprocess.run(
@@ -68,7 +68,7 @@ def main():
         time.sleep(0.4)
     if not found:
         raise ValueError("Fresh process did not show the saved stop and explicit preview")
-    with (ROOT / "docs/screenshots/restored-board.png").open("wb") as output:
+    with (ROOT / ".runtime/screenshots/restored-board.png").open("wb") as output:
         subprocess.run(
             [*prefix, "exec-out", "screencap", "-p"], stdout=output, check=True, timeout=20
         )

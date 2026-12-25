@@ -231,7 +231,7 @@ def main():
             digest = hashlib.file_digest(source, "sha256").hexdigest()
         destination = folder / "native-walkthrough.mp4"
         temporary.replace(destination)
-        validation = ROOT / "docs/validation"
+        validation = ROOT / ".runtime/validation"
         validation.mkdir(parents=True, exist_ok=True)
         (validation / "recording.json").write_text(
             json.dumps(

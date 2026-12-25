@@ -6,6 +6,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -26,10 +27,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
 val SignFont =
-    FontFamily(
-        Font(R.font.sign_bold, FontWeight.Bold),
-        Font(R.font.sign_black, FontWeight.Black),
-    )
+    FontFamily(Font(R.font.sign_bold, FontWeight.Bold), Font(R.font.sign_black, FontWeight.Black))
 val TextFont =
     FontFamily(
         Font(R.font.sofia_medium, FontWeight.Medium),
@@ -66,11 +64,12 @@ fun Vehicle(route: String, headsign: String, order: Int, modifier: Modifier = Mo
     }
     val paint = lineColor(route)
     val train = isTrain(route)
+    val wire = MaterialTheme.colorScheme.onSurfaceVariant
     Column(
         modifier
             .graphicsLayer { translationX = away.value * size.width * 1.2f }
-            .drawBehind { if (train) train(paint, away.value) else bus(paint, away.value) }
-            .padding(start = 44.dp, end = 10.dp, top = if (train) 18.dp else 10.dp, bottom = 46.dp)
+            .drawBehind { if (train) train(paint, wire, away.value) else bus(paint, away.value) }
+            .padding(start = 44.dp, end = 10.dp, top = if (train) 22.dp else 10.dp, bottom = 46.dp)
     ) {
         Row(
             Modifier.fillMaxWidth()
@@ -141,14 +140,14 @@ private fun DrawScope.bus(paint: Color, away: Float) {
     wheel(size.width - 48.dp.toPx(), away)
 }
 
-private fun DrawScope.train(paint: Color, away: Float) {
-    val roof = 8.dp.toPx()
+private fun DrawScope.train(paint: Color, wire: Color, away: Float) {
+    val roof = 12.dp.toPx()
     val floor = size.height - 9.dp.toPx()
     val nose = 34.dp.toPx()
     val arm = Offset(size.width * .62f, 0f)
-    drawLine(Ink, Offset(0f, 1.dp.toPx()), Offset(size.width * 2, 1.dp.toPx()), 1.5.dp.toPx())
-    drawLine(Ink, arm, arm + Offset(-9.dp.toPx(), roof * .5f), 2.dp.toPx())
-    drawLine(Ink, arm + Offset(-9.dp.toPx(), roof * .5f), arm + Offset(0f, roof), 2.dp.toPx())
+    drawLine(wire, Offset(0f, 1.dp.toPx()), Offset(size.width * 2, 1.dp.toPx()), 1.5.dp.toPx())
+    drawLine(wire, arm, arm + Offset(-9.dp.toPx(), roof * .5f), 2.dp.toPx())
+    drawLine(wire, arm + Offset(-9.dp.toPx(), roof * .5f), arm + Offset(0f, roof), 2.dp.toPx())
     val body =
         Path().apply {
             moveTo(nose, roof)
@@ -172,7 +171,9 @@ private fun DrawScope.train(paint: Color, away: Float) {
     windows(44.dp.toPx(), size.width - 10.dp.toPx(), floor - 34.dp.toPx(), 17.dp.toPx())
     drawRect(Color.White, Offset(2.dp.toPx(), floor - 12.dp.toPx()), Size(size.width, 3.dp.toPx()))
     listOf(.2f, .3f, .76f, .86f).forEach {
-        drawCircle(Ink, 6.dp.toPx(), Offset(size.width * it, size.height - 6.dp.toPx()))
+        val at = Offset(size.width * it, size.height - 6.dp.toPx())
+        drawCircle(Ink, 6.dp.toPx(), at)
+        drawCircle(Color(0xFFDDE3EA), 3.dp.toPx(), at)
     }
     if (away == 0f) drawCircle(Amber, 3.5.dp.toPx(), Offset(8.dp.toPx(), floor - 18.dp.toPx()))
 }

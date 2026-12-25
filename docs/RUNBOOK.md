@@ -22,7 +22,7 @@ first launch and remains usable offline. Search a stop by name or number; distin
 stop IDs remain separate even when their names match.
 
 The production default is current time. To inspect the retained October–December
-2026 schedule later, open **Schedule data → Choose preview date and time**. The
+2026 schedule later, tap the **i** at the top, then **Pick a day and time**. The
 board explicitly labels historical preview. Historical ambiguous local preview
 times use Java's earlier-offset policy. The header displays ABT for the retained
 November/December schedule, which has no fallback under Alberta's current rules.
@@ -54,7 +54,7 @@ After building both APKs and starting a chosen emulator:
 
 ```sh
 python scripts/android_checks.py --serial emulator-5554 --install --collect --capture
-python scripts/verify_projection.py --database .runtime/android-import.sqlite --report docs/validation/android-projection-verification.json
+python scripts/verify_projection.py --database .runtime/android-import.sqlite --report .runtime/validation/android-projection-verification.json
 python scripts/recovery_checks.py --serial emulator-5554
 ```
 
@@ -89,7 +89,7 @@ is run only by the recovery harness. To deliberately verify the real network pat
 
 ```sh
 adb -s emulator-5554 shell am instrument -w -r -e class ca.transitpocket.LivePublisherTest -e livePublisher true ca.transitpocket.test/androidx.test.runner.AndroidJUnitRunner
-adb -s emulator-5554 pull /sdcard/Android/data/ca.transitpocket/files/live-publisher-check.json docs/validation/live-publisher-check.json
+adb -s emulator-5554 pull /sdcard/Android/data/ca.transitpocket/files/live-publisher-check.json .runtime/validation/live-publisher-check.json
 ```
 
 An assumed/skipped live test is not successful network evidence. CI uses local
@@ -105,14 +105,7 @@ python -m ruff format --check scripts tests
 python scripts/format_kotlin.py --check
 ```
 
-The Kotlin wrapper verifies the pinned formatter hash before execution. Omitting
-`--check` formats the project. After source changes, rebuild and regenerate native
-test evidence so source/APK hashes remain aligned.
-
-After all verification and documentation/media are final, run
-`python scripts/evidence_manifest.py` to bind the retained artifacts. This requires
-the complete native report, actual recovery and data agreement, and local JVM test
-results; it rejects Android source changes made after the recorded execution.
+The wrapper checks the formatter's fingerprint before running it. Leave out `--check` to format the project.
 
 ## Failure handling and limits
 

@@ -1,25 +1,37 @@
 # Transit Pocket
 
-Native Android departure boards for Calgary's published transit timetable. Search
-all **6,213 stops**, save the ones you use, and inspect a scheduled trip without a
-network connection. Kotlin, Jetpack Compose, coroutines and SQLite power the app.
+<p align="center"><img src="docs/media/transit-pocket.webp" alt="An Android phone showing what's leaving a stop, with each departure drawn as the train or bus itself. Tapping one shows every stop it makes" width="100%"></p>
+
+An Android app that tells you when the next bus or train is, even with no signal.
+
+The whole Calgary timetable is on the phone: 6,213 stops, 261 routes and 927,070 times something stops somewhere. Each
+departure is drawn as the bus or train itself, in its line's own colour, with its name on the front. Tap one to see every
+stop it makes.
+
+It's written in Kotlin with Jetpack Compose, and keeps the timetable in SQLite.
+
+## What it's careful about
+
+- **Night buses.** A bus at ten past midnight belongs to yesterday's timetable. The app says which day it really comes.
+- **Holidays.** Extra service, missing service and swapped days are all followed.
+- **The clocks.** Alberta stopped changing its clocks, but lots of phones still think they'll go back in November. The app
+  uses its own copy of the rules, so it's right even when the phone's wrong.
+- **Getting a new timetable.** The new one is downloaded, checked and built next to the old one, then swapped in one go. If
+  the phone dies halfway, you still have a timetable that works.
+- **Big text, dark mode and turning the phone sideways** all work.
 
 <p>
-  <img src="docs/screenshots/departure-board.png" width="270" alt="Native scheduled departure board with an explicitly labelled historical preview">
-  <img src="docs/screenshots/trip-stops.png" width="270" alt="Native trip sheet showing scheduled stops and times">
-  <img src="docs/screenshots/overnight-board.png" width="270" alt="Overnight departures with explicit next-day date markers">
+  <img src="docs/media/board.webp" width="32%" alt="Trains leaving City Hall station, drawn in red and blue">
+  <img src="docs/media/trip.webp" width="32%" alt="Every stop on one trip, joined up like a line on a map">
+  <img src="docs/media/dark.webp" width="32%" alt="The same board in dark mode">
 </p>
-
-[Actual Android walkthrough](docs/recordings/native-walkthrough.mp4) ·
-[Run and reproduce](docs/RUNBOOK.md) · [Verification](docs/VALIDATION.md) ·
-
 
 ## Why is my plane late?
 
 Usually because it was late somewhere else first. This page follows real planes through their day,
 using all **336,776 flights that left New York in 2013**, and then lets you write the schedule yourself.
 
-![Following one plane through its day, then sharing out spare time to keep four trips on schedule](docs/screenshots/late-plane.webp)
+![Following one plane through its day, then sharing out spare time to keep four trips on schedule](docs/media/late-plane.webp)
 
 - **Take the early one.** 8% of flights due out before 7 a.m. left 15 or more minutes late. By 8 p.m. it was 37%.
 - **Lateness gets handed on.** When a plane landed on time, its next flight left late 17% of the time. When it
@@ -52,69 +64,42 @@ Flights come from the U.S. Bureau of Transportation Statistics through the
 
 </details>
 
-## What is implemented
+## How it's checked
 
-- A stop-first departure board, searchable stop picker, persistent saved stops,
-  trip stop list, source details and an explicit historical-preview mode.
-- The complete retained feed: **927,070 stop-times, 27,634 trips and 261 routes**.
-  Duplicate stop names remain distinct by ID; estimated and exact timetable
-  timepoints are labelled separately.
-- Calendar exceptions, Calgary's current permanent Alberta Time policy and GTFS times after
-  midnight. Dates appear beside overnight times instead of silently implying the
-  previous day.
-- A real HTTPS update path with bounded streaming CSV/ZIP import, relational
-  validation and immutable database generations. Existing readers keep their
-  leased generation while a checked atomic pointer activates a complete update.
-- Lifecycle-aware state, cancelled/stale-query suppression, durable user choices,
-  and generation-fenced trip navigation. Errors are visible; an interrupted
-  update reconciles whether publication already happened.
+CI starts a real Android 15 phone in an emulator, installs the app and uses it: search, save a stop, open a trip, go back,
+turn the phone, make the text twice as big. It also:
 
-## Source and scope
+- compares **every one of the 927,070 times** in the phone's database with the city's original file
+- works out 463 departures a second way, straight from that file, and checks the app gives the same ones
+- kills the app at four different moments while it's changing timetables, and checks it comes back with one that works
+- feeds it broken downloads, half-finished files and connections that drop in the middle
 
-The [City of Calgary GTFS dataset](https://data.calgary.ca/Transportation-Transit/Calgary-Transit-GTFS/npk7-z3bj)
-was retrieved on **29 November 2026** under the Open Government Licence – City of
-Calgary. The original ZIP, source hashes, exact schema, reproducible importer and
-independent raw-feed query expectations are included. Its service calendars span
-**13 October–20 December 2026**, with overnight service potentially continuing into
-21 December. The app defaults to current time; retained screenshots deliberately
-use a clearly labelled historical preview.
+## Run it
 
-This is scheduled service. It does not provide live vehicle positions, arrival
-predictions, route planning or an affiliation with Calgary Transit. Later publisher
-feeds that exceed the supported profile fail explicitly instead of silently losing
-unsupported semantics. See [data contract](docs/DATA_CONTRACT.md),
-[licence](data/LICENSE.txt) and [source audit](docs/source-audit.json).
-The [Calgary clock policy](docs/TIME_POLICY.md) is checked against pinned official
-IANA 2026f rules, including devices that still predict an obsolete November fallback.
+You need JDK 21, Android SDK platform 36 with build tools 35.0.0, and a phone or emulator on Android 11 or newer.
 
-## Engineering evidence
-
-The retained Android database is compared **field for field** with the original
-publisher CSVs. A separate raw-CSV traversal supplies 66 calendar/time-zone query
-cases and 463 expected departures; both the bundled database and the database
-actually imported on Android must agree. Tests exercise cancelled requests,
-reader leases, malformed inputs, pointer failures and fresh-process recovery.
-
-Retained verification passes **20 Python tests, 17 JVM tests and 19 Android
-instrumentation tests**, plus four deliberate process-death/recovery pairs and a
-real publisher HTTPS request. The native UI checks operate Compose on an actual API 35 emulator, including
-hardware Back, recreation, dark mode, 200% font scaling, landscape and overnight
-dates. Screenshots and the recording come from that Android runtime. The
-[verification record](docs/VALIDATION.md) distinguishes executed checks, controlled
-fault fixtures and the limits of emulator measurements.
-
-## Build
-
-Use JDK 21, Android SDK platform 36/build tools 35.0.0, and an API 30+ device.
-Gradle 8.13 and the formatter are checksum pinned.
-
-```sh
-bash gradlew --no-daemon :core:test :app:assembleDebug :app:assembleDebugAndroidTest
-python -m unittest discover -s tests -v
+```bash
+bash gradlew :core:test :app:assembleDebug
+python -m unittest discover -s tests
 python scripts/verify_projection.py
 ```
 
-On Windows, use `gradlew.bat`. The [runbook](docs/RUNBOOK.md) covers installation,
-device selection, actual Android tests, update verification and recovery checks.
-The [architecture](docs/ARCHITECTURE.md) explains the time and publication contracts;
-the [toolchain](docs/TOOLCHAIN.md) records exact dependencies.
+On Windows use `gradlew.bat`. The timetable that comes with it runs from 13 October to 20 December 2026. After that, tap
+the **i** at the top to get a newer one or look at a day it does cover.
+
+There's more in [running and testing it](docs/RUNBOOK.md), [how it's built](docs/ARCHITECTURE.md),
+[how it reads the timetable](docs/DATA_CONTRACT.md) and [the clock rules](docs/TIME_POLICY.md).
+
+## Good to know
+
+- It's a timetable. It doesn't know where the buses are right now or if one's running late.
+- It doesn't plan routes, and it isn't an official Calgary Transit app.
+- If the city starts using a part of the file format the app doesn't know, it says so and keeps the old timetable.
+- It's been tested on an emulator, not on a drawer full of real phones.
+
+## Licences
+
+Contains information licensed under the Open Government Licence – City of Calgary: the
+[Calgary Transit timetable](https://data.calgary.ca/Transportation-Transit/Calgary-Transit-GTFS/npk7-z3bj), downloaded on
+29 November 2026 ([licence](data/LICENSE.txt)). The clock rules are from the IANA time zone database. The lettering is Sofia
+Sans, under the SIL Open Font License, with a copy in `docs/fonts`.
