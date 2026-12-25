@@ -83,7 +83,7 @@ class UiInstrumentedTest {
         if (vm().state.value.saved.none { it.id == "6822" })
             compose.onNodeWithContentDescription("Save stop").performClick()
         compose.waitUntil(10000) { vm().state.value.saved.any { it.id == "6822" } }
-        compose.onNodeWithText("HISTORICAL PREVIEW").assertIsDisplayed()
+        compose.onNodeWithText("Looking at another day").assertIsDisplayed()
         compose.onNodeWithText("Wed 11 Nov \u00b7 08:00 ABT").assertIsDisplayed()
         capture("departure-board.png")
         val first = vm().state.value.departures.first()
@@ -103,8 +103,8 @@ class UiInstrumentedTest {
         ready()
         assertEquals("6822", vm().state.value.stop?.id)
         compose.onNodeWithContentDescription("Unsave stop").assertExists()
-        compose.onNodeWithText("HISTORICAL PREVIEW").assertExists()
-        compose.onNodeWithContentDescription("Schedule data").performClick()
+        compose.onNodeWithText("Looking at another day").assertExists()
+        compose.onNodeWithContentDescription("About the timetable").performClick()
         compose.onNodeWithText("927,070").assertExists()
         capture("schedule-data.png")
         device.pressBack()
@@ -144,7 +144,7 @@ class UiInstrumentedTest {
             ready()
             compose.onNodeWithContentDescription("Find stop").assertIsDisplayed()
             val layouts = mutableListOf<TextLayoutResult>()
-            compose.onNodeWithText("Use current time").assertIsDisplayed().performSemanticsAction(
+            compose.onNodeWithText("Back to now").assertIsDisplayed().performSemanticsAction(
                 SemanticsActions.GetTextLayoutResult
             ) {
                 it(layouts)
@@ -155,7 +155,7 @@ class UiInstrumentedTest {
             device.setOrientationLeft()
             Thread.sleep(1000)
             ready()
-            compose.onNodeWithContentDescription("Schedule data").assertIsDisplayed()
+            compose.onNodeWithContentDescription("About the timetable").assertIsDisplayed()
             capture("landscape-board.png")
         } finally {
             device.executeShellCommand(

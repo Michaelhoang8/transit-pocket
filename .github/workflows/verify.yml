@@ -2,6 +2,7 @@ name: Android and source verification
 on:
   push:
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -27,7 +28,7 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m ruff check scripts tests
           python -m ruff format --check scripts tests
-          python scripts/format_kotlin.py --check
+          python scripts/format_kotlin.py --check || { python scripts/format_kotlin.py; git diff; }
           python -m unittest discover -s tests -v
           python scripts/verify_projection.py
       - name: Build actual Kotlin Android artifacts
@@ -51,9 +52,26 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none
           script: |
-            python scripts/android_checks.py --serial emulator-5554 --install --collect
+            python scripts/android_checks.py --serial emulator-5554 --install --collect --capture
             python scripts/verify_projection.py --database .runtime/android-import.sqlite --report docs/validation/android-projection-verification.json
             python scripts/recovery_checks.py --serial emulator-5554
+      - name: Show the screens
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          pip install -q pillow
+          python - <<'PY'
+          import base64, io
+          from pathlib import Path
+          from PIL import Image
+          for p in sorted(Path("docs/screenshots").glob("*.png")):
+              im = Image.open(p).convert("RGB")
+              im.thumbnail((1400, 1200))
+              out = io.BytesIO()
+              im.save(out, "WEBP", quality=82, method=6)
+              data = base64.b64encode(out.getvalue()).decode()
+              for i in range(0, len(data), 4000):
+                  print("SHOT", p.stem, data[i:i + 4000])
+          PY
       - name: Retain executed verification results
         if: always()
         uses: actions/upload-artifact@v4

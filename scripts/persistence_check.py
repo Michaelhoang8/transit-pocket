@@ -59,9 +59,9 @@ def main():
         texts = {node.get("text", "") for node in tree.iter("node")}
         descriptions = {node.get("content-desc", "") for node in tree.iter("node")}
         if (
-            "HISTORICAL PREVIEW" in texts
+            "Looking at another day" in texts
             and "Unsave stop" in descriptions
-            and "Stop 6822 \u00b7 ID 6822" in texts
+            and "Stop 6822" in texts
         ):
             found = True
             break
