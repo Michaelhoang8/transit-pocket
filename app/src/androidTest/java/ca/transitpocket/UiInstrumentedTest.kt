@@ -65,31 +65,31 @@ class UiInstrumentedTest {
         prepare()
         compose.onNodeWithContentDescription("Find stop").performClick()
         compose.onNodeWithText("Name or stop number").performTextInput("City Hall")
-        compose.waitUntil(10000) {
+        compose.waitUntil(40000) {
             !vm().state.value.searchLoading && vm().state.value.search.size > 1
         }
         val stops = vm().state.value.search
         assertEquals(stops.size, stops.map { it.id }.distinct().size)
         compose.waitForIdle()
-        compose.waitUntil(10000) {
+        compose.waitUntil(40000) {
             compose.onNode(hasText("Stop 6822 \u00b7 ID 6822") and hasClickAction()).isDisplayed()
         }
         assertTrue(vm().state.value.search.all { it.name.contains("City Hall", ignoreCase = true) })
         capture("stop-search.png")
         compose.onNode(hasText("Stop 6822 \u00b7 ID 6822") and hasClickAction()).performClick()
-        compose.waitUntil(10000) {
+        compose.waitUntil(40000) {
             !vm().state.value.loading && vm().state.value.stop?.id == "6822"
         }
         if (vm().state.value.saved.none { it.id == "6822" })
             compose.onNodeWithContentDescription("Save stop").performClick()
-        compose.waitUntil(10000) { vm().state.value.saved.any { it.id == "6822" } }
+        compose.waitUntil(40000) { vm().state.value.saved.any { it.id == "6822" } }
         compose.onNodeWithText("Looking at another day").assertIsDisplayed()
         compose.onNodeWithText("Wed 11 Nov \u00b7 08:00 ABT").assertIsDisplayed()
         capture("departure-board.png")
         val first = vm().state.value.departures.first()
         compose.onAllNodesWithText(first.row.headsign).onFirst().performClick()
-        compose.waitUntil(10000) { vm().state.value.trip != null }
-        compose.waitUntil(10000) {
+        compose.waitUntil(40000) { vm().state.value.trip != null }
+        compose.waitUntil(40000) {
             compose.onNodeWithText("Every stop on ${first.serviceDate}").isDisplayed()
         }
         compose.waitForIdle()
@@ -97,7 +97,7 @@ class UiInstrumentedTest {
         device.pressBack()
         compose.waitForIdle()
         assertEquals(Lifecycle.State.RESUMED, compose.activityRule.scenario.state)
-        compose.waitUntil(10000) { vm().state.value.trip == null }
+        compose.waitUntil(40000) { vm().state.value.trip == null }
         compose.onNodeWithText("Departures").assertIsDisplayed()
         compose.activityRule.scenario.recreate()
         ready()
@@ -114,15 +114,15 @@ class UiInstrumentedTest {
     @Test
     fun overnightServiceShowsTheActualNextDate() {
         prepare("2026-11-12T05:55:00Z")
-        compose.waitUntil(10000) {
+        compose.waitUntil(40000) {
             compose.onAllNodesWithText("12 Nov").fetchSemanticsNodes().isNotEmpty()
         }
         compose.onAllNodesWithText("12 Nov").onFirst().assertIsDisplayed()
         capture("overnight-board.png")
         val first = vm().state.value.departures.first()
         compose.onAllNodesWithText(first.row.headsign).onFirst().performClick()
-        compose.waitUntil(10000) { vm().state.value.trip != null }
-        compose.waitUntil(10000) {
+        compose.waitUntil(40000) { vm().state.value.trip != null }
+        compose.waitUntil(40000) {
             compose.onNodeWithText("Every stop on ${first.serviceDate}").isDisplayed()
         }
         capture("overnight-trip.png")

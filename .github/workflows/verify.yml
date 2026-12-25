@@ -28,7 +28,7 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m ruff check scripts tests
           python -m ruff format --check scripts tests
-          python scripts/format_kotlin.py --check || { python scripts/format_kotlin.py; git diff; }
+          python scripts/format_kotlin.py --check
           python -m unittest discover -s tests -v
           python scripts/verify_projection.py
       - name: Build actual Kotlin Android artifacts
