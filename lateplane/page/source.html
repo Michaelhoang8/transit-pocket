@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why is my plane late?</title>
+<style>
+@font-face{font-family:Jet;src:url(data:font/woff2;base64,@@FONT@@) format("woff2");font-weight:100 900}
+:root{--plum:#3a1240;--lilac:#f6e9f4;--coral:#ff6f59;--rose:#d92f6f;--gold:#ffc75f;--mid:#e6cfe4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--lilac);color:var(--plum);font:400 1.08rem/1.6 Jet,sans-serif}
+header{background:linear-gradient(100deg,#ffd9a0 0,#ff9a6b 32%,#e8507f 64%,#6b2a7d 100%);padding:clamp(30px,6vw,86px) clamp(18px,6vw,90px) clamp(26px,5vw,66px)}
+main{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,48px) 60px}
+h1,h2{margin:0;letter-spacing:-.045em;text-wrap:balance;font-weight:750}
+h1{font-size:clamp(3.4rem,10.6vw,9.4rem);line-height:.88;max-width:9ch}
+h2{font-size:clamp(2.1rem,5vw,3.9rem);line-height:1}
+p{max-width:62ch;margin:1rem 0;text-wrap:pretty}
+header p{font-size:1.24rem;max-width:40ch;font-weight:500;margin-top:2.6rem}
+section{padding-top:clamp(50px,7vw,96px)}
+button,select{font:600 1rem/1.2 Jet,sans-serif;color:var(--plum);min-height:50px;padding:12px 20px;border:2px solid var(--plum);border-radius:12px;background:transparent;cursor:pointer;max-width:100%}
+button.go{background:var(--plum);color:#fff}
+button:hover:not(:disabled){background:var(--rose);border-color:var(--rose);color:#fff}
+button:disabled{opacity:.35;cursor:default}
+:focus-visible{outline:4px solid #1c7ed6;outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}
+label{font-weight:600}
+canvas{display:block;width:100%;border-radius:22px}
+.hours{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;align-items:end;height:310px;margin-top:22px}
+.hours div{min-width:0;display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center;font-weight:650;font-size:.98rem}
+.hours i{display:block;border-radius:9px 9px 0 0;margin-top:6px}
+.hours small{padding-top:7px;font-weight:500;white-space:nowrap}
+.bars{display:grid;gap:10px;margin:22px 0;max-width:980px}
+.bars div{display:grid;grid-template-columns:14rem 1fr 4rem;gap:14px;align-items:center}
+.bars span:nth-child(2){height:38px;background:var(--mid);border-radius:10px;overflow:hidden}
+.bars i{display:block;height:100%;background:var(--rose);border-radius:10px}
+.bars b{font-size:1.4rem;font-weight:750;font-variant-numeric:tabular-nums}
+input[type=range]{width:min(560px,100%);height:36px;accent-color:var(--rose);display:block;margin:0}
+.plan{display:grid;grid-template-columns:repeat(7,auto);gap:8px;align-items:center;margin:26px 0;justify-content:start}
+.trip{background:var(--plum);color:#fff;border-radius:16px;padding:16px 18px;text-align:center;min-width:112px}
+.trip b{display:block;font-size:2.1rem;line-height:1.1;font-weight:750;font-variant-numeric:tabular-nums}
+.trip.bad{background:var(--rose)}
+.trip small{display:block;line-height:1.25}
+.gap{display:grid;grid-template-columns:44px 74px 44px;align-items:center;text-align:center;font-weight:700;border:2px dashed var(--plum);border-radius:16px;padding:9px}
+.gap button{padding:0;min-height:44px;width:44px;font-size:1.5rem;border:0;border-radius:10px;background:var(--mid)}
+.total{font-size:1.2rem;font-weight:600}
+.total b{font-size:clamp(3rem,7vw,5rem);line-height:1;font-weight:800;letter-spacing:-.05em;margin-right:10px;font-variant-numeric:tabular-nums}
+footer{max-width:1240px;margin:0 auto;padding:30px clamp(18px,4vw,48px) 60px;font-size:.98rem}
+a{color:inherit}
+@media(max-width:900px){.plan{grid-template-columns:1fr;justify-content:stretch}.gap{grid-template-columns:44px 1fr 44px}.bars div{grid-template-columns:8.2rem 1fr 3.3rem}.hours{gap:2px}.hours div{font-size:.62rem;font-weight:500}.hours small{font-size:.62rem}}
+</style>
+<header>
+<h1>Why is my plane late?</h1>
+<p>Often because it was late somewhere else first. Here’s every flight out of New York in 2013, followed plane by plane.</p>
+</header>
+<main>
+<section aria-labelledby="a">
+<h2 id="a">Follow one plane</h2>
+<p id="who"></p>
+<canvas id="sky" role="img"></canvas>
+<div class="row"><button class="go" id="other">Follow another plane</button><button id="bad">Show me a terrible day</button></div>
+<p id="story" aria-live="polite"></p>
+</section>
+
+<section aria-labelledby="b">
+<h2 id="b">Take the early one</h2>
+<p>Share of flights that left at least 15 minutes late, by the hour they were due out. Delays pile up as the day goes on and drain away overnight.</p>
+<div class="row"><label for="line">Airline</label><select id="line"></select></div>
+<div class="hours" id="hours"></div>
+</section>
+
+<section aria-labelledby="c">
+<h2 id="c">Lateness gets handed on</h2>
+<p>How often a plane’s next flight leaves late, by how late the plane landed. Then slide to see what a longer gap between flights does.</p>
+<label for="gap">Spare time before the next flight: <span id="gv"></span></label>
+<input id="gap" type="range" min="0" max="5" value="0">
+<div class="bars" id="bars"></div>
+</section>
+
+<section aria-labelledby="d">
+<h2 id="d">Now you write the schedule</h2>
+<p>One plane flies four round trips today. You have three hours of spare time to put between them. Too little and one delay ruins the day. Where does it go?</p>
+<div class="plan" id="plan"></div>
+<p class="total" aria-live="polite"><b id="score"></b><span id="left"></span></p>
+<div class="row"><button class="go" id="solve">Show the best plan</button><button id="reset">Start over</button></div>
+<p id="say"></p>
+</section>
+</main>
+<footer><p>Flights: U.S. Bureau of Transportation Statistics, through the <a href="https://github.com/tidyverse/nycflights13">nycflights13</a> package (CC0). The records only cover flights leaving New York, so each trip home is estimated from the flying time out, and spare time is an estimate too. The schedule puzzle is a simplified model. Real delays spread further than it says.</p></footer>
+<script type="module">
+const D=@@DATA@@;
+@@CODE@@
+</script>
+</html>

@@ -14,6 +14,44 @@ network connection. Kotlin, Jetpack Compose, coroutines and SQLite power the app
 [Run and reproduce](docs/RUNBOOK.md) · [Verification](docs/VALIDATION.md) ·
 
 
+## Why is my plane late?
+
+Usually because it was late somewhere else first. This page follows real planes through their day,
+using all **336,776 flights that left New York in 2013**, and then lets you write the schedule yourself.
+
+![Following one plane through its day, then sharing out spare time to keep four trips on schedule](docs/screenshots/late-plane.webp)
+
+- **Take the early one.** 8% of flights due out before 7 a.m. left 15 or more minutes late. By 8 p.m. it was 37%.
+- **Lateness gets handed on.** When a plane landed on time, its next flight left late 17% of the time. When it
+  landed over an hour late, that was 85%.
+- **Spare time works best shared out.** In the schedule puzzle, three hours split evenly between trips beats
+  putting it all at the start or saving it all for the evening.
+
+Open [`lateplane/index.html`](lateplane/index.html) in a browser. It is one file and works offline.
+Rebuild it with `python -m lateplane.build`.
+
+<details>
+<summary>How it works and where it falls short</summary>
+
+- A plane's tail number links its flights through the day. The next flight counts when it leaves the same
+  airport on the same day with up to four hours to spare: 54,306 pairs.
+- The records only cover flights **leaving** New York. The trip home is estimated from the flying time out, plus
+  30 minutes of taxiing and 35 minutes on the ground at each end. So "spare time" is an estimate too.
+- The knock-on numbers show what tends to happen together. Bad weather can delay a plane and also its next
+  flight, so not all of it is handed on by the plane.
+- The puzzle draws each trip's own delay from real flights and passes on whatever the spare time does not soak up.
+  It is too hopeful: for planes landing 30 to 60 minutes late with about 45 minutes to spare, it expects 34% of
+  next flights to be late, and the records show 59%. Use it to compare plans, not to predict a day.
+- Cancelled flights are left out of the delay figures.
+- The tests rebuild the hourly and knock-on tables a second way from the raw rows, and check the puzzle against
+  days worked out by hand.
+
+Flights come from the U.S. Bureau of Transportation Statistics through the
+[nycflights13](https://github.com/tidyverse/nycflights13) package (CC0). The typeface is
+[Lexend](https://github.com/googlefonts/lexend) (SIL Open Font License).
+
+</details>
+
 ## What is implemented
 
 - A stop-first departure board, searchable stop picker, persistent saved stops,
